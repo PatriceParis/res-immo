@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.8,
+  "seconde": 1.7,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,283 +23,282 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.8,
+  "seconde": 1.7,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.5,
+  "seconde": 4.9,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.2,
+  "seconde": 9.6,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.7,
+  "seconde": 10.2,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.7,
+  "seconde": 10.2,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.2,
+  "seconde": 10.7,
   "reseau": "capifrance",
-  "connues": 20087,
-  "ecartees": 2453
+  "connues": 20094,
+  "ecartees": 2470
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.2,
+  "seconde": 10.7,
   "reseau": "iad",
-  "part_secondes": 598
+  "part_secondes": 596
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.5,
+  "seconde": 11.1,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 21.5,
+  "seconde": 19.4,
   "reseau": "iad",
   "n": 112460,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 22.8,
+  "seconde": 20.9,
   "reseau": "iad",
-  "notees": 83
+  "notees": 41
  },
  {
   "etape": "tentative_notee",
-  "seconde": 24.3,
+  "seconde": 22.8,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.7,
+  "seconde": 23.3,
   "reseau": "iad",
-  "connues": 20087,
-  "ecartees": 2453
+  "connues": 20094,
+  "ecartees": 2470
  },
  {
   "etape": "departement",
-  "seconde": 168.8,
+  "seconde": 167.6,
   "reseau": "iad",
-  "departement": "51",
+  "departement": "59",
   "visitees": 50,
-  "gardes": 36,
+  "gardes": 35,
   "tronquee": true,
   "etats": {
-   "garde": 36,
-   "vendu": 11,
-   "ecarte": 3,
+   "garde": 35,
+   "vendu": 15,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "hors_perimetre": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Châlet 4 pièces de 45 m² à Caurel (22530)"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "departement",
-  "seconde": 304.1,
+  "seconde": 306.8,
   "reseau": "iad",
-  "departement": "54",
-  "visitees": 50,
-  "gardes": 31,
-  "tronquee": true,
-  "etats": {
-   "garde": 31,
-   "vendu": 12,
-   "ecarte": 7,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 7
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 4 pièces de 65 m² à Andilly (95580)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 460.5,
-  "reseau": "iad",
-  "departement": "55",
+  "departement": "60",
   "visitees": 50,
   "gardes": 38,
   "tronquee": true,
   "etats": {
    "garde": 38,
-   "vendu": 10,
-   "ecarte": 2,
+   "vendu": 4,
+   "ecarte": 8,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 2
+   "location": 2,
+   "hors_perimetre": 3,
+   "prix_trop_haut": 3
   },
   "exemples": {
-   "hors_perimetre": "Maison traditionnelle 5 pièces de 115 m² à Cuisy (77165)"
+   "location": "Maison 5 pièces de 80 m² à Monchy-Humières (60113)",
+   "hors_perimetre": "Maison traditionnelle 16 pièces de 473 m² à Jonquières (84150)",
+   "prix_trop_haut": "Domaine 20 pièces de 615 m² à Compiègne (60200)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 606.8,
+  "seconde": 433.6,
   "reseau": "iad",
-  "departement": "57",
-  "visitees": 38,
+  "departement": "61",
+  "visitees": 50,
+  "gardes": 28,
+  "tronquee": true,
+  "etats": {
+   "garde": 28,
+   "vendu": 9,
+   "ecarte": 13,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 12,
+   "location": 1
+  },
+  "exemples": {
+   "hors_perimetre": "110 588 biens immobiliers à vendre",
+   "location": "Maison de ville 6 pièces de 130 m² à Sainte-Gauburge-Sainte-Colombe (61370)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 569.7,
+  "reseau": "iad",
+  "departement": "08",
+  "visitees": 50,
   "gardes": 33,
   "tronquee": true,
   "etats": {
    "garde": 33,
-   "vendu": 1,
-   "ecarte": 4,
+   "vendu": 16,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 1,
-   "location": 1,
-   "prix_trop_haut": 1,
    "hors_perimetre": 1
   },
   "exemples": {
-   "outre_mer": "Maison 1 pièce de 40 m² à Saint-Louis (97450)",
-   "location": "Demeure 12 pièces de 215 m² à Retonfey (57645)",
-   "prix_trop_haut": "Château 15 pièces de 572 m² à Kirschnaumen (57480)",
-   "hors_perimetre": "Château 18 pièces de 558 m² à Ennery (95300)"
+   "hors_perimetre": "Maison de campagne 4 pièces de 98 m² à Apremont (85220)"
   }
  },
  {
+  "etape": "departement",
+  "seconde": 606.6,
+  "reseau": "iad",
+  "departement": "10",
+  "visitees": 12,
+  "gardes": 12,
+  "tronquee": true,
+  "etats": {
+   "garde": 12,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
   "etape": "reseau_debut",
-  "seconde": 606.8,
+  "seconde": 606.7,
   "reseau": "safti",
   "part_secondes": 595
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 607.1,
+  "seconde": 607.2,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 608.4,
+  "seconde": 608.2,
   "reseau": "safti",
   "n": 29092,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 609.2,
+  "seconde": 609.1,
   "reseau": "safti",
-  "notees": 104
+  "notees": 51
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.7,
+  "seconde": 609.8,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 610.2,
+  "seconde": 610.3,
   "reseau": "safti",
-  "connues": 20081,
-  "ecartees": 2455
+  "connues": 20130,
+  "ecartees": 2515
  },
  {
   "etape": "departement",
-  "seconde": 799.0,
+  "seconde": 782.4,
   "reseau": "safti",
-  "departement": "37",
+  "departement": "57",
   "visitees": 50,
-  "gardes": 41,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 1,
-   "ecarte": 8,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 8
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à AMBOISE de 350m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 985.2,
-  "reseau": "safti",
-  "departement": "39",
-  "visitees": 50,
-  "gardes": 41,
-  "tronquee": true,
-  "etats": {
-   "garde": 41,
-   "vendu": 2,
-   "ecarte": 7,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 4,
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à CRANS de 467m²",
-   "prix_trop_haut": "Maison à vendre à LAJOUX de 215m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1161.8,
-  "reseau": "safti",
-  "departement": "54",
-  "visitees": 50,
-  "gardes": 48,
-  "tronquee": true,
-  "etats": {
-   "garde": 48,
+   "garde": 49,
    "vendu": 0,
-   "ecarte": 2,
-   "illisible": 0
+   "ecarte": 0,
+   "illisible": 1
   },
-  "motifs": {
-   "prix_trop_haut": 2
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à LANEUVEVILLE-DEVANT-NANCY de 265m²"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "departement",
-  "seconde": 1205.6,
+  "seconde": 950.2,
   "reseau": "safti",
-  "departement": "55",
-  "visitees": 11,
-  "gardes": 11,
+  "departement": "71",
+  "visitees": 50,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 11,
+   "garde": 49,
+   "vendu": 1,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "departement",
+  "seconde": 1122.7,
+  "reseau": "safti",
+  "departement": "02",
+  "visitees": 50,
+  "gardes": 50,
+  "tronquee": true,
+  "etats": {
+   "garde": 50,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "departement",
+  "seconde": 1203.8,
+  "reseau": "safti",
+  "departement": "08",
+  "visitees": 25,
+  "gardes": 25,
+  "tronquee": true,
+  "etats": {
+   "garde": 25,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -309,7 +308,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1205.6,
-  "gardes": 279
+  "seconde": 1203.8,
+  "gardes": 319
  }
 ]
