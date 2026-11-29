@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.6,
+  "seconde": 1.7,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -35,311 +35,273 @@
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 4.8,
+  "seconde": 5.1,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.4,
+  "seconde": 5.7,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.4,
+  "seconde": 5.7,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.0,
+  "seconde": 6.1,
   "reseau": "capifrance",
-  "connues": 20276,
-  "ecartees": 2517
+  "connues": 20262,
+  "ecartees": 2534
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.0,
+  "seconde": 6.1,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.5,
+  "seconde": 6.4,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 19.2,
+  "seconde": 21.5,
   "reseau": "iad",
   "n": 112479,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 21.2,
+  "seconde": 22.9,
   "reseau": "iad",
-  "notees": 58
+  "notees": 19
  },
  {
   "etape": "tentative_notee",
-  "seconde": 23.6,
+  "seconde": 24.7,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.1,
+  "seconde": 25.2,
   "reseau": "iad",
-  "connues": 20276,
-  "ecartees": 2517
+  "connues": 20262,
+  "ecartees": 2534
  },
  {
   "etape": "departement",
-  "seconde": 151.5,
+  "seconde": 172.6,
   "reseau": "iad",
-  "departement": "14",
+  "departement": "71",
   "visitees": 50,
-  "gardes": 32,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 32,
-   "vendu": 4,
-   "ecarte": 14,
+   "garde": 33,
+   "vendu": 9,
+   "ecarte": 8,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "prix_trop_haut": 11,
-   "hors_perimetre": 1
+   "hors_perimetre": 8
   },
   "exemples": {
-   "location": "Maison 3 pièces de 53 m² à Léaupartie (14340)",
-   "prix_trop_haut": "Maison de ville 1 pièce de 246 m² à Honfleur (14600)",
-   "hors_perimetre": "Grange 2 pièces de 74 m² à Le Pin (30330)"
+   "hors_perimetre": "Maison de campagne 5 pièces de 158 m² à Sainte-Foy (85150)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 281.4,
+  "seconde": 333.1,
   "reseau": "iad",
-  "departement": "52",
+  "departement": "80",
+  "visitees": 50,
+  "gardes": 33,
+  "tronquee": true,
+  "etats": {
+   "garde": 33,
+   "vendu": 16,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 1
+  },
+  "exemples": {
+   "location": "Maison de ville 3 pièces de 75 m² à Amiens (80000)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 490.4,
+  "reseau": "iad",
+  "departement": "18",
   "visitees": 50,
   "gardes": 41,
   "tronquee": true,
   "etats": {
    "garde": 41,
-   "vendu": 7,
-   "ecarte": 2,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 6 pièces de 174 m² à Richebourg (78550)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 413.2,
-  "reseau": "iad",
-  "departement": "53",
-  "visitees": 50,
-  "gardes": 39,
-  "tronquee": true,
-  "etats": {
-   "garde": 39,
    "vendu": 6,
-   "ecarte": 5,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4,
-   "prix_trop_haut": 1
+   "hors_perimetre": 3
   },
   "exemples": {
-   "hors_perimetre": "Demeure 8 pièces de 338 m² à Montjean (16240)",
-   "prix_trop_haut": "Demeure 9 pièces de 266 m² à SAINT GEORGES BUTTAVENT (53100)"
+   "hors_perimetre": "Maison de ville 5 pièces de 196 m² à Colombiers (34440)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 542.3,
+  "seconde": 605.4,
   "reseau": "iad",
-  "departement": "62",
-  "visitees": 50,
-  "gardes": 39,
+  "departement": "21",
+  "visitees": 38,
+  "gardes": 29,
   "tronquee": true,
   "etats": {
-   "garde": 39,
-   "vendu": 11,
-   "ecarte": 0,
+   "garde": 29,
+   "vendu": 5,
+   "ecarte": 4,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "departement",
-  "seconde": 606.2,
-  "reseau": "iad",
-  "departement": "70",
-  "visitees": 22,
-  "gardes": 20,
-  "tronquee": true,
-  "etats": {
-   "garde": 20,
-   "vendu": 2,
-   "ecarte": 0,
-   "illisible": 0
+  "motifs": {
+   "titre_hors_cible:biens immobiliers a vendre": 1,
+   "hors_perimetre": 3
   },
-  "motifs": {},
-  "exemples": {}
+  "exemples": {
+   "titre_hors_cible:biens immobiliers a vendre": "110 544 biens immobiliers à vendre",
+   "hors_perimetre": "Maison 5 pièces de 85 m² à Saint-Romain (16210)"
+  }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 606.2,
+  "seconde": 605.4,
   "reseau": "safti",
-  "part_secondes": 595
+  "part_secondes": 596
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.6,
+  "seconde": 605.8,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.5,
+  "seconde": 606.9,
   "reseau": "safti",
   "n": 28955,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.5,
+  "seconde": 607.6,
   "reseau": "safti",
-  "notees": 110
+  "notees": 60
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.2,
+  "seconde": 608.1,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 609.8,
+  "seconde": 608.6,
   "reseau": "safti",
-  "connues": 20276,
-  "ecartees": 2525
+  "connues": 20302,
+  "ecartees": 2586
  },
  {
   "etape": "departement",
-  "seconde": 758.5,
+  "seconde": 760.0,
   "reseau": "safti",
-  "departement": "10",
+  "departement": "76",
   "visitees": 50,
-  "gardes": 45,
+  "gardes": 37,
   "tronquee": true,
   "etats": {
-   "garde": 45,
-   "vendu": 0,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à NOZAY 44170 de 92m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 902.1,
-  "reseau": "safti",
-  "departement": "41",
-  "visitees": 50,
-  "gardes": 42,
-  "tronquee": true,
-  "etats": {
-   "garde": 42,
-   "vendu": 1,
-   "ecarte": 7,
+   "garde": 37,
+   "vendu": 2,
+   "ecarte": 11,
    "illisible": 0
   },
   "motifs": {
    "hors_perimetre": 5,
-   "prix_trop_haut": 2
+   "prix_trop_haut": 6
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à TERNAY de 207m²",
-   "prix_trop_haut": "Maison à vendre à BLOIS de 360m²"
+   "hors_perimetre": "Maison à vendre à FRENEUSE de 125m²",
+   "prix_trop_haut": "Maison à vendre à BOIS-GUILLAUME de 365m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1042.0,
+  "seconde": 924.1,
   "reseau": "safti",
-  "departement": "45",
+  "departement": "80",
   "visitees": 50,
-  "gardes": 40,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 40,
-   "vendu": 0,
+   "garde": 38,
+   "vendu": 3,
    "ecarte": 9,
-   "illisible": 1
+   "illisible": 0
   },
   "motifs": {
    "hors_perimetre": 5,
    "prix_trop_haut": 4
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à SAINTE-GENEVIEVE-DES-BOIS de 176m²",
-   "prix_trop_haut": "Maison à vendre à LORCY de 371m²"
+   "hors_perimetre": "Maison à vendre à MAUREPAS de 170m²",
+   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1188.9,
+  "seconde": 1071.9,
   "reseau": "safti",
-  "departement": "58",
+  "departement": "88",
   "visitees": 50,
-  "gardes": 47,
+  "gardes": 37,
   "tronquee": true,
   "etats": {
-   "garde": 47,
-   "vendu": 0,
-   "ecarte": 3,
+   "garde": 37,
+   "vendu": 4,
+   "ecarte": 9,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 1,
-   "ni_surface_ni_prix_credible": 1
+   "ni_surface_ni_prix_credible": 2,
+   "prix_trop_haut": 5,
+   "hors_perimetre": 2
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
-   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²",
-   "ni_surface_ni_prix_credible": "Maison à vendre à COSNE-COURS-SUR-LOIRE de 52m²"
+   "ni_surface_ni_prix_credible": "Maison à vendre à MORIZECOURT de 56m²",
+   "prix_trop_haut": "Maison à vendre à BAN-SUR-MEURTHE-CLEFCY de 280m²",
+   "hors_perimetre": "Maison à vendre à LES FORGES de 95m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1203.5,
+  "seconde": 1204.0,
   "reseau": "safti",
-  "departement": "72",
-  "visitees": 5,
-  "gardes": 5,
+  "departement": "14",
+  "visitees": 40,
+  "gardes": 40,
   "tronquee": true,
   "etats": {
-   "garde": 5,
+   "garde": 40,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -349,7 +311,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1203.5,
-  "gardes": 350
+  "seconde": 1204.0,
+  "gardes": 288
  }
 ]
