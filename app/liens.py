@@ -117,6 +117,47 @@ def _domaine(url: str) -> str:
     return urlparse(url or "").netloc.lower().removeprefix("www.")
 
 
+# Une mention de vente qui se lit sur TOUTES les pages d'un site n'est plus
+# une nouvelle du marché : c'est le site qui a changé. Le 30 novembre 2026,
+# d'un passage à l'autre, plus aucune page Safti n'a été jugée vivante —
+# 70 vivantes sur 132 le 29, aucune sur 131 le 30, aucune sur 201 le
+# 2 décembre — et 127 annonces sont sorties au deuxième constat. Ouvertes le
+# 2 décembre, elles étaient en ligne, à vendre, sans compromis : le code de
+# la page Safti avait changé, et la règle lit le HTML brut. IAD, au même
+# passage, gardait ses proportions (32 vivantes pour 58 « vendues ») : ce
+# n'était pas le vérificateur qui déraillait, c'était un site.
+#
+# Même philosophie que PART_MAX_ABSENTES pour les sitemaps : un réseau ne
+# vend pas tout en un jour. Sur un tel site, pour ce passage, la mention ne
+# compte plus ; la page a répondu à sa propre adresse, elle est vivante.
+# Le garde-fou ne fait que retenir des retraits — il n'en provoque aucun.
+VENTE_PAGES_MIN = 20
+VENTE_PART_MAX = 0.9
+
+
+def domaines_ou_la_vente_ne_se_lit_plus(verdicts) -> set:
+    """Domaines où la mention de vente n'est plus un signal, d'après les
+    verdicts d'un passage — des couples (url, état).
+
+    Ne comptent que les pages servies à leur propre adresse (vivantes ou
+    « vendues ») : une redirection ou une erreur ne dit rien de la lecture
+    du texte. Il en faut au moins VENTE_PAGES_MIN pour juger un site, et
+    qu'au moins VENTE_PART_MAX d'entre elles se disent vendues.
+    """
+    servies: dict[str, int] = {}
+    vendues: dict[str, int] = {}
+    for url, etat in verdicts:
+        if etat not in ("vivant", "vendu"):
+            continue
+        domaine = _domaine(url)
+        servies[domaine] = servies.get(domaine, 0) + 1
+        if etat == "vendu":
+            vendues[domaine] = vendues.get(domaine, 0) + 1
+    return {domaine for domaine, total in servies.items()
+            if total >= VENTE_PAGES_MIN
+            and vendues.get(domaine, 0) >= VENTE_PART_MAX * total}
+
+
 # Le sitemap d'un réseau de mandataires, lu en entier, est la liste de ses
 # annonces en ligne. Signalé le 12 novembre 2026 : une maison IAD de Charny,
 # servie chez nous, renvoyait vers la liste de toutes les annonces IAD. Ni

@@ -130,6 +130,10 @@ def main() -> None:
     aujourd_hui = date.today().isoformat()
     fin = time.monotonic() + args.minutes * 60
     vivants = suspects = injoignables = 0
+    # Les verdicts sont d'abord tous recueillis, puis notés : une mention de
+    # vente ne se juge qu'au regard de tout le passage sur le même site
+    # (voir liens.domaines_ou_la_vente_ne_se_lit_plus).
+    observes: list[tuple[str, str, str]] = []
     for bien in lot:
         if time.monotonic() > fin:
             print("  budget de temps atteint — la suite au prochain passage.")
@@ -146,10 +150,20 @@ def main() -> None:
             tentatives[url] = aujourd_hui
             continue
         etat, motif = liens.verdict(statut, url, url_finale, texte)
-        liens.noter(morts, url, etat, aujourd_hui, motif)
+        observes.append((url, etat, motif))
         verifies[url] = aujourd_hui
         # Le lien a répondu : la trace de ses échecs passés n'a plus d'objet.
         tentatives.pop(url, None)
+
+    illisibles = liens.domaines_ou_la_vente_ne_se_lit_plus(
+        (url, etat) for url, etat, _ in observes)
+    for domaine in sorted(illisibles):
+        print(f"  ⚠ {domaine} : la vente se lit sur presque toutes ses pages — "
+              "le site a changé, pas le marché ; la mention n'est pas retenue.")
+    for url, etat, motif in observes:
+        if etat == "vendu" and liens._domaine(url) in illisibles:
+            etat, motif = "vivant", ""
+        liens.noter(morts, url, etat, aujourd_hui, motif)
         if etat == "vivant":
             vivants += 1
         else:
