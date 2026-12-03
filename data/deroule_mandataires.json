@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 1.7,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.9,
+  "seconde": 1.7,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,70 +23,70 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.9,
+  "seconde": 1.7,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.1,
+  "seconde": 3.6,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 4.5,
+  "seconde": 5.1,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.2,
+  "seconde": 5.7,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.2,
+  "seconde": 5.7,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 5.9,
+  "seconde": 6.2,
   "reseau": "capifrance",
-  "connues": 20171,
-  "ecartees": 2548
+  "connues": 20133,
+  "ecartees": 2511
  },
  {
   "etape": "reseau_debut",
-  "seconde": 5.9,
+  "seconde": 6.2,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.1,
+  "seconde": 6.5,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 19.0,
+  "seconde": 20.6,
   "reseau": "iad",
-  "n": 112406,
+  "n": 111857,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 21.2,
+  "seconde": 22.2,
   "reseau": "iad",
-  "notees": 44
+  "notees": 52
  },
  {
   "etape": "tentative_notee",
-  "seconde": 23.9,
+  "seconde": 24.1,
   "reseau": "iad",
   "departements": 33
  },
@@ -94,87 +94,89 @@
   "etape": "catalogue_relu",
   "seconde": 24.6,
   "reseau": "iad",
-  "connues": 20171,
-  "ecartees": 2548
+  "connues": 20133,
+  "ecartees": 2511
  },
  {
   "etape": "departement",
-  "seconde": 178.3,
+  "seconde": 175.3,
   "reseau": "iad",
-  "departement": "02",
+  "departement": "50",
   "visitees": 50,
-  "gardes": 40,
+  "gardes": 34,
   "tronquee": true,
   "etats": {
-   "garde": 40,
+   "garde": 34,
    "vendu": 9,
-   "ecarte": 1,
+   "ecarte": 7,
    "illisible": 0
   },
   "motifs": {
-   "location": 1
+   "outre_mer": 3,
+   "hors_perimetre": 2,
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "location": "Maison de village 2 pièces de 59 m² à Vic-sur-Aisne (02290)"
+   "outre_mer": "Maison de village 4 pièces de 113 m² à Saint-Joseph (97480)",
+   "hors_perimetre": "109 920 biens immobiliers à vendre",
+   "prix_trop_haut": "Maison 5 pièces de 114 m² à Jullouville (50610)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 326.6,
+  "seconde": 318.2,
   "reseau": "iad",
-  "departement": "39",
+  "departement": "76",
   "visitees": 50,
-  "gardes": 19,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 19,
-   "vendu": 18,
-   "ecarte": 13,
+   "garde": 38,
+   "vendu": 10,
+   "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 5,
-   "prix_trop_haut": 4,
-   "hors_perimetre": 4
+   "hors_perimetre": 2
   },
   "exemples": {
-   "outre_mer": "Maison 4 pièces de 90 m² à Saint-Pierre (97410)",
-   "prix_trop_haut": "Château 21 pièces de 677 m² à Pagney (39350)",
-   "hors_perimetre": "Maison 4 pièces de 82 m² à Rosay (78790)"
+   "hors_perimetre": "Maison 4 pièces de 80 m² à Freneuse (78840)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 541.1,
+  "seconde": 484.7,
   "reseau": "iad",
-  "departement": "41",
+  "departement": "89",
   "visitees": 50,
-  "gardes": 44,
+  "gardes": 39,
   "tronquee": true,
   "etats": {
-   "garde": 44,
-   "vendu": 5,
-   "ecarte": 1,
-   "illisible": 0
+   "garde": 39,
+   "vendu": 8,
+   "ecarte": 2,
+   "illisible": 1
   },
   "motifs": {
+   "location": 1,
    "hors_perimetre": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison traditionnelle 5 pièces de 135 m² à Pouillé (86800)"
+   "location": "Maison de ville 3 pièces de 67 m² à Saint-Julien-du-Sault (89330)",
+   "hors_perimetre": "Maison de ville 2 pièces de 65 m² à Les Ormes (86220)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 604.6,
+  "seconde": 604.9,
   "reseau": "iad",
-  "departement": "45",
-  "visitees": 17,
-  "gardes": 17,
+  "departement": "08",
+  "visitees": 37,
+  "gardes": 32,
   "tronquee": true,
   "etats": {
-   "garde": 17,
-   "vendu": 0,
+   "garde": 32,
+   "vendu": 5,
    "ecarte": 0,
    "illisible": 0
   },
@@ -183,70 +185,53 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 604.6,
+  "seconde": 604.9,
   "reseau": "safti",
   "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 604.9,
+  "seconde": 605.2,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 605.9,
+  "seconde": 606.2,
   "reseau": "safti",
-  "n": 28956,
+  "n": 28988,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 607.0,
+  "seconde": 607.1,
   "reseau": "safti",
-  "notees": 66
+  "notees": 43
  },
  {
   "etape": "tentative_notee",
-  "seconde": 607.9,
+  "seconde": 607.7,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 608.7,
+  "seconde": 608.2,
   "reseau": "safti",
   "connues": 20120,
-  "ecartees": 2506
+  "ecartees": 2513
  },
  {
   "etape": "departement",
-  "seconde": 846.0,
+  "seconde": 788.9,
   "reseau": "safti",
-  "departement": "21",
+  "departement": "28",
   "visitees": 50,
-  "gardes": 50,
+  "gardes": 44,
   "tronquee": true,
   "etats": {
-   "garde": 50,
+   "garde": 44,
    "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "departement",
-  "seconde": 1068.9,
-  "reseau": "safti",
-  "departement": "25",
-  "visitees": 50,
-  "gardes": 43,
-  "tronquee": true,
-  "etats": {
-   "garde": 43,
-   "vendu": 1,
    "ecarte": 6,
    "illisible": 0
   },
@@ -255,30 +240,70 @@
    "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à SAINT-HILAIRE de 89m²",
-   "prix_trop_haut": "Maison à vendre à LE RUSSEY de 805m²"
+   "hors_perimetre": "Maison à vendre à ALLONNES de 195m²",
+   "prix_trop_haut": "Maison à vendre à TILLAY-LE-PENEUX de 280m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1203.9,
+  "seconde": 976.2,
   "reseau": "safti",
-  "departement": "27",
-  "visitees": 31,
-  "gardes": 31,
+  "departement": "36",
+  "visitees": 50,
+  "gardes": 48,
   "tronquee": true,
   "etats": {
-   "garde": 31,
+   "garde": 48,
+   "vendu": 1,
+   "ecarte": 0,
+   "illisible": 1
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "departement",
+  "seconde": 1144.3,
+  "reseau": "safti",
+  "departement": "61",
+  "visitees": 50,
+  "gardes": 39,
+  "tronquee": true,
+  "etats": {
+   "garde": 39,
+   "vendu": 4,
+   "ecarte": 6,
+   "illisible": 1
+  },
+  "motifs": {
+   "prix_trop_haut": 1,
+   "hors_perimetre": 5
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à BAGNOLES DE L'ORNE NORMANDIE de 790m²",
+   "hors_perimetre": "Maison à vendre à AUBUSSON de 95m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1203.7,
+  "reseau": "safti",
+  "departement": "62",
+  "visitees": 16,
+  "gardes": 15,
+  "tronquee": true,
+  "etats": {
+   "garde": 15,
    "vendu": 0,
    "ecarte": 0,
-   "illisible": 0
+   "illisible": 1
   },
   "motifs": {},
   "exemples": {}
  },
  {
   "etape": "fin",
-  "seconde": 1203.9,
-  "gardes": 244
+  "seconde": 1203.7,
+  "gardes": 289
  }
 ]
