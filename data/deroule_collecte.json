@@ -1,640 +1,25 @@
 {
- "minutes": 28.1,
+ "minutes": 28.0,
  "agences": [
   {
-   "agence": "Century 21",
-   "secondes": 46,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 32,
-   "sitemap": "ok 32",
-   "deja_ecartees": 7
-  },
-  {
-   "agence": "Champanelle Immobilier",
-   "secondes": 38,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap_dates": 19,
-   "sitemap": "ok 19",
-   "deja_ecartees": 3
-  },
-  {
-   "agence": "Château-Thierry Immobilier",
-   "secondes": 1,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "illisible",
-   "sitemap": "injoignable (ConnectionError)",
-   "index_statut": "Error"
-  },
-  {
-   "agence": "Clic house",
+   "agence": "Girault Immo",
    "secondes": 48,
    "pages": 11,
    "gardes": 8,
-   "vendus": 1,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 37,
-   "sitemap_dates": 57,
-   "sitemap": "ok 57",
-   "deja_ecartees": 4,
-   "motifs": {
-    "prix_trop_haut": 2
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.clichouse.fr/vente/-/522-donville-les-bains/vue-mer-panoramique-maison-d-architecte-9-pieces-prestations-haut-de-gamme-prestige/6585-propriete",
-     "titre": "VUE MER PANORAMIQUE – MAISON D’ARCHITECTE 9 PIÈCES – PRESTATIONS HAUT DE GAMME."
-    }
-   }
-  },
-  {
-   "agence": "Concept Immo 54",
-   "secondes": 55,
-   "pages": 9,
-   "gardes": 7,
-   "vendus": 0,
+   "vendus": 3,
    "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 500,
-   "sitemap": "HTTP 500",
-   "index_statut": 200,
-   "index_titre": "Agence immobilière à Toul et Saizerais | Concept Immo 54",
-   "deja_ecartees": 2,
-   "illisible_exemple": {
-    "url": "https://concept-immo54.fr/biens-loues/1",
-    "cause": "aucune annonce lue",
-    "titre": "Biens immobiliers déjà loués | Concept Immo 54",
-    "octets": 576630
-   }
-  },
-  {
-   "agence": "Concordis",
-   "secondes": 70,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 107,
-   "sitemap": "ok 93",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Coup de Coeur Immo",
-   "secondes": 39,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 15,
-   "sitemap_dates": 16,
-   "sitemap": "ok 16",
-   "deja_ecartees": 6
-  },
-  {
-   "agence": "Cv Immobilier",
-   "secondes": 46,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 14,
-   "sitemap_dates": 43,
-   "sitemap": "ok 43",
-   "deja_ecartees": 1,
-   "illisible_exemple": {
-    "url": "https://www.cvimmobilier.fr/biens-vendus/1",
-    "cause": "aucune annonce lue",
-    "titre": "0 biens vendus | CV Immobilier",
-    "octets": 187519
-   },
-   "motifs": {
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.cvimmobilier.fr/nos-actualites/vendre-sa-maison-a-louviers-les-7-erreurs-de-renovation-qui-peuvent-vous-couter-cher.html",
-     "titre": "Selling your house in Louviers: 7 renovation mistakes that can cost you early"
-    }
-   }
-  },
-  {
-   "agence": "Cyril Thienpont Immobilier",
-   "secondes": 78,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 36,
-   "sitemap": "ok 109",
-   "deja_ecartees": 13,
-   "illisible_exemple": {
-    "url": "https://www.ctimmo.fr/vente/maison-individuelle-8-pieces-noyelles-sur-mer-80860,VM1996",
-    "cause": "aucune annonce lue",
-    "titre": "Cyril Thienpont Immobilier Agence Immobilière ABBEVILLE",
-    "octets": 897787
-   }
-  },
-  {
-   "agence": "Côté Ouest Immobilier",
-   "secondes": 92,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 75,
-   "sitemap": "ok 83",
-   "deja_ecartees": 5,
-   "motifs": {
-    "prix_trop_haut": 2
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.cote-ouest-immo.fr/vente/maison-7-pieces-saint-martin-du-manoir-76290,VM4952",
-     "titre": "SAINT MARTIN DU MANOIR"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://www.cote-ouest-immo.fr/vente/maison-individuelle-3-pieces-le-havre-76600,VM5384",
-    "cause": "aucune annonce lue",
-    "titre": "408 - Délais d'attente dépassé",
-    "octets": 47735
-   }
-  },
-  {
-   "agence": "Damonte Immobilier",
-   "secondes": 5,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "sans <loc>",
-   "index_statut": 200,
-   "index_titre": "Agence immobilière à Troyes depuis 1965 | Groupe Damonte"
-  },
-  {
-   "agence": "De Noray Immobilier",
-   "secondes": 51,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 40,
-   "sitemap_dates": 85,
-   "sitemap": "ok 85",
-   "deja_ecartees": 4,
-   "motifs": {
-    "prix_trop_haut": 2,
-    "titre_hors_cible:maison a renover + dependances + terrain": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.denoray-immobilier.com/vente/1755-amboise/maison/t10/4989-propriete-avec-piscine-tennis-et-gites-sur-2-7-hectares/",
-     "titre": "propriété avec piscine , tennis et gites sur 2,7 hectares."
-    },
-    "titre_hors_cible:maison a renover + dependances + terrain": {
-     "url": "https://www.denoray-immobilier.com/vente/90-neuvy-le-roi/maison/t3/14017-maison-a-renover-dependances-terrain/",
-     "titre": "Maison à rénover + dépendances + Terrain"
-    }
-   }
-  },
-  {
-   "agence": "Delafosse & Associée",
-   "secondes": 49,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 170,
-   "sitemap_dates": 431,
-   "sitemap": "ok 431",
-   "deja_ecartees": 5,
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://delafosse.immo/annonces/demeure-de-caractere-avec-jardin/",
-     "titre": "DEMEURE DE CARACTÈRE AVEC JARDIN - Delafosse & Associée"
-    }
-   }
-  },
-  {
-   "agence": "Delaitre immobilier",
-   "secondes": 133,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 12,
-   "sitemap_dates": 347,
-   "sitemap": "ok 348",
-   "deja_ecartees": 34,
-   "motifs": {
-    "prix_trop_haut": 1,
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.delaitreimmobilier.fr/biens/402/bien-exceptionnel-sur-site-exceptionnel-maison-ancienne-renovee-avec-vue-incroyable",
-     "titre": "Bien exceptionnel sur site exceptionnel, maison ancienne rénovée avec vue incroyable , stationnements, jardin"
-    },
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.delaitreimmobilier.fr/biens/427/mont-saint-aignan-maison-de-qualite-calme-lumineuse-de-170-m2",
-     "titre": "mont Saint Aignan Maison de qualité calme, lumineuse de 170 m2"
-    }
-   }
-  },
-  {
-   "agence": "Deletan Immobilier",
-   "secondes": 54,
-   "pages": 18,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 9,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "ok 34",
-   "adresses_ecartees": 2,
-   "sitemap_dates": 34,
-   "deja_ecartees": 1,
-   "motifs": {
-    "prix_trop_haut": 9
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://deletang-immobilier.com/nos-biens/contemporaine-de-plain-pied-d-rsquo-architecte-parc-1-hectare-7-120",
-     "titre": "Deletang Immobilier : des demeures d"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://deletang-immobilier.com/nos-biens/hyper-centre-tours-appartement-t2-de-charme-129",
-    "cause": "aucune annonce lue",
-    "titre": "Deletang Immobilier : des demeures d'exception",
-    "octets": 72431
-   }
-  },
-  {
-   "agence": "Demeures du Perche et de Normandie",
-   "secondes": 25,
-   "pages": 3,
-   "gardes": 3,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 1,
    "sitemap_dates": 30,
    "sitemap": "ok 30",
-   "deja_ecartees": 20
-  },
-  {
-   "agence": "Demonchy",
-   "secondes": 71,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 28,
-   "sitemap": "ok 71",
-   "deja_ecartees": 23,
-   "illisible_exemple": {
-    "url": "https://www.agence-demonchy.fr/nos-biens-vendus/",
-    "cause": "aucune annonce lue",
-    "titre": "appartements, maisons, terrains vendu à Aumale,Poix de Picardie | %site_title%",
-    "octets": 156281
-   }
-  },
-  {
-   "agence": "Dorimmo",
-   "secondes": 38,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap_dates": 210,
-   "sitemap": "ok 210",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Du Côté de Chez Vous",
-   "secondes": 41,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 172,
-   "sitemap_dates": 333,
-   "sitemap": "ok 333",
-   "deja_ecartees": 6
-  },
-  {
-   "agence": "E&B Immo",
-   "secondes": 37,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 103,
-   "sitemap_dates": 63,
-   "sitemap": "ok 63"
-  },
-  {
-   "agence": "Echinard",
-   "secondes": 8,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "HTTP 404",
-   "index_statut": 429,
-   "index_titre": ""
-  },
-  {
-   "agence": "Eco Immo 60",
-   "secondes": 29,
-   "pages": 6,
-   "gardes": 6,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap_dates": 24,
-   "sitemap": "ok 24",
    "deja_ecartees": 3
   },
   {
-   "agence": "Ernoult Immobilier",
-   "secondes": 43,
-   "pages": 5,
-   "gardes": 4,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 18,
-   "sitemap": "ok 60",
-   "deja_ecartees": 55,
-   "illisible_exemple": {
-    "url": "https://www.ernoult-immobilier.fr/vente/,VM382",
-    "cause": "aucune annonce lue",
-    "titre": "FREDERIQUE ERNOULT IMMOBILIER",
-    "octets": 855923
-   }
-  },
-  {
-   "agence": "Espace Pro",
-   "secondes": 57,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 96,
-   "sitemap_dates": 194,
-   "sitemap": "ok 194",
-   "deja_ecartees": 16,
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.espacepro-immobilier.fr/propriete/maison-a-vendre-beaumont-en-auge/",
-     "titre": "Maison à vendre Beaumont-en-Auge"
-    }
-   }
-  },
-  {
-   "agence": "Espaces Atypiques",
-   "secondes": 69,
-   "pages": 13,
-   "gardes": 4,
-   "vendus": 1,
-   "ecartes": 1,
-   "illisibles": 7,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap_dates": 32,
-   "sitemap": "ok 31",
-   "deja_ecartees": 18,
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.espaces-atypiques.com/architecture-et-inspiration/biens-professionnels-atypiques-a-vendre/",
-     "titre": "Immobilier professionnel : 5 biens atypiques à vendre pour entreprendre autrement"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://www.espaces-atypiques.com/architecture-et-inspiration/maison-atypique-cap-ferret-renovation/",
-    "cause": "aucune annonce lue",
-    "titre": "Visite d'une maison atypique rénovée au Cap Ferret par un architecte",
-    "octets": 172691
-   }
-  },
-  {
-   "agence": "Estime",
-   "secondes": 39,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 127,
-   "sitemap_dates": 59,
-   "sitemap": "ok 59",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Flix'immo",
-   "secondes": 46,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap_dates": 15,
-   "sitemap": "ok 15"
-  },
-  {
-   "agence": "Flo Immobilier",
-   "secondes": 50,
-   "pages": 12,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 4,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 116,
-   "sitemap_dates": 32,
-   "sitemap": "ok 32",
-   "deja_ecartees": 20,
-   "motifs": {
-    "prix_trop_haut": 4
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://flo-immobilier.fr/vente/14-calvados/13-bieville-beuville/maison-a-vendre-bieville-beuville/623-maison",
-     "titre": "Maison à vendre Biéville-Beuville"
-    }
-   }
-  },
-  {
-   "agence": "Foch immobilier",
-   "secondes": 44,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 1,
-   "sitemap": "ok 46",
-   "deja_ecartees": 1,
-   "motifs": {
-    "titre_hors_cible:appartement": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.fochimmobilier.com/biens/5225-exclusivite-les-gobelins-appartement-avec-ascenseur",
-     "titre": "EXCLUSIVITE LES GOBELINS - APPARTEMENT AVEC ASCENSEUR"
-    }
-   }
-  },
-  {
-   "agence": "Fontette Immobilier",
-   "secondes": 98,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 44,
-   "sitemap": "ok 77",
-   "deja_ecartees": 6,
-   "motifs": {
-    "prix_trop_haut": 3
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.fontette-immobilier.fr/vente/maison-individuelle-8-pieces-caen-14000,VM296",
-     "titre": "Maison individuelle à vendre, 8 pièces - Caen 14000"
-    }
-   }
-  },
-  {
-   "agence": "France Pro Immobilier",
-   "secondes": 2,
+   "agence": "Graupera Immobilier",
+   "secondes": 7,
    "pages": 0,
    "gardes": 0,
    "vendus": 0,
@@ -643,43 +28,38 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 4,
-   "sitemap_dates": 2,
-   "sitemap": "ok 2",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "France4U",
-   "secondes": 6,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "sans <loc>",
+   "adresses_ecartees": 5,
+   "sitemap": "aucune page de bien",
    "index_statut": 200,
-   "index_titre": "France4u a définitivement fermé"
+   "index_titre": "Immobilière Graupera"
   },
   {
-   "agence": "Frère Immobilier",
-   "secondes": 72,
-   "pages": 45,
-   "gardes": 0,
-   "vendus": 45,
-   "ecartes": 0,
+   "agence": "Groupe Centrum",
+   "secondes": 56,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "sitemap_dates": 40,
-   "sitemap": "ok 53",
-   "deja_ecartees": 2
+   "adresses_ecartees": 119,
+   "sitemap_dates": 42,
+   "sitemap": "ok 42",
+   "deja_ecartees": 4,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.centrum-immobilier.fr/vente/-/villa/t15/87044-villa-de-luxe-en-vente-proche-plage-7-chambres/",
+     "titre": "Villa de luxe en vente, proche plage 7 chambres"
+    }
+   }
   },
   {
-   "agence": "GIN Immobilier",
+   "agence": "Groupe123immo",
    "secondes": 42,
    "pages": 8,
    "gardes": 8,
@@ -689,25 +69,657 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 115,
-   "sitemap_dates": 197,
-   "sitemap": "ok 197",
+   "adresses_ecartees": 78,
+   "sitemap_dates": 224,
+   "sitemap": "ok 224",
+   "deja_ecartees": 2
+  },
+  {
+   "agence": "Gueudry",
+   "secondes": 51,
+   "pages": 11,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 3,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap_dates": 165,
+   "sitemap": "ok 165",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.gueudry.fr/maison-neuve-construction/",
+    "cause": "aucune annonce lue",
+    "titre": "Maison neuve construction : les étapes clés | Gueudry",
+    "octets": 104065
+   }
+  },
+  {
+   "agence": "HF Immobilier",
+   "secondes": 23,
+   "pages": 4,
+   "gardes": 4,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 7,
+   "sitemap_dates": 5,
+   "sitemap": "ok 5",
+   "deja_ecartees": 1
+  },
+  {
+   "agence": "Habitat Immobilier",
+   "secondes": 71,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 57,
+   "sitemap": "ok 132"
+  },
+  {
+   "agence": "Homeloop",
+   "secondes": 45,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 124,
+   "sitemap_dates": 84,
+   "sitemap": "ok 84",
+   "deja_ecartees": 3
+  },
+  {
+   "agence": "Hoste Immobilier",
+   "secondes": 34,
+   "pages": 6,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 11,
+   "sitemap_dates": 6,
+   "sitemap": "ok 8",
+   "deja_ecartees": 2
+  },
+  {
+   "agence": "Ideal",
+   "secondes": 3,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "ok 4",
+   "sitemap_dates": 4,
    "deja_ecartees": 4
   },
   {
-   "agence": "GSM Immobilier",
-   "secondes": 61,
+   "agence": "Ifc Conseils",
+   "secondes": 32,
+   "pages": 8,
+   "gardes": 5,
+   "vendus": 0,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "ok 8",
+   "motifs": {
+    "titre_hors_cible:appartement": 1,
+    "titre_hors_cible:appartements": 1,
+    "titre_hors_cible:studio": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.ifcconseils.fr/biens/APA202615314",
+     "titre": "Appartement de 121 m² avec 3 chambres - IFC conseils immobilier"
+    },
+    "titre_hors_cible:appartements": {
+     "url": "https://www.ifcconseils.fr/biens/API202615326",
+     "titre": "Immeuble 2 appartements + 7 garages - IFC conseils immobilier"
+    },
+    "titre_hors_cible:studio": {
+     "url": "https://www.ifcconseils.fr/biens/APA202615329",
+     "titre": "Studio avec parking - IFC conseils immobilier"
+    }
+   }
+  },
+  {
+   "agence": "Lecoeur Immobilier",
+   "secondes": 15,
    "pages": 7,
-   "gardes": 6,
-   "vendus": 1,
+   "gardes": 0,
+   "vendus": 0,
    "ecartes": 0,
+   "illisibles": 7,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap_dates": 8,
+   "sitemap": "ok 8",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.lecoeurtransactions.fr/annonces-divers",
+    "cause": "aucune annonce lue",
+    "titre": "Divers | LECOEUR IMMOBILIER",
+    "octets": 101847
+   }
+  },
+  {
+   "agence": "Leforestier Immobilier",
+   "secondes": 132,
+   "pages": 45,
+   "gardes": 0,
+   "vendus": 45,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 553,
+   "sitemap_dates": 711,
+   "sitemap": "ok 711",
+   "deja_ecartees": 279,
+   "vendus_dans_l_adresse": 3
+  },
+  {
+   "agence": "Lelièvre immobilier",
+   "secondes": 45,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 288,
+   "sitemap_dates": 110,
+   "sitemap": "ok 110"
+  },
+  {
+   "agence": "Lemaistre Immobilier Yvetot",
+   "secondes": 55,
+   "pages": 11,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 6,
+   "sitemap": "ok 434",
+   "deja_ecartees": 16,
+   "illisible_exemple": {
+    "url": "https://www.lemaistre-immo.fr/fr/vendre-bien-immobilier-le-havre.htm",
+    "cause": "aucune annonce lue",
+    "titre": "Agence Immobilière Le Havre - Lemaistre immobilier Le Havre et sa périphérie",
+    "octets": 48411
+   },
+   "motifs": {
+    "titre_hors_cible:appartement": 1,
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.lemaistre-immo.fr/vente-achat/appartement-sainte-adresse-76310/61830588.htm",
+     "titre": "vente achat Appartement SAINTE ADRESSE 76310"
+    },
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.lemaistre-immo.fr/vente-achat/terrain-goderville-76110/60210353.htm",
+     "titre": "vente achat Terrain GODERVILLE 76110"
+    }
+   }
+  },
+  {
+   "agence": "Les Artisans 2 l'immobilier",
+   "secondes": 34,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "ok 35",
+   "deja_ecartees": 4
+  },
+  {
+   "agence": "Les Clés de la Suisse Normande",
+   "secondes": 0,
+   "pages": 0,
+   "gardes": 0,
+   "fin": "robots.txt interdit",
+   "robots": "interdit"
+  },
+  {
+   "agence": "Les Clés du Littoral",
+   "secondes": 77,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 21,
+   "sitemap": "ok 53",
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lesclesdulittoral.com/vente/maison-ancienne-7-pieces-luc-sur-mer-14530,VM302",
+     "titre": "Propriété de caractère à 100mètres de la mer"
+    }
+   }
+  },
+  {
+   "agence": "Les nouvelles pépites",
+   "secondes": 104,
+   "pages": 13,
+   "gardes": 8,
+   "vendus": 2,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 87,
+   "sitemap": "ok 181",
+   "deja_ecartees": 104,
+   "motifs": {
+    "prix_trop_haut": 3
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lesnouvellespepitesimmo.fr/vente/maison-individuelle-5-pieces-wasquehal-59290,VM1043",
+     "titre": "Maison individuelle 177 m² – 5 pièces – Jardin 1800 m² – Garages & stationnements privatifs – Wasquehal Boers"
+    }
+   }
+  },
+  {
+   "agence": "Nathalie Forest",
+   "secondes": 107,
+   "pages": 45,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 37,
+   "illisibles": 2,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 213,
+   "sitemap_dates": 133,
+   "sitemap": "ok 133",
+   "deja_ecartees": 3,
+   "motifs": {
+    "ni_surface_ni_prix_credible": 5,
+    "prix_trop_haut": 32
+   },
+   "ecartes_exemples": {
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.nathalieforest-sothebysrealty.com/fr/propriete-exception/&amp;new_research=1",
+     "titre": "Nos propriétés d'exception"
+    },
+    "prix_trop_haut": {
+     "url": "https://www.nathalieforest-sothebysrealty.com/fr/nos-biens/ref-nf1-5649/vente-maison-de-luxe-wervicq-sud-12-pieces-6-chambres-59117/",
+     "titre": "Vente Maison de luxe Wervicq-Sud 12 Pièces 428 m²"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://www.nathalieforest-sothebysrealty.com/fr/vente-propriete-wazemmes-immobilier-lille/&amp;new_research=1",
+    "cause": "aucune annonce lue",
+    "titre": "Immobilier Wazemmes",
+    "octets": 260802
+   }
+  },
+  {
+   "agence": "Normandie maisons individuelles",
+   "secondes": 45,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 404,
+   "sitemap": "ok 24",
+   "sitemap_dates": 24
+  },
+  {
+   "agence": "Novadimm",
+   "secondes": 77,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 68,
+   "sitemap": "ok 68"
+  },
+  {
+   "agence": "Nuances Immobilières",
+   "secondes": 86,
+   "pages": 2,
+   "gardes": 0,
+   "vendus": 2,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 282,
+   "sitemap_dates": 28,
+   "sitemap": "ok 28",
+   "deja_ecartees": 26
+  },
+  {
+   "agence": "OXIA Rouen",
+   "secondes": 43,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 98,
+   "sitemap": "ok 112",
+   "deja_ecartees": 3,
+   "motifs": {
+    "prix_trop_haut": 1,
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.oxia.fr/biens/espace-polyvalent-paris-10eme-canal-saint-martin-2716",
+     "titre": "Espace polyvalent Paris 10ème - Canal Saint-Martin - oxia"
+    },
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.oxia.fr/biens/pharmacie-en-vente-3456",
+     "titre": "Pharmacie en vente - oxia"
+    }
+   }
+  },
+  {
+   "agence": "Office B.",
+   "secondes": 36,
+   "pages": 6,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 404,
+   "sitemap": "ok 20",
+   "adresses_ecartees": 7,
+   "sitemap_dates": 20,
+   "deja_ecartees": 2
+  },
+  {
+   "agence": "Opidom",
+   "secondes": 23,
+   "pages": 5,
+   "gardes": 3,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
+   "sitemap": "ok 5",
+   "motifs": {
+    "prix_trop_haut": 1,
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.opidom-immobilier.fr/acheter/maison-de-maitre-vieux-lille/",
+     "titre": "MAISON DE MAÎTRE – VIEUX LILLE"
+    },
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.opidom-immobilier.fr/acheter/maison-de-caractere-a-renover-centre-de-phalempin/",
+     "titre": "Maison de caractère à rénover – Centre de Phalempin"
+    }
+   }
+  },
+  {
+   "agence": "Orpi",
+   "secondes": 37,
+   "pages": 6,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 17,
+   "sitemap": "ok 153",
+   "deja_ecartees": 1
+  },
+  {
+   "agence": "Orpi",
+   "secondes": 49,
+   "pages": 9,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 9,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 4,
+   "sitemap": "ok 9",
+   "illisible_exemple": {
+    "url": "https://www.inhome-immobilier.fr/vente/maison-mitoyenne-1-cote-3-pieces-tricot-60420,VM272",
+    "cause": "aucune annonce lue",
+    "titre": "",
+    "octets": 205
+   }
+  },
+  {
+   "agence": "Ozenne immobilier",
+   "secondes": 8,
+   "pages": 2,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 68,
+   "sitemap_dates": 26,
+   "sitemap": "ok 26",
+   "deja_ecartees": 24,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.ozenne-immobilier.fr/vente/14-calvados/1-benerville-sur-mer/1-maison/t3/706-maison-3-pieces-plage-a-pied/",
+     "titre": "Maison 3 pièces | Plage à pied"
+    }
+   }
+  },
+  {
+   "agence": "PBH Immo",
+   "secondes": 51,
+   "pages": 9,
+   "gardes": 4,
+   "vendus": 3,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "aucune page de bien",
+   "index_statut": 200,
+   "index_titre": "Accueil | PBH",
+   "deja_ecartees": 1,
+   "motifs": {
+    "titre_hors_cible:appartements": 1,
+    "titre_hors_cible:studio": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartements": {
+     "url": "https://pbh-immo.com/fr/propriete/vente+maison+bouxwiller+85321867",
+     "titre": "BOUXWILLER (67) - Immeuble avec 2 Appartements et Petit Maison sur 2.97 ares"
+    },
+    "titre_hors_cible:studio": {
+     "url": "https://pbh-immo.com/fr/propriete/location+appartement+saint-etienne+saint-etienne-centre-ville-studio-27-m2-1er-etage-sans-ascenseur+87124687",
+     "titre": "Saint-Etienne Centre Ville Studio 27 m2 1er étage sans ascenseur"
+    }
+   }
+  },
+  {
+   "agence": "Paffoni Immobilier",
+   "secondes": 53,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 25,
+   "sitemap_dates": 17,
+   "sitemap": "ok 17",
+   "deja_ecartees": 2,
+   "illisible_exemple": {
+    "url": "https://www.paffoni-immo.com/biens-vendus/1",
+    "cause": "aucune annonce lue",
+    "titre": "Nos biens vendus | Paffoni Immobilier",
+    "octets": 140754
+   }
+  },
+  {
+   "agence": "Paillette Immobilier",
+   "secondes": 76,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 130,
+   "sitemap": "ok 249",
+   "deja_ecartees": 17,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.pailletteimmobilier.fr/vente/maison-bourgeoise-8-pieces-fontaine-la-mallet-76290,VM36895",
+     "titre": "Maison bourgeoise à vendre, 8 pièces - Fontaine-la-Mallet 76290"
+    }
+   }
+  },
+  {
+   "agence": "Panther'Immo",
+   "secondes": 42,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 28,
+   "sitemap_dates": 21,
+   "sitemap": "ok 21",
+   "deja_ecartees": 2,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.pantherimmo.com/vente/347-st-jean-st-germain/propriete/t15/172-situation-unique-et-rare-propriete-composee-de-3-maisons-salle-de-reception-terrain-12000m2/",
+     "titre": "Propriete 15pièce(s) 10chambre(s) 310 m² Saint-Jean-Saint-Germain (37600)"
+    }
+   }
+  },
+  {
+   "agence": "Pas-de-Calais Habitat (Bailleur social)",
+   "secondes": 52,
+   "pages": 8,
+   "gardes": 5,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 3,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 74,
+   "sitemap_dates": 9,
+   "sitemap": "ok 9",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.pasdecalais-habitat.fr/je-cherche-un-local-professionnel/annonces-pro/",
+    "cause": "aucune annonce lue",
+    "titre": "Nos biens pour les pros - Pas-de-Calais habitat",
+    "octets": 177449
+   }
+  },
+  {
+   "agence": "Pays d'Auge Sotheby's International Realty",
+   "secondes": 18,
+   "pages": 4,
+   "gardes": 2,
+   "vendus": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 102,
-   "sitemap": "ok 255",
-   "deja_ecartees": 67
+   "adresses_ecartees": 109,
+   "sitemap_dates": 93,
+   "sitemap": "ok 93",
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.paysdauge-sothebysrealty.com/fr/nos-biens/ref-de2-803/vente-maison-pont-l-eveque-9-pieces-7-chambres-14130/",
+     "titre": "Vente Maison Pont-l'Évêque 9 Pièces 250 m²"
+    }
+   }
   }
  ]
 }
