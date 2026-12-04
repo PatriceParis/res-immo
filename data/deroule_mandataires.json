@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.1,
+  "seconde": 1.4,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.1,
+  "seconde": 1.4,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,239 +23,310 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.1,
+  "seconde": 1.4,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.9,
+  "seconde": 2.9,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.4,
+  "seconde": 4.2,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.1,
+  "seconde": 4.8,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.1,
+  "seconde": 4.8,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.7,
+  "seconde": 5.2,
   "reseau": "capifrance",
-  "connues": 20191,
-  "ecartees": 2522
+  "connues": 20247,
+  "ecartees": 2505
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.7,
+  "seconde": 5.2,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.2,
+  "seconde": 5.3,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 29.9,
+  "seconde": 16.9,
   "reseau": "iad",
   "n": 111829,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 31.9,
+  "seconde": 18.3,
   "reseau": "iad",
-  "notees": 73
+  "notees": 68
  },
  {
   "etape": "tentative_notee",
-  "seconde": 34.3,
+  "seconde": 20.1,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 34.9,
+  "seconde": 20.5,
   "reseau": "iad",
-  "connues": 20191,
-  "ecartees": 2522
+  "connues": 20247,
+  "ecartees": 2505
  },
  {
   "etape": "departement",
-  "seconde": 256.1,
+  "seconde": 151.5,
   "reseau": "iad",
-  "departement": "10",
-  "visitees": 50,
-  "gardes": 43,
-  "tronquee": true,
-  "etats": {
-   "garde": 43,
-   "vendu": 6,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Gîte 2 pièces de 77 m² à Poligny (77167)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 454.2,
-  "reseau": "iad",
-  "departement": "51",
+  "departement": "55",
   "visitees": 50,
   "gardes": 37,
   "tronquee": true,
   "etats": {
    "garde": 37,
-   "vendu": 9,
-   "ecarte": 4,
+   "vendu": 10,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4
+   "hors_perimetre": 2,
+   "titre_hors_cible:terrain": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 3 pièces de 80 m² à PRINGY (77310)"
+   "hors_perimetre": "110 063 biens immobiliers à vendre",
+   "titre_hors_cible:terrain": "Terrain de 3 006 m² à Chauvency-le-Château (55600)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 608.0,
+  "seconde": 294.0,
   "reseau": "iad",
-  "departement": "54",
-  "visitees": 36,
-  "gardes": 28,
+  "departement": "57",
+  "visitees": 50,
+  "gardes": 37,
   "tronquee": true,
   "etats": {
-   "garde": 28,
-   "vendu": 6,
+   "garde": 37,
+   "vendu": 12,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 1
+  },
+  "exemples": {
+   "location": "Maison de village 4 pièces de 95 m² à Lachambre (57730)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 424.6,
+  "reseau": "iad",
+  "departement": "59",
+  "visitees": 50,
+  "gardes": 37,
+  "tronquee": true,
+  "etats": {
+   "garde": 37,
+   "vendu": 11,
    "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 2
+   "location": 1,
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison traditionnelle 4 pièces de 83 m² à Ferrières (17170)"
+   "location": "Maison de ville 6 pièces de 118 m² à Maubeuge (59600)",
+   "prix_trop_haut": "Ferme 10 pièces de 389 m² à La Gorgue (59253)"
   }
  },
  {
+  "etape": "departement",
+  "seconde": 558.4,
+  "reseau": "iad",
+  "departement": "60",
+  "visitees": 50,
+  "gardes": 33,
+  "tronquee": true,
+  "etats": {
+   "garde": 33,
+   "vendu": 13,
+   "ecarte": 4,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 2,
+   "location": 2
+  },
+  "exemples": {
+   "hors_perimetre": "110 063 biens immobiliers à vendre",
+   "location": "Maison 6 pièces de 121 m² à Antheuil-Portes (60162)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 604.7,
+  "reseau": "iad",
+  "departement": "61",
+  "visitees": 16,
+  "gardes": 16,
+  "tronquee": true,
+  "etats": {
+   "garde": 16,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
   "etape": "reseau_debut",
-  "seconde": 608.0,
+  "seconde": 604.7,
   "reseau": "safti",
-  "part_secondes": 594
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 608.7,
+  "seconde": 605.1,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 610.0,
+  "seconde": 606.0,
   "reseau": "safti",
   "n": 28979,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 611.0,
+  "seconde": 606.8,
   "reseau": "safti",
-  "notees": 82
+  "notees": 78
  },
  {
   "etape": "tentative_notee",
-  "seconde": 611.7,
+  "seconde": 607.4,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 612.3,
+  "seconde": 607.8,
   "reseau": "safti",
-  "connues": 20167,
-  "ecartees": 2499
+  "connues": 20282,
+  "ecartees": 2556
  },
  {
   "etape": "departement",
-  "seconde": 839.8,
+  "seconde": 769.8,
   "reseau": "safti",
-  "departement": "70",
+  "departement": "37",
   "visitees": 50,
-  "gardes": 44,
+  "gardes": 46,
   "tronquee": true,
   "etats": {
-   "garde": 44,
+   "garde": 46,
    "vendu": 1,
-   "ecarte": 5,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5
+   "prix_trop_haut": 3
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à LA ROCHELLE de 105m²"
+   "prix_trop_haut": "Maison à vendre à CHEMILLE-SUR-DEME de 478m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1101.3,
+  "seconde": 925.3,
   "reseau": "safti",
-  "departement": "02",
+  "departement": "39",
   "visitees": 50,
-  "gardes": 50,
+  "gardes": 42,
   "tronquee": true,
   "etats": {
-   "garde": 50,
-   "vendu": 0,
-   "ecarte": 0,
+   "garde": 42,
+   "vendu": 1,
+   "ecarte": 7,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 2
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à SAINT-PIERRE de 103m²",
+   "prix_trop_haut": "Maison à vendre à NEUVILLEY de 485m²"
+  }
  },
  {
   "etape": "departement",
-  "seconde": 1202.3,
+  "seconde": 1088.6,
   "reseau": "safti",
-  "departement": "08",
-  "visitees": 21,
-  "gardes": 20,
+  "departement": "54",
+  "visitees": 50,
+  "gardes": 47,
   "tronquee": true,
   "etats": {
-   "garde": 20,
+   "garde": 47,
+   "vendu": 2,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à DOMMARTEMONT de 196m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1201.9,
+  "reseau": "safti",
+  "departement": "55",
+  "visitees": 34,
+  "gardes": 34,
+  "tronquee": true,
+  "etats": {
+   "garde": 34,
    "vendu": 0,
    "ecarte": 0,
-   "illisible": 1
+   "illisible": 0
   },
   "motifs": {},
   "exemples": {}
  },
  {
   "etape": "fin",
-  "seconde": 1202.3,
-  "gardes": 222
+  "seconde": 1201.9,
+  "gardes": 329
  }
 ]
