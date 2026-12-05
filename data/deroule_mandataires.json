@@ -23,91 +23,303 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.0,
+  "seconde": 1.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.7,
+  "seconde": 3.3,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.5,
+  "seconde": 4.6,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.1,
+  "seconde": 5.4,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.2,
+  "seconde": 5.4,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.8,
+  "seconde": 6.0,
   "reseau": "capifrance",
-  "connues": 20452,
-  "ecartees": 2568
+  "connues": 20438,
+  "ecartees": 2586
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.8,
+  "seconde": 6.0,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.1,
+  "seconde": 6.2,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.1,
+  "seconde": 19.2,
   "reseau": "iad",
   "n": 111962,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 24.1,
+  "seconde": 21.4,
   "reseau": "iad",
-  "notees": 99
+  "notees": 38
  },
  {
   "etape": "tentative_notee",
-  "seconde": 26.4,
+  "seconde": 24.0,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 27.0,
+  "seconde": 24.7,
   "reseau": "iad",
-  "connues": 20452,
-  "ecartees": 2568
+  "connues": 20438,
+  "ecartees": 2586
  },
  {
   "etape": "departement",
-  "seconde": 179.4,
+  "seconde": 151.9,
   "reseau": "iad",
-  "departement": "14",
+  "departement": "53",
   "visitees": 50,
-  "gardes": 36,
+  "gardes": 31,
   "tronquee": true,
   "etats": {
-   "garde": 36,
-   "vendu": 13,
+   "garde": 31,
+   "vendu": 12,
+   "ecarte": 7,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1,
+   "hors_perimetre": 6
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison de ville 10 pièces de 309 m² à Laval (53000)",
+   "hors_perimetre": "Maison 6 pièces de 145 m² à Saint-Erblon (35230)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 284.7,
+  "reseau": "iad",
+  "departement": "62",
+  "visitees": 50,
+  "gardes": 34,
+  "tronquee": true,
+  "etats": {
+   "garde": 34,
+   "vendu": 14,
+   "ecarte": 2,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 1,
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "location": "Maison de ville 3 pièces de 68 m² à Arras (62000)",
+   "hors_perimetre": "Maison 4 pièces de 65 m² à Drocourt (78440)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 408.9,
+  "reseau": "iad",
+  "departement": "70",
+  "visitees": 50,
+  "gardes": 32,
+  "tronquee": true,
+  "etats": {
+   "garde": 32,
+   "vendu": 9,
+   "ecarte": 9,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 9
+  },
+  "exemples": {
+   "hors_perimetre": "Maison de ville 4 pièces de 165 m² à Flagy (77940)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 545.9,
+  "reseau": "iad",
+  "departement": "71",
+  "visitees": 50,
+  "gardes": 42,
+  "tronquee": true,
+  "etats": {
+   "garde": 42,
+   "vendu": 4,
+   "ecarte": 4,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 4
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 7 pièces de 152 m² à Sainte-Foy (85150)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 604.9,
+  "reseau": "iad",
+  "departement": "80",
+  "visitees": 21,
+  "gardes": 18,
+  "tronquee": true,
+  "etats": {
+   "garde": 18,
+   "vendu": 3,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "reseau_debut",
+  "seconde": 604.9,
+  "reseau": "safti",
+  "part_secondes": 597
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 605.3,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 606.2,
+  "reseau": "safti",
+  "n": 28971,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 607.3,
+  "reseau": "safti",
+  "notees": 40
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 608.1,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 608.8,
+  "reseau": "safti",
+  "connues": 20480,
+  "ecartees": 2639
+ },
+ {
+  "etape": "departement",
+  "seconde": 765.2,
+  "reseau": "safti",
+  "departement": "41",
+  "visitees": 50,
+  "gardes": 43,
+  "tronquee": true,
+  "etats": {
+   "garde": 43,
+   "vendu": 0,
+   "ecarte": 7,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 2
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à LA FONTENELLE de 105m²",
+   "prix_trop_haut": "Maison à vendre à BLOIS de 360m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 911.0,
+  "reseau": "safti",
+  "departement": "45",
+  "visitees": 50,
+  "gardes": 39,
+  "tronquee": true,
+  "etats": {
+   "garde": 39,
+   "vendu": 1,
+   "ecarte": 9,
+   "illisible": 1
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 4
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à SAINTE-GENEVIEVE-DES-BOIS de 106m²",
+   "prix_trop_haut": "Maison à vendre à LORCY de 371m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1077.1,
+  "reseau": "safti",
+  "departement": "58",
+  "visitees": 50,
+  "gardes": 48,
+  "tronquee": true,
+  "etats": {
+   "garde": 48,
+   "vendu": 0,
+   "ecarte": 2,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1,
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
+   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1204.4,
+  "reseau": "safti",
+  "departement": "72",
+  "visitees": 41,
+  "gardes": 40,
+  "tronquee": true,
+  "etats": {
+   "garde": 40,
+   "vendu": 0,
    "ecarte": 1,
    "illisible": 0
   },
@@ -115,187 +327,12 @@
    "prix_trop_haut": 1
   },
   "exemples": {
-   "prix_trop_haut": "Manoir 11 pièces de 505 m² à Balleroy (14490)"
+   "prix_trop_haut": "Maison à vendre à MONTFORT-LE-GESNOIS de 480m²"
   }
- },
- {
-  "etape": "departement",
-  "seconde": 326.7,
-  "reseau": "iad",
-  "departement": "18",
-  "visitees": 50,
-  "gardes": 32,
-  "tronquee": true,
-  "etats": {
-   "garde": 32,
-   "vendu": 11,
-   "ecarte": 7,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 7
-  },
-  "exemples": {
-   "hors_perimetre": "Maison de ville 5 pièces de 100 m² à Civray (86400)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 481.3,
-  "reseau": "iad",
-  "departement": "21",
-  "visitees": 50,
-  "gardes": 35,
-  "tronquee": true,
-  "etats": {
-   "garde": 35,
-   "vendu": 4,
-   "ecarte": 11,
-   "illisible": 0
-  },
-  "motifs": {
-   "location": 1,
-   "hors_perimetre": 10
-  },
-  "exemples": {
-   "location": "Maison 5 pièces de 100 m² à Saint-Sauveur (60320)",
-   "hors_perimetre": "Maison 12 pièces de 400 m² à Messanges (40660)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 605.9,
-  "reseau": "iad",
-  "departement": "52",
-  "visitees": 38,
-  "gardes": 31,
-  "tronquee": true,
-  "etats": {
-   "garde": 31,
-   "vendu": 6,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Domaine 6 pièces de 220 m² à RICHEBOURG (78550)"
-  }
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 606.0,
-  "reseau": "safti",
-  "part_secondes": 596
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 606.5,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 607.6,
-  "reseau": "safti",
-  "n": 28971,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 608.6,
-  "reseau": "safti",
-  "notees": 120
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 609.3,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 609.9,
-  "reseau": "safti",
-  "connues": 20454,
-  "ecartees": 2580
- },
- {
-  "etape": "departement",
-  "seconde": 805.9,
-  "reseau": "safti",
-  "departement": "57",
-  "visitees": 50,
-  "gardes": 50,
-  "tronquee": true,
-  "etats": {
-   "garde": 50,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "departement",
-  "seconde": 981.9,
-  "reseau": "safti",
-  "departement": "71",
-  "visitees": 50,
-  "gardes": 49,
-  "tronquee": true,
-  "etats": {
-   "garde": 49,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 1
-  },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "departement",
-  "seconde": 1157.2,
-  "reseau": "safti",
-  "departement": "10",
-  "visitees": 50,
-  "gardes": 45,
-  "tronquee": true,
-  "etats": {
-   "garde": 45,
-   "vendu": 0,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à AULNAY de 130m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1205.5,
-  "reseau": "safti",
-  "departement": "14",
-  "visitees": 12,
-  "gardes": 12,
-  "tronquee": true,
-  "etats": {
-   "garde": 12,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
  },
  {
   "etape": "fin",
-  "seconde": 1205.5,
-  "gardes": 290
+  "seconde": 1204.4,
+  "gardes": 327
  }
 ]
