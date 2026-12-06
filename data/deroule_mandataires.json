@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 3.8,
+  "seconde": 1.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 3.8,
+  "seconde": 1.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,135 +23,261 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 3.8,
+  "seconde": 1.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.4,
+  "seconde": 3.5,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 6.7,
+  "seconde": 5.2,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 7.3,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 7.4,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 7.9,
+  "seconde": 6.6,
   "reseau": "capifrance",
-  "connues": 20601,
-  "ecartees": 2643
+  "connues": 20581,
+  "ecartees": 2622
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.9,
+  "seconde": 6.6,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 8.2,
+  "seconde": 6.8,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 21.1,
+  "seconde": 21.4,
   "reseau": "iad",
   "n": 112030,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 22.8,
+  "seconde": 23.7,
   "reseau": "iad",
-  "notees": 62
+  "notees": 23
  },
  {
   "etape": "tentative_notee",
-  "seconde": 24.8,
+  "seconde": 26.3,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 25.3,
+  "seconde": 26.9,
   "reseau": "iad",
-  "connues": 20601,
-  "ecartees": 2643
+  "connues": 20581,
+  "ecartees": 2622
  },
  {
   "etape": "departement",
-  "seconde": 179.1,
+  "seconde": 192.0,
   "reseau": "iad",
-  "departement": "25",
+  "departement": "37",
   "visitees": 50,
-  "gardes": 26,
+  "gardes": 39,
   "tronquee": true,
   "etats": {
-   "garde": 26,
-   "vendu": 12,
-   "ecarte": 12,
+   "garde": 39,
+   "vendu": 6,
+   "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 2,
-   "hors_perimetre": 10
+   "location": 2,
+   "prix_trop_haut": 3
   },
   "exemples": {
-   "outre_mer": "Maison 14 pièces de 361 m² à Sainte-Anne (97227)",
-   "hors_perimetre": "Maison 2 pièces de 30 m² à Saint-Hilaire (11250)"
+   "location": "Maison 3 pièces de 92 m² à Joué-lès-Tours (37300)",
+   "prix_trop_haut": "Demeure 10 pièces de 285 m² à Saint-Cyr-sur-Loire (37540)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 356.2,
+  "seconde": 338.2,
   "reseau": "iad",
-  "departement": "27",
+  "departement": "58",
   "visitees": 50,
-  "gardes": 45,
+  "gardes": 31,
   "tronquee": true,
   "etats": {
-   "garde": 45,
-   "vendu": 3,
-   "ecarte": 2,
+   "garde": 31,
+   "vendu": 18,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "location": 2
+   "hors_perimetre": 1
   },
   "exemples": {
-   "location": "Maison 2 pièces de 43 m² à Mesnil-Rousset (27390)"
+   "hors_perimetre": "Grange 1 pièce de 371 m² à Saint-Sulpice (46160)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 500.6,
+  "seconde": 519.2,
   "reseau": "iad",
-  "departement": "28",
+  "departement": "72",
   "visitees": 50,
-  "gardes": 33,
+  "gardes": 42,
   "tronquee": true,
   "etats": {
-   "garde": 33,
-   "vendu": 12,
+   "garde": 42,
+   "vendu": 7,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 5 pièces de 136 m² à Longnes (78980)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 606.4,
+  "reseau": "iad",
+  "departement": "88",
+  "visitees": 26,
+  "gardes": 25,
+  "tronquee": true,
+  "etats": {
+   "garde": 25,
+   "vendu": 0,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "hors_perimetre": "109 431 biens immobiliers à vendre"
+  }
+ },
+ {
+  "etape": "reseau_debut",
+  "seconde": 606.4,
+  "reseau": "safti",
+  "part_secondes": 595
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 606.9,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 607.8,
+  "reseau": "safti",
+  "n": 28935,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 608.9,
+  "reseau": "safti",
+  "notees": 14
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 609.7,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 610.4,
+  "reseau": "safti",
+  "connues": 20600,
+  "ecartees": 2644
+ },
+ {
+  "etape": "departement",
+  "seconde": 797.7,
+  "reseau": "safti",
+  "departement": "50",
+  "visitees": 50,
+  "gardes": 41,
+  "tronquee": true,
+  "etats": {
+   "garde": 41,
+   "vendu": 1,
+   "ecarte": 8,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 3
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à Saint-Barthélemy de 85m²",
+   "prix_trop_haut": "Maison à vendre à PICAUVILLE de 1560m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 969.1,
+  "reseau": "safti",
+  "departement": "51",
+  "visitees": 50,
+  "gardes": 42,
+  "tronquee": true,
+  "etats": {
+   "garde": 42,
+   "vendu": 0,
+   "ecarte": 8,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 3
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à CHENAY de 139m²",
+   "prix_trop_haut": "Maison à vendre à BEZANNES de 485m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1067.9,
+  "reseau": "safti",
+  "departement": "52",
+  "visitees": 29,
+  "gardes": 24,
+  "tronquee": true,
+  "etats": {
+   "garde": 24,
+   "vendu": 0,
    "ecarte": 5,
    "illisible": 0
   },
@@ -159,149 +285,19 @@
    "hors_perimetre": 5
   },
   "exemples": {
-   "hors_perimetre": "Maison 3 pièces de 62 m² à Bouville (91880)"
+   "hors_perimetre": "Maison à vendre à BOURG de 81m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 610.2,
-  "reseau": "iad",
-  "departement": "36",
-  "visitees": 39,
-  "gardes": 33,
+  "seconde": 1201.9,
+  "reseau": "safti",
+  "departement": "53",
+  "visitees": 34,
+  "gardes": 34,
   "tronquee": true,
   "etats": {
-   "garde": 33,
-   "vendu": 3,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison de ville 3 pièces de 67 m² à Ruffec (16700)"
-  }
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 610.3,
-  "reseau": "safti",
-  "part_secondes": 594
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 610.8,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 611.6,
-  "reseau": "safti",
-  "n": 28935,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 612.5,
-  "reseau": "safti",
-  "notees": 61
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 613.1,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 613.6,
-  "reseau": "safti",
-  "connues": 20571,
-  "ecartees": 2616
- },
- {
-  "etape": "departement",
-  "seconde": 809.0,
-  "reseau": "safti",
-  "departement": "76",
-  "visitees": 50,
-  "gardes": 37,
-  "tronquee": true,
-  "etats": {
-   "garde": 37,
-   "vendu": 2,
-   "ecarte": 11,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 6
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à FRENEUSE de 335m²",
-   "prix_trop_haut": "Maison à vendre à BOIS-GUILLAUME de 365m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 996.6,
-  "reseau": "safti",
-  "departement": "80",
-  "visitees": 50,
-  "gardes": 38,
-  "tronquee": true,
-  "etats": {
-   "garde": 38,
-   "vendu": 3,
-   "ecarte": 9,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BERNEUIL de 102m²",
-   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1178.3,
-  "reseau": "safti",
-  "departement": "88",
-  "visitees": 50,
-  "gardes": 37,
-  "tronquee": true,
-  "etats": {
-   "garde": 37,
-   "vendu": 4,
-   "ecarte": 9,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 5,
-   "ni_surface_ni_prix_credible": 2,
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à BAN-SUR-MEURTHE-CLEFCY de 280m²",
-   "ni_surface_ni_prix_credible": "Maison à vendre à GEMMELAINCOURT de 55m²",
-   "hors_perimetre": "Maison à vendre à LES FORGES de 95m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1207.8,
-  "reseau": "safti",
-  "departement": "18",
-  "visitees": 7,
-  "gardes": 7,
-  "tronquee": true,
-  "etats": {
-   "garde": 7,
+   "garde": 34,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -311,7 +307,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1207.8,
-  "gardes": 256
+  "seconde": 1201.9,
+  "gardes": 278
  }
 ]
