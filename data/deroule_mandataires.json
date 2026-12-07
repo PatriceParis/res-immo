@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 2.1,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.8,
+  "seconde": 2.1,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,281 +23,233 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.8,
+  "seconde": 2.1,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.5,
+  "seconde": 4.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.2,
+  "seconde": 5.6,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.9,
+  "seconde": 6.2,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.9,
+  "seconde": 6.2,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.6,
+  "seconde": 6.8,
   "reseau": "capifrance",
-  "connues": 20581,
-  "ecartees": 2622
+  "connues": 20674,
+  "ecartees": 2654
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.6,
+  "seconde": 6.8,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.8,
+  "seconde": 7.3,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 21.4,
+  "seconde": 29.5,
   "reseau": "iad",
-  "n": 112030,
+  "n": 111398,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 23.7,
+  "seconde": 31.3,
   "reseau": "iad",
-  "notees": 23
+  "notees": 34
  },
  {
   "etape": "tentative_notee",
-  "seconde": 26.3,
+  "seconde": 33.4,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 26.9,
+  "seconde": 33.9,
   "reseau": "iad",
-  "connues": 20581,
-  "ecartees": 2622
+  "connues": 20674,
+  "ecartees": 2654
  },
  {
   "etape": "departement",
-  "seconde": 192.0,
+  "seconde": 252.1,
   "reseau": "iad",
-  "departement": "37",
+  "departement": "02",
   "visitees": 50,
-  "gardes": 39,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 39,
-   "vendu": 6,
+   "garde": 38,
+   "vendu": 7,
    "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "prix_trop_haut": 3
+   "titre_hors_cible:studio": 1,
+   "titre_hors_cible:appartement": 1,
+   "hors_perimetre": 3
   },
   "exemples": {
-   "location": "Maison 3 pièces de 92 m² à Joué-lès-Tours (37300)",
-   "prix_trop_haut": "Demeure 10 pièces de 285 m² à Saint-Cyr-sur-Loire (37540)"
+   "titre_hors_cible:studio": "Studio 1 pièce de 26 m² à Château-Thierry (02400)",
+   "titre_hors_cible:appartement": "Appartement 4 pièces de 87 m² à Château-Thierry (02400)",
+   "hors_perimetre": "Maison de village 3 pièces de 40 m² à Fayet (12360)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 338.2,
+  "seconde": 456.6,
   "reseau": "iad",
-  "departement": "58",
+  "departement": "39",
   "visitees": 50,
-  "gardes": 31,
+  "gardes": 23,
   "tronquee": true,
   "etats": {
-   "garde": 31,
-   "vendu": 18,
-   "ecarte": 1,
+   "garde": 23,
+   "vendu": 14,
+   "ecarte": 13,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 1
+   "outre_mer": 5,
+   "hors_perimetre": 4,
+   "prix_trop_haut": 4
   },
   "exemples": {
-   "hors_perimetre": "Grange 1 pièce de 371 m² à Saint-Sulpice (46160)"
+   "outre_mer": "Maison traditionnelle 3 pièces de 50 m² à Saint-Pierre (97432)",
+   "hors_perimetre": "Maison 1 pièce de 33 m² à SAINT PIERRE LA MER (11560)",
+   "prix_trop_haut": "Maison de campagne 11 pièces de 405 m² à Les Rousses (39220)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 519.2,
+  "seconde": 605.1,
   "reseau": "iad",
-  "departement": "72",
-  "visitees": 50,
-  "gardes": 42,
-  "tronquee": true,
-  "etats": {
-   "garde": 42,
-   "vendu": 7,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 5 pièces de 136 m² à Longnes (78980)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 606.4,
-  "reseau": "iad",
-  "departement": "88",
+  "departement": "41",
   "visitees": 26,
-  "gardes": 25,
+  "gardes": 24,
   "tronquee": true,
   "etats": {
-   "garde": 25,
-   "vendu": 0,
+   "garde": 24,
+   "vendu": 1,
    "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 1
+   "location": 1
   },
   "exemples": {
-   "hors_perimetre": "109 431 biens immobiliers à vendre"
+   "location": "Maison 4 pièces de 72 m² à Josnes (41370)"
   }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 606.4,
+  "seconde": 605.1,
   "reseau": "safti",
-  "part_secondes": 595
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.9,
+  "seconde": 605.9,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.8,
+  "seconde": 607.7,
   "reseau": "safti",
-  "n": 28935,
+  "n": 28958,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.9,
+  "seconde": 608.6,
   "reseau": "safti",
-  "notees": 14
+  "notees": 24
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.7,
+  "seconde": 609.2,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 610.4,
+  "seconde": 609.8,
   "reseau": "safti",
-  "connues": 20600,
-  "ecartees": 2644
+  "connues": 20628,
+  "ecartees": 2610
  },
  {
   "etape": "departement",
-  "seconde": 797.7,
+  "seconde": 877.8,
   "reseau": "safti",
-  "departement": "50",
+  "departement": "59",
   "visitees": 50,
-  "gardes": 41,
+  "gardes": 50,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 1,
-   "ecarte": 8,
+   "garde": 50,
+   "vendu": 0,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à Saint-Barthélemy de 85m²",
-   "prix_trop_haut": "Maison à vendre à PICAUVILLE de 1560m²"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "departement",
-  "seconde": 969.1,
+  "seconde": 1144.8,
   "reseau": "safti",
-  "departement": "51",
+  "departement": "60",
   "visitees": 50,
-  "gardes": 42,
+  "gardes": 50,
   "tronquee": true,
   "etats": {
-   "garde": 42,
+   "garde": 50,
    "vendu": 0,
-   "ecarte": 8,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à CHENAY de 139m²",
-   "prix_trop_haut": "Maison à vendre à BEZANNES de 485m²"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "departement",
-  "seconde": 1067.9,
+  "seconde": 1202.5,
   "reseau": "safti",
-  "departement": "52",
-  "visitees": 29,
-  "gardes": 24,
+  "departement": "89",
+  "visitees": 13,
+  "gardes": 13,
   "tronquee": true,
   "etats": {
-   "garde": 24,
-   "vendu": 0,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BOURG de 81m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1201.9,
-  "reseau": "safti",
-  "departement": "53",
-  "visitees": 34,
-  "gardes": 34,
-  "tronquee": true,
-  "etats": {
-   "garde": 34,
+   "garde": 13,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -307,7 +259,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1201.9,
-  "gardes": 278
+  "seconde": 1202.5,
+  "gardes": 198
  }
 ]
