@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.1,
+  "seconde": 2.2,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.1,
+  "seconde": 2.2,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,243 +23,230 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.1,
+  "seconde": 2.2,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.0,
+  "seconde": 4.2,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.6,
+  "seconde": 5.8,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.2,
+  "seconde": 6.4,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.2,
+  "seconde": 6.4,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.8,
+  "seconde": 7.0,
   "reseau": "capifrance",
-  "connues": 20674,
-  "ecartees": 2654
+  "connues": 20629,
+  "ecartees": 2610
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.8,
+  "seconde": 7.0,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.3,
+  "seconde": 7.5,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 29.5,
+  "seconde": 29.2,
   "reseau": "iad",
-  "n": 111398,
+  "n": 112147,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 31.3,
+  "seconde": 30.8,
   "reseau": "iad",
-  "notees": 34
+  "notees": 52
  },
  {
   "etape": "tentative_notee",
-  "seconde": 33.4,
+  "seconde": 32.7,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 33.9,
+  "seconde": 33.3,
   "reseau": "iad",
-  "connues": 20674,
-  "ecartees": 2654
+  "connues": 20629,
+  "ecartees": 2610
  },
  {
   "etape": "departement",
-  "seconde": 252.1,
+  "seconde": 310.6,
   "reseau": "iad",
-  "departement": "02",
+  "departement": "45",
   "visitees": 50,
-  "gardes": 38,
+  "gardes": 42,
   "tronquee": true,
   "etats": {
-   "garde": 38,
-   "vendu": 7,
-   "ecarte": 5,
+   "garde": 42,
+   "vendu": 5,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "titre_hors_cible:studio": 1,
-   "titre_hors_cible:appartement": 1,
-   "hors_perimetre": 3
+   "location": 1,
+   "hors_perimetre": 2
   },
   "exemples": {
-   "titre_hors_cible:studio": "Studio 1 pièce de 26 m² à Château-Thierry (02400)",
-   "titre_hors_cible:appartement": "Appartement 4 pièces de 87 m² à Château-Thierry (02400)",
-   "hors_perimetre": "Maison de village 3 pièces de 40 m² à Fayet (12360)"
+   "location": "Maison 4 pièces de 105 m² à Bazoches-les-Gallerandes (45480)",
+   "hors_perimetre": "Maison de campagne 1 pièce de 90 m² à Saint-Sigismond (85420)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 456.6,
+  "seconde": 597.9,
   "reseau": "iad",
-  "departement": "39",
+  "departement": "08",
   "visitees": 50,
-  "gardes": 23,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 23,
-   "vendu": 14,
-   "ecarte": 13,
+   "garde": 41,
+   "vendu": 5,
+   "ecarte": 4,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 5,
-   "hors_perimetre": 4,
-   "prix_trop_haut": 4
+   "hors_perimetre": 4
   },
   "exemples": {
-   "outre_mer": "Maison traditionnelle 3 pièces de 50 m² à Saint-Pierre (97432)",
-   "hors_perimetre": "Maison 1 pièce de 33 m² à SAINT PIERRE LA MER (11560)",
-   "prix_trop_haut": "Maison de campagne 11 pièces de 405 m² à Les Rousses (39220)"
+   "hors_perimetre": "Maison 4 pièces de 111 m² à Perthes (77930)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 605.1,
+  "seconde": 610.8,
   "reseau": "iad",
-  "departement": "41",
-  "visitees": 26,
-  "gardes": 24,
+  "departement": "50",
+  "visitees": 2,
+  "gardes": 1,
   "tronquee": true,
   "etats": {
-   "garde": 24,
-   "vendu": 1,
+   "garde": 1,
+   "vendu": 0,
    "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "location": 1
+   "outre_mer": 1
   },
   "exemples": {
-   "location": "Maison 4 pièces de 72 m² à Josnes (41370)"
+   "outre_mer": "Maison 4 pièces de 97 m² à Saint-Joseph (97480)"
   }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 605.1,
+  "seconde": 610.8,
   "reseau": "safti",
-  "part_secondes": 597
+  "part_secondes": 591
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 605.9,
+  "seconde": 611.5,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.7,
+  "seconde": 613.5,
   "reseau": "safti",
-  "n": 28958,
+  "n": 28983,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.6,
+  "seconde": 614.4,
   "reseau": "safti",
-  "notees": 24
+  "notees": 57
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.2,
+  "seconde": 615.0,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 609.8,
+  "seconde": 615.5,
   "reseau": "safti",
-  "connues": 20628,
-  "ecartees": 2610
+  "connues": 20590,
+  "ecartees": 2574
  },
  {
   "etape": "departement",
-  "seconde": 877.8,
+  "seconde": 935.0,
   "reseau": "safti",
-  "departement": "59",
+  "departement": "21",
   "visitees": 50,
-  "gardes": 50,
+  "gardes": 47,
   "tronquee": true,
   "etats": {
-   "garde": 50,
+   "garde": 47,
    "vendu": 0,
-   "ecarte": 0,
+   "ecarte": 3,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "departement",
-  "seconde": 1144.8,
-  "reseau": "safti",
-  "departement": "60",
-  "visitees": 50,
-  "gardes": 50,
-  "tronquee": true,
-  "etats": {
-   "garde": 50,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
+  "motifs": {
+   "hors_perimetre": 3
   },
-  "motifs": {},
-  "exemples": {}
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à JUILLY de 119m²"
+  }
  },
  {
   "etape": "departement",
   "seconde": 1202.5,
   "reseau": "safti",
-  "departement": "89",
-  "visitees": 13,
-  "gardes": 13,
+  "departement": "25",
+  "visitees": 49,
+  "gardes": 43,
   "tronquee": true,
   "etats": {
-   "garde": 13,
-   "vendu": 0,
-   "ecarte": 0,
+   "garde": 43,
+   "vendu": 1,
+   "ecarte": 5,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 4,
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à BELMONT de 67m²",
+   "prix_trop_haut": "Maison à vendre à LE RUSSEY de 805m²"
+  }
  },
  {
   "etape": "fin",
   "seconde": 1202.5,
-  "gardes": 198
+  "gardes": 174
  }
 ]
