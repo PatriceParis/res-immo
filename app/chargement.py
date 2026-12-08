@@ -481,10 +481,23 @@ def _candidates(annonce: dict) -> list:
 
 
 def photo_retenue(annonce: dict, mobilier: set) -> str | None:
-    """La première candidate qui ne soit pas du mobilier de site."""
+    """La première candidate qui ne soit ni du mobilier de site, ni de
+    l'habillage que la collecte écarte aujourd'hui.
+
+    Rejouer ici le filtre de la collecte vaut pour les fiches collectées
+    AVANT qu'il ne connaisse un nom : leur liste de photos le porte encore,
+    et sans cela le site l'afficherait jusqu'à la prochaine visite de
+    l'agence — l'image « pas de photo » de La Petite Agence, le 8 décembre
+    2026 (voir tests/test_photo_de_remplacement.py). Mesuré ce jour-là, le
+    filtre tel qu'il était ne changeait la photo d'aucune fiche servie.
+    """
     for photo in _candidates(annonce):
-        if photo not in mobilier:
-            return photo
+        if photo in mobilier:
+            continue
+        if (extraction.RE_IMG_HABILLAGE.search(photo)
+                or extraction.RE_IMG_LANGUE.search(photo)):
+            continue
+        return photo
     return None
 
 

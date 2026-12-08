@@ -433,7 +433,15 @@ RE_IMG_HABILLAGE = re.compile(
     # barre d'outils (`fic-print.png`, `fic-fb.png`, `fic-mail.png`).
     r"|energie|graphe|etiquette|diagnostic|[-_/]dpe[-_.]|[-_/]ges[-_.]"
     r"|[-_/]fic-(?:print|fb|mail|twitter)"
-    r"|[-_/](?:imprimer|partager|facebook|twitter|linkedin|instagram)[-_.]",
+    r"|[-_/](?:imprimer|partager|facebook|twitter|linkedin|instagram)[-_.]"
+    # Le dessin que l'agence sert quand elle n'a PAS de photo : son nom en
+    # fait l'aveu (`no_bien.png` chez La Petite Agence et Lacomblez,
+    # `nophoto.gif`, `image-non-disponible.jpg`). La répétition le repère
+    # d'habitude, mais pas sa variante logée à une autre adresse, servie à
+    # une ou deux fiches seulement : le 8 décembre 2026, deux maisons
+    # s'affichaient avec. La garde de gauche épargne `casino_photo.jpg`.
+    r"|(?<![a-z0-9])no[-_]?(?:bien|photo|image|img|visuel)s?(?![a-z])"
+    r"|sans[-_]?photo|pas[-_]?de[-_]?photo|(?:image|photo)[-_]?non[-_]?disponible",
     re.IGNORECASE)
 
 # Le sélecteur de langue. Son image s'appelle « FR.png », « en_GB.gif »,
