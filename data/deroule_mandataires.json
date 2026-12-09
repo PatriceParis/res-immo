@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.2,
+  "seconde": 1.4,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.2,
+  "seconde": 1.4,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,215 +23,192 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.2,
+  "seconde": 1.4,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.2,
+  "seconde": 2.7,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.8,
+  "seconde": 4.1,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.4,
+  "seconde": 4.7,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.4,
+  "seconde": 4.7,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 7.0,
+  "seconde": 5.3,
   "reseau": "capifrance",
-  "connues": 20629,
-  "ecartees": 2610
+  "connues": 20632,
+  "ecartees": 2581
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.0,
+  "seconde": 5.3,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.5,
+  "seconde": 5.5,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 29.2,
+  "seconde": 18.4,
   "reseau": "iad",
   "n": 112147,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 30.8,
+  "seconde": 20.1,
   "reseau": "iad",
-  "notees": 52
+  "notees": 43
  },
  {
   "etape": "tentative_notee",
-  "seconde": 32.7,
+  "seconde": 22.0,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 33.3,
+  "seconde": 22.5,
   "reseau": "iad",
-  "connues": 20629,
-  "ecartees": 2610
+  "connues": 20632,
+  "ecartees": 2581
  },
  {
   "etape": "departement",
-  "seconde": 310.6,
+  "seconde": 270.6,
   "reseau": "iad",
-  "departement": "45",
+  "departement": "76",
   "visitees": 50,
-  "gardes": 42,
+  "gardes": 39,
   "tronquee": true,
   "etats": {
-   "garde": 42,
-   "vendu": 5,
-   "ecarte": 3,
+   "garde": 39,
+   "vendu": 6,
+   "ecarte": 5,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 4,
+   "location": 1
+  },
+  "exemples": {
+   "hors_perimetre": "110 143 biens immobiliers à vendre",
+   "location": "Maison 3 pièces de 70 m² à Saint-Clair-sur-les-Monts (76190)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 539.0,
+  "reseau": "iad",
+  "departement": "89",
+  "visitees": 50,
+  "gardes": 44,
+  "tronquee": true,
+  "etats": {
+   "garde": 44,
+   "vendu": 4,
+   "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
    "location": 1,
-   "hors_perimetre": 2
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "location": "Maison 4 pièces de 105 m² à Bazoches-les-Gallerandes (45480)",
-   "hors_perimetre": "Maison de campagne 1 pièce de 90 m² à Saint-Sigismond (85420)"
+   "location": "Maison de village 3 pièces de 85 m² à Arcy-sur-Cure (89270)",
+   "prix_trop_haut": "Domaine 14 pièces de 444 m² à Cornant (89500)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 597.9,
+  "seconde": 604.6,
   "reseau": "iad",
-  "departement": "08",
-  "visitees": 50,
-  "gardes": 41,
+  "departement": "10",
+  "visitees": 13,
+  "gardes": 12,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 5,
-   "ecarte": 4,
+   "garde": 12,
+   "vendu": 1,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "hors_perimetre": 4
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 4 pièces de 111 m² à Perthes (77930)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 610.8,
-  "reseau": "iad",
-  "departement": "50",
-  "visitees": 2,
-  "gardes": 1,
-  "tronquee": true,
-  "etats": {
-   "garde": 1,
-   "vendu": 0,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "outre_mer": 1
-  },
-  "exemples": {
-   "outre_mer": "Maison 4 pièces de 97 m² à Saint-Joseph (97480)"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 610.8,
+  "seconde": 604.6,
   "reseau": "safti",
-  "part_secondes": 591
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 611.5,
+  "seconde": 605.0,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 613.5,
+  "seconde": 606.1,
   "reseau": "safti",
   "n": 28983,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 614.4,
+  "seconde": 607.0,
   "reseau": "safti",
-  "notees": 57
+  "notees": 80
  },
  {
   "etape": "tentative_notee",
-  "seconde": 615.0,
+  "seconde": 607.6,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 615.5,
+  "seconde": 608.2,
   "reseau": "safti",
-  "connues": 20590,
-  "ecartees": 2574
+  "connues": 20587,
+  "ecartees": 2538
  },
  {
   "etape": "departement",
-  "seconde": 935.0,
+  "seconde": 864.6,
   "reseau": "safti",
-  "departement": "21",
+  "departement": "27",
   "visitees": 50,
-  "gardes": 47,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 47,
-   "vendu": 0,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à JUILLY de 119m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1202.5,
-  "reseau": "safti",
-  "departement": "25",
-  "visitees": 49,
-  "gardes": 43,
-  "tronquee": true,
-  "etats": {
-   "garde": 43,
-   "vendu": 1,
+   "garde": 41,
+   "vendu": 4,
    "ecarte": 5,
    "illisible": 0
   },
@@ -240,13 +217,53 @@
    "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à BELMONT de 67m²",
-   "prix_trop_haut": "Maison à vendre à LE RUSSEY de 805m²"
+   "hors_perimetre": "Maison à vendre à LA TRINITE de 186m²",
+   "prix_trop_haut": "Maison à vendre à Bézu-Saint-Éloi de 365m²"
   }
  },
  {
+  "etape": "departement",
+  "seconde": 1134.8,
+  "reseau": "safti",
+  "departement": "28",
+  "visitees": 50,
+  "gardes": 44,
+  "tronquee": true,
+  "etats": {
+   "garde": 44,
+   "vendu": 0,
+   "ecarte": 6,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à MAGNY de 99m²",
+   "prix_trop_haut": "Maison à vendre à TILLAY-LE-PENEUX de 280m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1204.7,
+  "reseau": "safti",
+  "departement": "36",
+  "visitees": 10,
+  "gardes": 10,
+  "tronquee": true,
+  "etats": {
+   "garde": 10,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
   "etape": "fin",
-  "seconde": 1202.5,
-  "gardes": 174
+  "seconde": 1204.7,
+  "gardes": 190
  }
 ]
