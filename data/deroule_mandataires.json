@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.4,
+  "seconde": 1.9,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.4,
+  "seconde": 1.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,237 +23,193 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.4,
+  "seconde": 1.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.7,
+  "seconde": 3.7,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 4.1,
+  "seconde": 5.4,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.7,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.7,
+  "seconde": 6.0,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 5.3,
+  "seconde": 6.4,
   "reseau": "capifrance",
-  "connues": 20632,
-  "ecartees": 2581
+  "connues": 20583,
+  "ecartees": 2548
  },
  {
   "etape": "reseau_debut",
-  "seconde": 5.3,
+  "seconde": 6.4,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.5,
+  "seconde": 6.7,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 18.4,
+  "seconde": 21.7,
   "reseau": "iad",
-  "n": 112147,
+  "n": 112069,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 20.1,
+  "seconde": 23.0,
   "reseau": "iad",
   "notees": 43
  },
  {
   "etape": "tentative_notee",
-  "seconde": 22.0,
+  "seconde": 24.4,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 22.5,
+  "seconde": 24.8,
   "reseau": "iad",
-  "connues": 20632,
-  "ecartees": 2581
+  "connues": 20583,
+  "ecartees": 2548
  },
  {
   "etape": "departement",
-  "seconde": 270.6,
+  "seconde": 340.3,
   "reseau": "iad",
-  "departement": "76",
+  "departement": "51",
   "visitees": 50,
-  "gardes": 39,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 39,
-   "vendu": 6,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 4,
-   "location": 1
-  },
-  "exemples": {
-   "hors_perimetre": "110 143 biens immobiliers à vendre",
-   "location": "Maison 3 pièces de 70 m² à Saint-Clair-sur-les-Monts (76190)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 539.0,
-  "reseau": "iad",
-  "departement": "89",
-  "visitees": 50,
-  "gardes": 44,
-  "tronquee": true,
-  "etats": {
-   "garde": 44,
+   "garde": 38,
    "vendu": 4,
-   "ecarte": 2,
+   "ecarte": 8,
    "illisible": 0
   },
   "motifs": {
-   "location": 1,
-   "prix_trop_haut": 1
+   "hors_perimetre": 8
   },
   "exemples": {
-   "location": "Maison de village 3 pièces de 85 m² à Arcy-sur-Cure (89270)",
-   "prix_trop_haut": "Domaine 14 pièces de 444 m² à Cornant (89500)"
+   "hors_perimetre": "109 363 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 604.6,
+  "seconde": 606.0,
   "reseau": "iad",
-  "departement": "10",
-  "visitees": 13,
-  "gardes": 12,
+  "departement": "54",
+  "visitees": 50,
+  "gardes": 31,
   "tronquee": true,
   "etats": {
-   "garde": 12,
-   "vendu": 1,
-   "ecarte": 0,
+   "garde": 31,
+   "vendu": 13,
+   "ecarte": 6,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 6
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 3 pièces de 70 m² à Méréville (91660)"
+  }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 604.6,
+  "seconde": 606.0,
   "reseau": "safti",
-  "part_secondes": 597
+  "part_secondes": 596
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 605.0,
+  "seconde": 606.4,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 606.1,
+  "seconde": 607.5,
   "reseau": "safti",
   "n": 28983,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 607.0,
+  "seconde": 608.3,
   "reseau": "safti",
-  "notees": 80
+  "notees": 51
  },
  {
   "etape": "tentative_notee",
-  "seconde": 607.6,
+  "seconde": 608.7,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 608.2,
+  "seconde": 609.2,
   "reseau": "safti",
-  "connues": 20587,
-  "ecartees": 2538
+  "connues": 20611,
+  "ecartees": 2579
  },
  {
   "etape": "departement",
-  "seconde": 864.6,
+  "seconde": 916.5,
   "reseau": "safti",
-  "departement": "27",
+  "departement": "61",
   "visitees": 50,
-  "gardes": 41,
+  "gardes": 40,
   "tronquee": true,
   "etats": {
-   "garde": 41,
+   "garde": 40,
    "vendu": 4,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 4,
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à LA TRINITE de 186m²",
-   "prix_trop_haut": "Maison à vendre à Bézu-Saint-Éloi de 365m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1134.8,
-  "reseau": "safti",
-  "departement": "28",
-  "visitees": 50,
-  "gardes": 44,
-  "tronquee": true,
-  "etats": {
-   "garde": 44,
-   "vendu": 0,
    "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 1
+   "prix_trop_haut": 1,
+   "hors_perimetre": 5
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à MAGNY de 99m²",
-   "prix_trop_haut": "Maison à vendre à TILLAY-LE-PENEUX de 280m²"
+   "prix_trop_haut": "Maison à vendre à BAGNOLES DE L'ORNE NORMANDIE de 790m²",
+   "hors_perimetre": "Maison à vendre à AUBUSSON de 95m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1204.7,
+  "seconde": 1202.2,
   "reseau": "safti",
-  "departement": "36",
-  "visitees": 10,
-  "gardes": 10,
+  "departement": "62",
+  "visitees": 41,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 10,
+   "garde": 41,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -263,7 +219,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1204.7,
-  "gardes": 190
+  "seconde": 1202.2,
+  "gardes": 150
  }
 ]
