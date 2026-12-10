@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.9,
+  "seconde": 2.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.9,
+  "seconde": 2.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,203 +23,203 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.9,
+  "seconde": 2.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.7,
+  "seconde": 4.6,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.4,
+  "seconde": 6.3,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.9,
+  "seconde": 7.0,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.0,
+  "seconde": 7.0,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.4,
+  "seconde": 7.5,
   "reseau": "capifrance",
-  "connues": 20583,
-  "ecartees": 2548
+  "connues": 20668,
+  "ecartees": 2579
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.4,
+  "seconde": 7.6,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.7,
+  "seconde": 8.2,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 21.7,
+  "seconde": 29.6,
   "reseau": "iad",
-  "n": 112069,
+  "n": 111420,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 23.0,
+  "seconde": 31.6,
   "reseau": "iad",
-  "notees": 43
+  "notees": 65
  },
  {
   "etape": "tentative_notee",
-  "seconde": 24.4,
+  "seconde": 34.0,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.8,
+  "seconde": 34.6,
   "reseau": "iad",
-  "connues": 20583,
-  "ecartees": 2548
+  "connues": 20668,
+  "ecartees": 2579
  },
  {
   "etape": "departement",
-  "seconde": 340.3,
+  "seconde": 319.9,
   "reseau": "iad",
-  "departement": "51",
+  "departement": "55",
   "visitees": 50,
-  "gardes": 38,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 38,
-   "vendu": 4,
-   "ecarte": 8,
+   "garde": 33,
+   "vendu": 13,
+   "ecarte": 4,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 8
+   "hors_perimetre": 4
   },
   "exemples": {
-   "hors_perimetre": "109 363 biens immobiliers à vendre"
+   "hors_perimetre": "Maison 5 pièces de 100 m² à Verdun (09310)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 606.0,
+  "seconde": 612.9,
   "reseau": "iad",
-  "departement": "54",
-  "visitees": 50,
-  "gardes": 31,
+  "departement": "57",
+  "visitees": 43,
+  "gardes": 32,
   "tronquee": true,
   "etats": {
-   "garde": 31,
-   "vendu": 13,
-   "ecarte": 6,
+   "garde": 32,
+   "vendu": 9,
+   "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 6
+   "location": 1,
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 3 pièces de 70 m² à Méréville (91660)"
+   "location": "Maison 5 pièces de 136 m² à Henridorff (57820)",
+   "prix_trop_haut": "Demeure 10 pièces de 304 m² à Montigny-lès-Metz (57950)"
   }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 606.0,
+  "seconde": 612.9,
   "reseau": "safti",
-  "part_secondes": 596
+  "part_secondes": 590
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.4,
+  "seconde": 613.6,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.5,
+  "seconde": 615.4,
   "reseau": "safti",
-  "n": 28983,
+  "n": 28909,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.3,
+  "seconde": 616.4,
   "reseau": "safti",
-  "notees": 51
+  "notees": 118
  },
  {
   "etape": "tentative_notee",
-  "seconde": 608.7,
+  "seconde": 617.2,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 609.2,
+  "seconde": 617.8,
   "reseau": "safti",
-  "connues": 20611,
-  "ecartees": 2579
+  "connues": 20603,
+  "ecartees": 2517
  },
  {
   "etape": "departement",
-  "seconde": 916.5,
+  "seconde": 1122.3,
   "reseau": "safti",
-  "departement": "61",
+  "departement": "02",
   "visitees": 50,
-  "gardes": 40,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 40,
-   "vendu": 4,
-   "ecarte": 6,
+   "garde": 49,
+   "vendu": 0,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 5
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à BAGNOLES DE L'ORNE NORMANDIE de 790m²",
-   "hors_perimetre": "Maison à vendre à AUBUSSON de 95m²"
+   "prix_trop_haut": "Maison à vendre à FAVEROLLES de 500m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1202.2,
+  "seconde": 1212.5,
   "reseau": "safti",
-  "departement": "62",
-  "visitees": 41,
-  "gardes": 41,
+  "departement": "08",
+  "visitees": 11,
+  "gardes": 10,
   "tronquee": true,
   "etats": {
-   "garde": 41,
+   "garde": 10,
    "vendu": 0,
    "ecarte": 0,
-   "illisible": 0
+   "illisible": 1
   },
   "motifs": {},
   "exemples": {}
  },
  {
   "etape": "fin",
-  "seconde": 1202.2,
-  "gardes": 150
+  "seconde": 1212.5,
+  "gardes": 124
  }
 ]
