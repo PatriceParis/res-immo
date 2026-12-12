@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.9,
+  "seconde": 2.2,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 3.0,
+  "seconde": 2.2,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,136 +23,134 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 3.0,
+  "seconde": 2.2,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.1,
+  "seconde": 4.2,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 6.7,
+  "seconde": 6.2,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 7.3,
+  "seconde": 6.8,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 7.3,
+  "seconde": 6.8,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 7.9,
+  "seconde": 7.4,
   "reseau": "capifrance",
-  "connues": 20592,
-  "ecartees": 2519
+  "connues": 20561,
+  "ecartees": 2494
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.9,
+  "seconde": 7.4,
   "reseau": "iad",
   "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 8.4,
+  "seconde": 7.7,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 20.1,
+  "seconde": 28.0,
   "reseau": "iad",
-  "n": 111990,
+  "n": 111945,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 22.0,
+  "seconde": 29.8,
   "reseau": "iad",
-  "notees": 85
+  "notees": 91
  },
  {
   "etape": "tentative_notee",
-  "seconde": 24.3,
+  "seconde": 31.9,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.8,
+  "seconde": 32.4,
   "reseau": "iad",
-  "connues": 20592,
-  "ecartees": 2519
+  "connues": 20561,
+  "ecartees": 2494
  },
  {
   "etape": "departement",
-  "seconde": 245.9,
+  "seconde": 318.2,
   "reseau": "iad",
-  "departement": "59",
+  "departement": "14",
   "visitees": 50,
-  "gardes": 35,
+  "gardes": 39,
   "tronquee": true,
   "etats": {
-   "garde": 35,
-   "vendu": 12,
+   "garde": 39,
+   "vendu": 5,
+   "ecarte": 6,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "location": 1
+  },
+  "exemples": {
+   "hors_perimetre": "109 918 biens immobiliers à vendre",
+   "location": "Longère 5 pièces de 80 m² à Livarot (14140)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 593.0,
+  "reseau": "iad",
+  "departement": "18",
+  "visitees": 50,
+  "gardes": 39,
+  "tronquee": true,
+  "etats": {
+   "garde": 39,
+   "vendu": 8,
    "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "prix_trop_haut": 1
+   "hors_perimetre": 3
   },
   "exemples": {
-   "location": "Maison 4 pièces de 91 m² à LILLE (59000)",
-   "prix_trop_haut": "Maison 10 pièces de 270 m² à Lille (59800)"
+   "hors_perimetre": "109 919 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 494.1,
+  "seconde": 612.1,
   "reseau": "iad",
-  "departement": "60",
-  "visitees": 50,
-  "gardes": 38,
+  "departement": "21",
+  "visitees": 2,
+  "gardes": 2,
   "tronquee": true,
   "etats": {
-   "garde": 38,
-   "vendu": 7,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "location": 3,
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "location": "Maison de ville 6 pièces de 135 m² à Beauvais (60000)",
-   "hors_perimetre": "Maison d"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 606.3,
-  "reseau": "iad",
-  "departement": "61",
-  "visitees": 20,
-  "gardes": 20,
-  "tronquee": true,
-  "etats": {
-   "garde": 20,
+   "garde": 2,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -162,96 +160,73 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 606.3,
+  "seconde": 612.1,
   "reseau": "safti",
-  "part_secondes": 597
+  "part_secondes": 590
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.7,
+  "seconde": 612.9,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 608.0,
+  "seconde": 614.3,
   "reseau": "safti",
-  "n": 28845,
+  "n": 28807,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 609.0,
+  "seconde": 615.3,
   "reseau": "safti",
-  "notees": 102
+  "notees": 91
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.7,
+  "seconde": 615.9,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 610.3,
+  "seconde": 616.4,
   "reseau": "safti",
-  "connues": 20559,
-  "ecartees": 2488
+  "connues": 20500,
+  "ecartees": 2433
  },
  {
   "etape": "departement",
-  "seconde": 925.9,
+  "seconde": 1002.0,
   "reseau": "safti",
-  "departement": "37",
+  "departement": "55",
   "visitees": 50,
-  "gardes": 48,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 48,
+   "garde": 49,
    "vendu": 0,
-   "ecarte": 2,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 2
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à ROCHECORBON de 277m²"
+   "prix_trop_haut": "Maison à vendre à Bar-le-Duc de 631m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1192.5,
+  "seconde": 1207.5,
   "reseau": "safti",
-  "departement": "39",
-  "visitees": 50,
-  "gardes": 43,
+  "departement": "70",
+  "visitees": 29,
+  "gardes": 29,
   "tronquee": true,
   "etats": {
-   "garde": 43,
-   "vendu": 1,
-   "ecarte": 6,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 4,
-   "prix_trop_haut": 2
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à SAINT-PIERRE de 225m²",
-   "prix_trop_haut": "Maison à vendre à NEUVILLEY de 485m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1203.7,
-  "reseau": "safti",
-  "departement": "54",
-  "visitees": 3,
-  "gardes": 3,
-  "tronquee": true,
-  "etats": {
-   "garde": 3,
+   "garde": 29,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -261,7 +236,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1203.7,
-  "gardes": 187
+  "seconde": 1207.5,
+  "gardes": 158
  }
 ]
