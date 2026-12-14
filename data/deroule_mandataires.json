@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.7,
+  "seconde": 2.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.7,
+  "seconde": 2.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,133 +23,135 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.7,
+  "seconde": 2.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.5,
+  "seconde": 4.5,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.3,
+  "seconde": 6.0,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.8,
+  "seconde": 6.7,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.8,
+  "seconde": 6.7,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.2,
+  "seconde": 7.4,
   "reseau": "capifrance",
-  "connues": 20453,
-  "ecartees": 2433
+  "connues": 20404,
+  "ecartees": 2413
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.2,
+  "seconde": 7.4,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.5,
+  "seconde": 7.6,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 20.9,
+  "seconde": 19.7,
   "reseau": "iad",
-  "n": 111934,
+  "n": 111310,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 22.2,
+  "seconde": 21.9,
   "reseau": "iad",
-  "notees": 64
+  "notees": 41
  },
  {
   "etape": "tentative_notee",
-  "seconde": 23.6,
+  "seconde": 24.4,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.0,
+  "seconde": 25.1,
   "reseau": "iad",
-  "connues": 20453,
-  "ecartees": 2433
+  "connues": 20404,
+  "ecartees": 2413
  },
  {
   "etape": "departement",
-  "seconde": 356.1,
+  "seconde": 260.5,
   "reseau": "iad",
-  "departement": "52",
+  "departement": "70",
   "visitees": 50,
-  "gardes": 42,
+  "gardes": 29,
   "tronquee": true,
   "etats": {
-   "garde": 42,
-   "vendu": 7,
-   "ecarte": 1,
+   "garde": 29,
+   "vendu": 9,
+   "ecarte": 12,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1
+   "hors_perimetre": 12
   },
   "exemples": {
-   "prix_trop_haut": "Domaine 15 pièces de 486 m² à Planrupt (52220)"
+   "hors_perimetre": "Maison 10 pièces de 233 m² à Buthiers (77760)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 588.3,
+  "seconde": 502.9,
   "reseau": "iad",
-  "departement": "53",
+  "departement": "71",
   "visitees": 50,
   "gardes": 30,
   "tronquee": true,
   "etats": {
    "garde": 30,
-   "vendu": 16,
-   "ecarte": 4,
+   "vendu": 10,
+   "ecarte": 10,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4
+   "hors_perimetre": 9,
+   "location": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison de campagne 5 pièces de 146 m² à Craon (86110)"
+   "hors_perimetre": "Demeure 7 pièces de 306 m² à Vinzelles (63350)",
+   "location": "Maison 4 pièces de 55 m² à Bragny-sur-Saône (71350)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 609.1,
+  "seconde": 614.0,
   "reseau": "iad",
-  "departement": "62",
-  "visitees": 2,
-  "gardes": 2,
+  "departement": "80",
+  "visitees": 16,
+  "gardes": 15,
   "tronquee": true,
   "etats": {
-   "garde": 2,
-   "vendu": 0,
+   "garde": 15,
+   "vendu": 1,
    "ecarte": 0,
    "illisible": 0
   },
@@ -158,66 +160,89 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 609.1,
+  "seconde": 614.0,
   "reseau": "safti",
-  "part_secondes": 593
+  "part_secondes": 589
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 609.7,
+  "seconde": 614.3,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 610.9,
+  "seconde": 615.2,
   "reseau": "safti",
-  "n": 28742,
+  "n": 28778,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 611.7,
+  "seconde": 616.4,
   "reseau": "safti",
-  "notees": 63
+  "notees": 35
  },
  {
   "etape": "tentative_notee",
-  "seconde": 612.1,
+  "seconde": 617.2,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 612.6,
+  "seconde": 617.9,
   "reseau": "safti",
-  "connues": 20423,
-  "ecartees": 2407
+  "connues": 20410,
+  "ecartees": 2428
  },
  {
   "etape": "departement",
-  "seconde": 1209.9,
+  "seconde": 952.2,
   "reseau": "safti",
-  "departement": "10",
-  "visitees": 43,
-  "gardes": 37,
+  "departement": "14",
+  "visitees": 50,
+  "gardes": 48,
   "tronquee": true,
   "etats": {
-   "garde": 37,
+   "garde": 48,
+   "vendu": 1,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à DEAUVILLE de 168m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1206.8,
+  "reseau": "safti",
+  "departement": "41",
+  "visitees": 38,
+  "gardes": 30,
+  "tronquee": true,
+  "etats": {
+   "garde": 30,
    "vendu": 0,
-   "ecarte": 5,
+   "ecarte": 7,
    "illisible": 1
   },
   "motifs": {
-   "hors_perimetre": 5
+   "hors_perimetre": 5,
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à AULNAY de 131m²"
+   "hors_perimetre": "Maison à vendre à TERNAY de 228m²",
+   "prix_trop_haut": "Maison à vendre à BLOIS de 360m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1209.9,
-  "gardes": 111
+  "seconde": 1206.8,
+  "gardes": 152
  }
 ]
