@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.8,
+  "seconde": 2.2,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.8,
+  "seconde": 2.2,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,134 +23,222 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.8,
+  "seconde": 2.2,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.5,
+  "seconde": 4.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 6.0,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.7,
+  "seconde": 6.5,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.7,
+  "seconde": 6.5,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 7.4,
+  "seconde": 6.9,
   "reseau": "capifrance",
-  "connues": 20404,
-  "ecartees": 2413
+  "connues": 20424,
+  "ecartees": 2431
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.4,
+  "seconde": 7.0,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.6,
+  "seconde": 7.3,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 19.7,
+  "seconde": 20.2,
   "reseau": "iad",
-  "n": 111310,
+  "n": 111794,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 21.9,
+  "seconde": 21.7,
   "reseau": "iad",
-  "notees": 41
+  "notees": 56
  },
  {
   "etape": "tentative_notee",
-  "seconde": 24.4,
+  "seconde": 23.4,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 25.1,
+  "seconde": 23.9,
   "reseau": "iad",
-  "connues": 20404,
-  "ecartees": 2413
+  "connues": 20424,
+  "ecartees": 2431
  },
  {
   "etape": "departement",
-  "seconde": 260.5,
+  "seconde": 217.4,
   "reseau": "iad",
-  "departement": "70",
+  "departement": "25",
   "visitees": 50,
-  "gardes": 29,
+  "gardes": 24,
   "tronquee": true,
   "etats": {
-   "garde": 29,
-   "vendu": 9,
-   "ecarte": 12,
+   "garde": 24,
+   "vendu": 8,
+   "ecarte": 18,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 12
+   "hors_perimetre": 12,
+   "outre_mer": 3,
+   "titre_hors_cible:appartement": 1,
+   "location": 1,
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 10 pièces de 233 m² à Buthiers (77760)"
+   "hors_perimetre": "109 595 biens immobiliers à vendre",
+   "outre_mer": "Maison 4 pièces de 67 m² à Sainte-Anne (97180)",
+   "titre_hors_cible:appartement": "Appartement 3 pièces de 68 m² à Montferrand-le-Château (25320)",
+   "location": "Maison de ville 6 pièces de 198 m² à Blâmont (54450)",
+   "prix_trop_haut": "Domaine 34 pièces de 805 m² à Le Russey (25210)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 502.9,
+  "seconde": 500.2,
   "reseau": "iad",
-  "departement": "71",
+  "departement": "27",
   "visitees": 50,
-  "gardes": 30,
+  "gardes": 42,
   "tronquee": true,
   "etats": {
-   "garde": 30,
-   "vendu": 10,
-   "ecarte": 10,
+   "garde": 42,
+   "vendu": 7,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 9,
-   "location": 1
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Demeure 7 pièces de 306 m² à Vinzelles (63350)",
-   "location": "Maison 4 pièces de 55 m² à Bragny-sur-Saône (71350)"
+   "prix_trop_haut": "Demeure 13 pièces de 310 m² à Pont-Audemer (27500)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 614.0,
+  "seconde": 613.9,
   "reseau": "iad",
-  "departement": "80",
-  "visitees": 16,
-  "gardes": 15,
+  "departement": "28",
+  "visitees": 21,
+  "gardes": 20,
   "tronquee": true,
   "etats": {
-   "garde": 15,
+   "garde": 20,
+   "vendu": 0,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "hors_perimetre": "109 603 biens immobiliers à vendre"
+  }
+ },
+ {
+  "etape": "reseau_debut",
+  "seconde": 613.9,
+  "reseau": "safti",
+  "part_secondes": 588
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 614.1,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 615.0,
+  "reseau": "safti",
+  "n": 28780,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 615.8,
+  "reseau": "safti",
+  "notees": 85
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 616.3,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 616.7,
+  "reseau": "safti",
+  "connues": 20355,
+  "ecartees": 2365
+ },
+ {
+  "etape": "departement",
+  "seconde": 907.8,
+  "reseau": "safti",
+  "departement": "45",
+  "visitees": 50,
+  "gardes": 41,
+  "tronquee": true,
+  "etats": {
+   "garde": 41,
+   "vendu": 1,
+   "ecarte": 8,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 3
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à BELLEGARDE de 110m²",
+   "prix_trop_haut": "Maison à vendre à ORLEANS de 300m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1205.0,
+  "reseau": "safti",
+  "departement": "57",
+  "visitees": 49,
+  "gardes": 48,
+  "tronquee": true,
+  "etats": {
+   "garde": 48,
    "vendu": 1,
    "ecarte": 0,
    "illisible": 0
@@ -159,90 +247,8 @@
   "exemples": {}
  },
  {
-  "etape": "reseau_debut",
-  "seconde": 614.0,
-  "reseau": "safti",
-  "part_secondes": 589
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 614.3,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 615.2,
-  "reseau": "safti",
-  "n": 28778,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 616.4,
-  "reseau": "safti",
-  "notees": 35
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 617.2,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 617.9,
-  "reseau": "safti",
-  "connues": 20410,
-  "ecartees": 2428
- },
- {
-  "etape": "departement",
-  "seconde": 952.2,
-  "reseau": "safti",
-  "departement": "14",
-  "visitees": 50,
-  "gardes": 48,
-  "tronquee": true,
-  "etats": {
-   "garde": 48,
-   "vendu": 1,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à DEAUVILLE de 168m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1206.8,
-  "reseau": "safti",
-  "departement": "41",
-  "visitees": 38,
-  "gardes": 30,
-  "tronquee": true,
-  "etats": {
-   "garde": 30,
-   "vendu": 0,
-   "ecarte": 7,
-   "illisible": 1
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 2
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à TERNAY de 228m²",
-   "prix_trop_haut": "Maison à vendre à BLOIS de 360m²"
-  }
- },
- {
   "etape": "fin",
-  "seconde": 1206.8,
-  "gardes": 152
+  "seconde": 1205.0,
+  "gardes": 175
  }
 ]
