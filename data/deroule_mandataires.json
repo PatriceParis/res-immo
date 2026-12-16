@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.2,
+  "seconde": 1.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.2,
+  "seconde": 1.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,222 +23,111 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.2,
+  "seconde": 1.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.0,
+  "seconde": 3.7,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.9,
+  "seconde": 5.1,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.5,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.5,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.9,
+  "seconde": 6.5,
   "reseau": "capifrance",
-  "connues": 20424,
-  "ecartees": 2431
+  "connues": 20299,
+  "ecartees": 2366
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.0,
+  "seconde": 6.5,
   "reseau": "iad",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.3,
+  "seconde": 7.5,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 20.2,
+  "seconde": 22.3,
   "reseau": "iad",
-  "n": 111794,
+  "n": 111543,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 21.7,
+  "seconde": 24.4,
   "reseau": "iad",
-  "notees": 56
+  "notees": 42
  },
  {
   "etape": "tentative_notee",
-  "seconde": 23.4,
+  "seconde": 27.0,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 23.9,
+  "seconde": 27.6,
   "reseau": "iad",
-  "connues": 20424,
-  "ecartees": 2431
+  "connues": 20299,
+  "ecartees": 2366
  },
  {
   "etape": "departement",
-  "seconde": 217.4,
+  "seconde": 445.8,
   "reseau": "iad",
-  "departement": "25",
-  "visitees": 50,
-  "gardes": 24,
-  "tronquee": true,
-  "etats": {
-   "garde": 24,
-   "vendu": 8,
-   "ecarte": 18,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 12,
-   "outre_mer": 3,
-   "titre_hors_cible:appartement": 1,
-   "location": 1,
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "hors_perimetre": "109 595 biens immobiliers à vendre",
-   "outre_mer": "Maison 4 pièces de 67 m² à Sainte-Anne (97180)",
-   "titre_hors_cible:appartement": "Appartement 3 pièces de 68 m² à Montferrand-le-Château (25320)",
-   "location": "Maison de ville 6 pièces de 198 m² à Blâmont (54450)",
-   "prix_trop_haut": "Domaine 34 pièces de 805 m² à Le Russey (25210)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 500.2,
-  "reseau": "iad",
-  "departement": "27",
+  "departement": "36",
   "visitees": 50,
   "gardes": 42,
   "tronquee": true,
   "etats": {
    "garde": 42,
-   "vendu": 7,
-   "ecarte": 1,
+   "vendu": 4,
+   "ecarte": 4,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1
+   "hors_perimetre": 4
   },
   "exemples": {
-   "prix_trop_haut": "Demeure 13 pièces de 310 m² à Pont-Audemer (27500)"
+   "hors_perimetre": "Maison 4 pièces de 104 m² à Ruffec (16700)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 613.9,
+  "seconde": 606.8,
   "reseau": "iad",
-  "departement": "28",
-  "visitees": 21,
-  "gardes": 20,
+  "departement": "37",
+  "visitees": 17,
+  "gardes": 16,
   "tronquee": true,
   "etats": {
-   "garde": 20,
-   "vendu": 0,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "hors_perimetre": "109 603 biens immobiliers à vendre"
-  }
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 613.9,
-  "reseau": "safti",
-  "part_secondes": 588
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 614.1,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 615.0,
-  "reseau": "safti",
-  "n": 28780,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 615.8,
-  "reseau": "safti",
-  "notees": 85
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 616.3,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 616.7,
-  "reseau": "safti",
-  "connues": 20355,
-  "ecartees": 2365
- },
- {
-  "etape": "departement",
-  "seconde": 907.8,
-  "reseau": "safti",
-  "departement": "45",
-  "visitees": 50,
-  "gardes": 41,
-  "tronquee": true,
-  "etats": {
-   "garde": 41,
-   "vendu": 1,
-   "ecarte": 8,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BELLEGARDE de 110m²",
-   "prix_trop_haut": "Maison à vendre à ORLEANS de 300m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1205.0,
-  "reseau": "safti",
-  "departement": "57",
-  "visitees": 49,
-  "gardes": 48,
-  "tronquee": true,
-  "etats": {
-   "garde": 48,
+   "garde": 16,
    "vendu": 1,
    "ecarte": 0,
    "illisible": 0
@@ -247,8 +136,88 @@
   "exemples": {}
  },
  {
+  "etape": "reseau_debut",
+  "seconde": 606.8,
+  "reseau": "safti",
+  "part_secondes": 595
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 607.3,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 608.4,
+  "reseau": "safti",
+  "n": 28751,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 609.5,
+  "reseau": "safti",
+  "notees": 68
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 610.3,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 611.0,
+  "reseau": "safti",
+  "connues": 20242,
+  "ecartees": 2310
+ },
+ {
+  "etape": "departement",
+  "seconde": 1021.7,
+  "reseau": "safti",
+  "departement": "58",
+  "visitees": 50,
+  "gardes": 47,
+  "tronquee": true,
+  "etats": {
+   "garde": 47,
+   "vendu": 0,
+   "ecarte": 3,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1,
+   "hors_perimetre": 1,
+   "ni_surface_ni_prix_credible": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
+   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²",
+   "ni_surface_ni_prix_credible": "Maison à vendre à COSNE-COURS-SUR-LOIRE de 52m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1205.7,
+  "reseau": "safti",
+  "departement": "71",
+  "visitees": 19,
+  "gardes": 19,
+  "tronquee": true,
+  "etats": {
+   "garde": 19,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
   "etape": "fin",
-  "seconde": 1205.0,
-  "gardes": 175
+  "seconde": 1205.7,
+  "gardes": 124
  }
 ]
