@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 3.5,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.8,
+  "seconde": 3.5,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,191 +23,255 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.8,
+  "seconde": 3.5,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.7,
+  "seconde": 4.3,
   "reseau": "capifrance",
-  "n": 1
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 5.1,
-  "reseau": "capifrance",
-  "n": 0,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 5.9,
-  "reseau": "capifrance",
-  "notees": 0
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 5.9,
-  "reseau": "capifrance",
-  "departements": 0
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 6.5,
-  "reseau": "capifrance",
-  "connues": 20299,
-  "ecartees": 2366
+  "n": 0
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.5,
+  "seconde": 4.3,
   "reseau": "iad",
-  "part_secondes": 598
+  "part_secondes": 600
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.5,
+  "seconde": 4.8,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.3,
+  "seconde": 20.7,
   "reseau": "iad",
   "n": 111543,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 24.4,
+  "seconde": 22.2,
   "reseau": "iad",
-  "notees": 42
+  "notees": 35
  },
  {
   "etape": "tentative_notee",
-  "seconde": 27.0,
+  "seconde": 23.9,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 27.6,
+  "seconde": 24.3,
   "reseau": "iad",
-  "connues": 20299,
-  "ecartees": 2366
+  "connues": 20273,
+  "ecartees": 2310
  },
  {
   "etape": "departement",
-  "seconde": 445.8,
+  "seconde": 182.6,
   "reseau": "iad",
-  "departement": "36",
+  "departement": "58",
   "visitees": 50,
-  "gardes": 42,
+  "gardes": 37,
   "tronquee": true,
   "etats": {
-   "garde": 42,
-   "vendu": 4,
-   "ecarte": 4,
+   "garde": 37,
+   "vendu": 12,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4
+   "location": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 4 pièces de 104 m² à Ruffec (16700)"
+   "location": "Maison traditionnelle 4 pièces de 84 m² à Decize (58300)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 606.8,
+  "seconde": 369.3,
   "reseau": "iad",
-  "departement": "37",
-  "visitees": 17,
-  "gardes": 16,
+  "departement": "72",
+  "visitees": 50,
+  "gardes": 45,
   "tronquee": true,
   "etats": {
-   "garde": 16,
-   "vendu": 1,
-   "ecarte": 0,
+   "garde": 45,
+   "vendu": 3,
+   "ecarte": 2,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 1,
+   "titre_hors_cible:biens immobiliers a vendre": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 4 pièces de 61 m² à Saint-Georges-du-Bois (17700)",
+   "titre_hors_cible:biens immobiliers a vendre": "108 717 biens immobiliers à vendre"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 525.2,
+  "reseau": "iad",
+  "departement": "88",
+  "visitees": 50,
+  "gardes": 36,
+  "tronquee": true,
+  "etats": {
+   "garde": 36,
+   "vendu": 11,
+   "ecarte": 3,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 2,
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Demeure 11 pièces de 352 m² à Gérardmer (88400)",
+   "hors_perimetre": "Maison 5 pièces de 130 m² à Saint-Gorgon (56350)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 605.9,
+  "reseau": "iad",
+  "departement": "02",
+  "visitees": 22,
+  "gardes": 17,
+  "tronquee": true,
+  "etats": {
+   "garde": 17,
+   "vendu": 0,
+   "ecarte": 5,
+   "illisible": 0
+  },
+  "motifs": {
+   "url_type_exclu": 4,
+   "titre_hors_cible:entrepot": 1
+  },
+  "exemples": {
+   "url_type_exclu": "Immeuble de 228 m² à Château-Thierry (02400)",
+   "titre_hors_cible:entrepot": "Entrepôt de 160 m² à Château-Thierry (02400)"
+  }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 606.8,
+  "seconde": 605.9,
   "reseau": "safti",
-  "part_secondes": 595
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 607.3,
+  "seconde": 606.2,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 608.4,
+  "seconde": 607.4,
   "reseau": "safti",
   "n": 28751,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 609.5,
+  "seconde": 608.1,
   "reseau": "safti",
-  "notees": 68
+  "notees": 43
  },
  {
   "etape": "tentative_notee",
-  "seconde": 610.3,
+  "seconde": 608.7,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 611.0,
+  "seconde": 609.1,
   "reseau": "safti",
-  "connues": 20242,
-  "ecartees": 2310
+  "connues": 20293,
+  "ecartees": 2335
  },
  {
   "etape": "departement",
-  "seconde": 1021.7,
+  "seconde": 793.6,
   "reseau": "safti",
-  "departement": "58",
+  "departement": "72",
   "visitees": 50,
-  "gardes": 47,
+  "gardes": 40,
   "tronquee": true,
   "etats": {
-   "garde": 47,
-   "vendu": 0,
+   "garde": 40,
+   "vendu": 7,
    "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
    "prix_trop_haut": 1,
-   "hors_perimetre": 1,
-   "ni_surface_ni_prix_credible": 1
+   "hors_perimetre": 2
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
-   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²",
-   "ni_surface_ni_prix_credible": "Maison à vendre à COSNE-COURS-SUR-LOIRE de 52m²"
+   "prix_trop_haut": "Maison à vendre à SAINT-PAVACE de 706m²",
+   "hors_perimetre": "Maison à vendre à AIGNE de 141m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1205.7,
+  "seconde": 995.2,
   "reseau": "safti",
-  "departement": "71",
-  "visitees": 19,
-  "gardes": 19,
+  "departement": "18",
+  "visitees": 50,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 19,
+   "garde": 49,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 1
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "departement",
+  "seconde": 1194.0,
+  "reseau": "safti",
+  "departement": "50",
+  "visitees": 50,
+  "gardes": 40,
+  "tronquee": true,
+  "etats": {
+   "garde": 40,
+   "vendu": 1,
+   "ecarte": 8,
+   "illisible": 1
+  },
+  "motifs": {
+   "prix_trop_haut": 3,
+   "hors_perimetre": 5
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à SAINT-PELLERIN de 303m²",
+   "hors_perimetre": "Maison à vendre à SAINT-BARTHELEMY de 85m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1205.3,
+  "reseau": "safti",
+  "departement": "51",
+  "visitees": 3,
+  "gardes": 3,
+  "tronquee": true,
+  "etats": {
+   "garde": 3,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -217,7 +281,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1205.7,
-  "gardes": 124
+  "seconde": 1205.3,
+  "gardes": 267
  }
 ]
