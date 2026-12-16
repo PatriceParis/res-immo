@@ -441,7 +441,13 @@ RE_IMG_HABILLAGE = re.compile(
     # une ou deux fiches seulement : le 8 décembre 2026, deux maisons
     # s'affichaient avec. La garde de gauche épargne `casino_photo.jpg`.
     r"|(?<![a-z0-9])no[-_]?(?:bien|photo|image|img|visuel)s?(?![a-z])"
-    r"|sans[-_]?photo|pas[-_]?de[-_]?photo|(?:image|photo)[-_]?non[-_]?disponible",
+    r"|sans[-_]?photo|pas[-_]?de[-_]?photo|(?:image|photo)[-_]?non[-_]?disponible"
+    # Le dossier des réseaux partenaires (`…/images/modules/partners/
+    # interkab.png`, `fnaim.png`, `snpi.png`) : près de deux mille
+    # occurrences dans les galeries, jamais une maison. Le 16 décembre
+    # 2026, le logo Interkab tenait lieu de photo à une maison du Bessin.
+    # On vise le DOSSIER, pas le mot : `partner-house-facade.jpg` passe.
+    r"|/partners?/|/partenaires?/",
     re.IGNORECASE)
 
 # Le sélecteur de langue. Son image s'appelle « FR.png », « en_GB.gif »,

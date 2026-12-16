@@ -84,3 +84,39 @@ def test_le_mobilier_reste_ecarte_comme_avant():
               for c in "ab"]
     mobilier = _photos_de_mobilier(corpus)
     assert photo_retenue(corpus[0], mobilier) == "https://lor.fr/img/maison-a.jpg"
+
+
+# --- les logos des réseaux partenaires ---------------------------------------
+#
+# Le 16 décembre 2026, une maison de Maison Ancienne du Bessin, servie sous
+# deux adresses, s'affichait avec le logo Interkab (`…/images/modules/
+# partners/interkab.png`) : ses vraies photos, partagées par les deux fiches,
+# étaient prises pour du mobilier, et le logo du réseau restait seul. Le
+# dossier `partners/` ne contient que des logos — FNAIM, SNPI, Interkab —
+# près de deux mille occurrences dans les galeries, jamais une maison.
+
+PARTENAIRE = ("https://www.maisonsanciennes.fr/vente/14-calvados/11-tour-en-bessin/"
+              "1-maison/t6/788-maison/images/modules/partners/interkab.png")
+
+
+@pytest.mark.parametrize("url", [
+    PARTENAIRE,
+    "https://www.agence.fr/vente/x/images/modules/partners/fnaim.png",
+    "https://www.agence.fr/images/partenaires/snpi.jpg",
+])
+def test_un_logo_de_partenaire_est_de_l_habillage(url):
+    assert RE_IMG_HABILLAGE.search(url)
+
+
+@pytest.mark.parametrize("url", [
+    "https://agence.fr/biens/1234/partner-house-facade.jpg",
+    "https://agence.fr/photos/les-partenaires-du-village.jpg",
+])
+def test_partenaire_dans_un_nom_de_photo_n_est_pas_un_logo(url):
+    """Seul le DOSSIER des partenaires est visé, pas le mot dans un nom."""
+    assert not RE_IMG_HABILLAGE.search(url)
+
+
+def test_le_chargement_ne_montre_pas_un_logo_de_partenaire():
+    annonce = {"id": "bessin", "photo": None, "photos": [PARTENAIRE]}
+    assert photo_retenue(annonce, set()) is None
