@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 3.5,
+  "seconde": 1.9,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 3.5,
+  "seconde": 1.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,256 +23,192 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 3.5,
+  "seconde": 1.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.3,
+  "seconde": 3.8,
   "reseau": "capifrance",
-  "n": 0
+  "n": 1
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 5.9,
+  "reseau": "capifrance",
+  "n": 0,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 6.6,
+  "reseau": "capifrance",
+  "notees": 0
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 6.6,
+  "reseau": "capifrance",
+  "departements": 0
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 7.1,
+  "reseau": "capifrance",
+  "connues": 20463,
+  "ecartees": 2353
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.3,
+  "seconde": 7.1,
   "reseau": "iad",
-  "part_secondes": 600
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.8,
+  "seconde": 7.4,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 20.7,
+  "seconde": 25.5,
   "reseau": "iad",
-  "n": 111543,
+  "n": 110700,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 22.2,
+  "seconde": 27.3,
   "reseau": "iad",
-  "notees": 35
+  "notees": 67
  },
  {
   "etape": "tentative_notee",
-  "seconde": 23.9,
+  "seconde": 29.2,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 24.3,
+  "seconde": 29.8,
   "reseau": "iad",
-  "connues": 20273,
-  "ecartees": 2310
+  "connues": 20463,
+  "ecartees": 2353
  },
  {
   "etape": "departement",
-  "seconde": 182.6,
+  "seconde": 412.0,
   "reseau": "iad",
-  "departement": "58",
+  "departement": "39",
   "visitees": 50,
-  "gardes": 37,
+  "gardes": 27,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 12,
-   "ecarte": 1,
+   "garde": 27,
+   "vendu": 14,
+   "ecarte": 9,
    "illisible": 0
   },
   "motifs": {
-   "location": 1
+   "outre_mer": 3,
+   "hors_perimetre": 4,
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "location": "Maison traditionnelle 4 pièces de 84 m² à Decize (58300)"
+   "outre_mer": "Maison 3 pièces de 66 m² à Saint-Pierre (97432)",
+   "hors_perimetre": "Maison traditionnelle 10 pièces de 160 m² à Châtillon (69380)",
+   "prix_trop_haut": "Maison de campagne 11 pièces de 405 m² à Les Rousses (39220)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 369.3,
+  "seconde": 606.9,
   "reseau": "iad",
-  "departement": "72",
-  "visitees": 50,
-  "gardes": 45,
+  "departement": "41",
+  "visitees": 24,
+  "gardes": 24,
   "tronquee": true,
   "etats": {
-   "garde": 45,
-   "vendu": 3,
-   "ecarte": 2,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 1,
-   "titre_hors_cible:biens immobiliers a vendre": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 4 pièces de 61 m² à Saint-Georges-du-Bois (17700)",
-   "titre_hors_cible:biens immobiliers a vendre": "108 717 biens immobiliers à vendre"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 525.2,
-  "reseau": "iad",
-  "departement": "88",
-  "visitees": 50,
-  "gardes": 36,
-  "tronquee": true,
-  "etats": {
-   "garde": 36,
-   "vendu": 11,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 2,
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Demeure 11 pièces de 352 m² à Gérardmer (88400)",
-   "hors_perimetre": "Maison 5 pièces de 130 m² à Saint-Gorgon (56350)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 605.9,
-  "reseau": "iad",
-  "departement": "02",
-  "visitees": 22,
-  "gardes": 17,
-  "tronquee": true,
-  "etats": {
-   "garde": 17,
-   "vendu": 0,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "url_type_exclu": 4,
-   "titre_hors_cible:entrepot": 1
-  },
-  "exemples": {
-   "url_type_exclu": "Immeuble de 228 m² à Château-Thierry (02400)",
-   "titre_hors_cible:entrepot": "Entrepôt de 160 m² à Château-Thierry (02400)"
-  }
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 605.9,
-  "reseau": "safti",
-  "part_secondes": 598
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 606.2,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 607.4,
-  "reseau": "safti",
-  "n": 28751,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 608.1,
-  "reseau": "safti",
-  "notees": 43
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 608.7,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 609.1,
-  "reseau": "safti",
-  "connues": 20293,
-  "ecartees": 2335
- },
- {
-  "etape": "departement",
-  "seconde": 793.6,
-  "reseau": "safti",
-  "departement": "72",
-  "visitees": 50,
-  "gardes": 40,
-  "tronquee": true,
-  "etats": {
-   "garde": 40,
-   "vendu": 7,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à SAINT-PAVACE de 706m²",
-   "hors_perimetre": "Maison à vendre à AIGNE de 141m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 995.2,
-  "reseau": "safti",
-  "departement": "18",
-  "visitees": 50,
-  "gardes": 49,
-  "tronquee": true,
-  "etats": {
-   "garde": 49,
+   "garde": 24,
    "vendu": 0,
    "ecarte": 0,
-   "illisible": 1
+   "illisible": 0
   },
   "motifs": {},
   "exemples": {}
  },
  {
-  "etape": "departement",
-  "seconde": 1194.0,
+  "etape": "reseau_debut",
+  "seconde": 606.9,
   "reseau": "safti",
-  "departement": "50",
-  "visitees": 50,
-  "gardes": 40,
+  "part_secondes": 595
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 607.3,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 608.4,
+  "reseau": "safti",
+  "n": 28670,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 609.3,
+  "reseau": "safti",
+  "notees": 130
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 609.9,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 610.5,
+  "reseau": "safti",
+  "connues": 20437,
+  "ecartees": 2322
+ },
+ {
+  "etape": "departement",
+  "seconde": 866.4,
+  "reseau": "safti",
+  "departement": "52",
+  "visitees": 30,
+  "gardes": 25,
   "tronquee": true,
   "etats": {
-   "garde": 40,
-   "vendu": 1,
-   "ecarte": 8,
-   "illisible": 1
+   "garde": 25,
+   "vendu": 0,
+   "ecarte": 5,
+   "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 3,
    "hors_perimetre": 5
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à SAINT-PELLERIN de 303m²",
-   "hors_perimetre": "Maison à vendre à SAINT-BARTHELEMY de 85m²"
+   "hors_perimetre": "Maison à vendre à BOURG de 232m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1205.3,
+  "seconde": 1205.9,
   "reseau": "safti",
-  "departement": "51",
-  "visitees": 3,
-  "gardes": 3,
+  "departement": "53",
+  "visitees": 44,
+  "gardes": 43,
   "tronquee": true,
   "etats": {
-   "garde": 3,
-   "vendu": 0,
+   "garde": 43,
+   "vendu": 1,
    "ecarte": 0,
    "illisible": 0
   },
@@ -281,7 +217,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1205.3,
-  "gardes": 267
+  "seconde": 1205.9,
+  "gardes": 119
  }
 ]
