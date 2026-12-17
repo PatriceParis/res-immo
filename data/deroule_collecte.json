@@ -2,102 +2,197 @@
  "minutes": 28.0,
  "agences": [
   {
-   "agence": "Immo Conseil Debever",
-   "secondes": 7,
-   "pages": 1,
-   "gardes": 1,
+   "agence": "Orpi",
+   "secondes": 49,
+   "pages": 9,
+   "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
-   "illisibles": 0,
+   "illisibles": 9,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 43,
-   "sitemap_dates": 5,
-   "sitemap": "ok 5",
-   "deja_ecartees": 4
+   "adresses_ecartees": 4,
+   "sitemap": "ok 9",
+   "illisible_exemple": {
+    "url": "https://www.inhome-immobilier.fr/vente/maison-mitoyenne-1-cote-3-pieces-tricot-60420,VM272",
+    "cause": "aucune annonce lue",
+    "titre": "",
+    "octets": 205
+   }
   },
   {
-   "agence": "Immo Côte d'Opale",
-   "secondes": 21,
-   "pages": 4,
-   "gardes": 2,
-   "vendus": 1,
-   "ecartes": 1,
+   "agence": "Ozenne immobilier",
+   "secondes": 7,
+   "pages": 2,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 10,
-   "sitemap_dates": 13,
-   "sitemap": "ok 13",
-   "deja_ecartees": 9,
+   "adresses_ecartees": 67,
+   "sitemap_dates": 26,
+   "sitemap": "ok 26",
+   "deja_ecartees": 24,
    "motifs": {
-    "prix_trop_haut": 1
+    "prix_trop_haut": 2
    },
    "ecartes_exemples": {
     "prix_trop_haut": {
-     "url": "https://www.immocotedopale.com/vente/15-berck/propriete/935-ensemble-immobilier-de-3-maisons-et-un-hangar-dont-une-maison-de-maitre",
-     "titre": "Propriete 11pièce(s) 8chambre(s) 450 m² Berck (62600)"
+     "url": "https://www.ozenne-immobilier.fr/vente/14-calvados/9-st-arnoult/1-maison/t6/739-grande-maison-familiale-6-pieces-saint-arnoult/",
+     "titre": "Grande maison familiale 6 pièces | Saint-Arnoult"
     }
    }
   },
   {
-   "agence": "Immo coup de coeur",
-   "secondes": 64,
+   "agence": "PBH Immo",
+   "secondes": 33,
    "pages": 9,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 0,
+   "gardes": 3,
+   "vendus": 2,
+   "ecartes": 3,
+   "illisibles": 1,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 62,
-   "sitemap_dates": 48,
-   "sitemap": "ok 48",
-   "deja_ecartees": 5
+   "sitemap": "aucune page de bien",
+   "index_statut": 200,
+   "index_titre": "Accueil | PBH",
+   "deja_ecartees": 1,
+   "motifs": {
+    "titre_hors_cible:appartement": 1,
+    "titre_hors_cible:parking": 1,
+    "titre_hors_cible:terrain": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://pbh-immo.com/fr/propriete/vente+appartement+saint-etienne+saint-etienne-citee-du-design-carnot-appartement-t1+86872307",
+     "titre": "Saint-Etienne Citée du Design / Carnot Appartement T1"
+    },
+    "titre_hors_cible:parking": {
+     "url": "https://pbh-immo.com/fr/propriete/vente+appartement+serezin-du-rhone+serezin-du-rhone-t3-renove-parking+87273762",
+     "titre": "SEREZIN DU RHONE T3 Rénové + Parking"
+    },
+    "titre_hors_cible:terrain": {
+     "url": "https://pbh-immo.com/fr/propriete/vente+terrain+rocbaron+87446172",
+     "titre": "Terrain et Mobil-home (2022)"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://pbh-immo.com/fr/propriete/location+appartement+saint-chamond+saint-chamond-appartement-t3-ascenseur-balcon-parking+87619385",
+    "cause": "aucune annonce lue",
+    "titre": "Saint Chamond Appartement T3 ascenseur, balcon, parking",
+    "octets": 167931
+   }
   },
   {
-   "agence": "Immobilier Center (Fnaim)",
-   "secondes": 93,
+   "agence": "Paffoni Immobilier",
+   "secondes": 58,
    "pages": 9,
    "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 39,
-   "sitemap_dates": 53,
-   "sitemap": "ok 53",
-   "deja_ecartees": 4
-  },
-  {
-   "agence": "Immobilier ILL",
-   "secondes": 6,
-   "pages": 1,
-   "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 1,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 20,
-   "sitemap": "ok 51",
-   "deja_ecartees": 50,
+   "adresses_ecartees": 25,
+   "sitemap_dates": 18,
+   "sitemap": "ok 18",
+   "deja_ecartees": 2,
    "illisible_exemple": {
-    "url": "https://www.ill-immobilier.fr/vente/maison/boulzicourt/08410",
+    "url": "https://www.paffoni-immo.com/biens-vendus/1",
     "cause": "aucune annonce lue",
-    "titre": "",
-    "octets": 202
+    "titre": "Nos biens vendus | Paffoni Immobilier",
+    "octets": 140751
    }
   },
   {
-   "agence": "Immobilier Saint-Marcouf",
-   "secondes": 62,
+   "agence": "Valoire Habîtat",
+   "secondes": 68,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap_dates": 48,
+   "sitemap": "ok 48",
+   "deja_ecartees": 23
+  },
+  {
+   "agence": "Versus Immobilier",
+   "secondes": 19,
+   "pages": 4,
+   "gardes": 1,
+   "vendus": 0,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 58,
+   "sitemap_dates": 55,
+   "sitemap": "ok 55",
+   "deja_ecartees": 51,
+   "motifs": {
+    "prix_trop_haut": 3
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.versus-immobilier.com/vente/196-chaligny/maison/14064-a-vendre-maison-avec-jardin-garage-et-dependance-a-chaligny",
+     "titre": "À vendre – Maison avec jardin, garage et dépendance à Chaligny"
+    }
+   }
+  },
+  {
+   "agence": "Villers St Paul Immobilier",
+   "secondes": 55,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 4,
+   "sitemap_dates": 19,
+   "sitemap": "ok 19",
+   "deja_ecartees": 1
+  },
+  {
+   "agence": "agence 147",
+   "secondes": 104,
+   "pages": 42,
+   "gardes": 5,
+   "vendus": 33,
+   "ecartes": 4,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 211,
+   "sitemap_dates": 46,
+   "sitemap": "ok 46",
+   "deja_ecartees": 4,
+   "motifs": {
+    "prix_trop_haut": 4
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.agence147.fr/vente/18-villers-les-nancy/maison/3622-villers-les-nancy-maison-familiale-au-calme-absolu-donnant-sur-le-parc-du-chateau-de-remicourt",
+     "titre": "VILLERS-LÈS-NANCY – MAISON FAMILIALE AU CALME ABSOLU DONNANT SUR LE PARC DU CHÂTEAU DE REMICOURT"
+    }
+   }
+  },
+  {
+   "agence": "Agence Du Centre",
+   "secondes": 59,
    "pages": 9,
    "gardes": 8,
    "vendus": 0,
@@ -106,23 +201,23 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 71,
-   "sitemap_dates": 159,
-   "sitemap": "ok 159",
-   "deja_ecartees": 4,
+   "adresses_ecartees": 61,
+   "sitemap_dates": 52,
+   "sitemap": "ok 52",
+   "deja_ecartees": 3,
    "motifs": {
     "prix_trop_haut": 1
    },
    "ecartes_exemples": {
     "prix_trop_haut": {
-     "url": "https://immo-grandcamp.com/vente/1-grandcamp-maisy/propriete/t14/887-propriete-de-390m-grandcamp-maisy-gite/",
-     "titre": "Propriété de 390m² - GRANDCAMP-MAISY - Gite"
+     "url": "https://www.agenceducentre.net/vente/1-fecamp/maison/5929-villa-avec-terrasse-jardin-dependance-et-garage-en-vente-a-fecamp-prestige",
+     "titre": "Maison 11pièce(s) 4chambre(s) 370 m² Fécamp (76400)"
     }
    }
   },
   {
-   "agence": "Immobilier du Chêne",
-   "secondes": 96,
+   "agence": "Agence Greub",
+   "secondes": 83,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -131,13 +226,12 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 45,
-   "sitemap": "ok 117",
-   "deja_ecartees": 14
+   "adresses_ecartees": 8,
+   "sitemap": "ok 8"
   },
   {
-   "agence": "Immobilière Scarponaise",
-   "secondes": 60,
+   "agence": "Agence Immobilière Océane Cric",
+   "secondes": 84,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -146,60 +240,34 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 31,
-   "sitemap_dates": 17,
-   "sitemap": "ok 17",
-   "deja_ecartees": 2
+   "adresses_ecartees": 44,
+   "sitemap": "ok 27"
   },
   {
-   "agence": "Immobilière de France",
-   "secondes": 41,
-   "pages": 11,
+   "agence": "Agence Joly",
+   "secondes": 13,
+   "pages": 3,
    "gardes": 2,
    "vendus": 0,
-   "ecartes": 6,
-   "illisibles": 3,
+   "ecartes": 0,
+   "illisibles": 1,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "sitemap": "aucune page de bien",
-   "index_statut": 200,
-   "index_titre": "Trouvez le bien de vos rêves avec",
-   "deja_ecartees": 1,
-   "motifs": {
-    "titre_hors_cible:studio": 1,
-    "titre_hors_cible:appartement": 3,
-    "titre_hors_cible:local commercial": 1,
-    "titre_hors_cible:investissement locatif": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:studio": {
-     "url": "https://immobilieredefrance.com/fr/propriete/location+appartement+berck+studio-a-l-annee-de-25-3-m-+85152251",
-     "titre": "Studio à l'année de 25.3 m²"
-    },
-    "titre_hors_cible:appartement": {
-     "url": "https://immobilieredefrance.com/fr/propriete/location+appartement+boulogne-sur-mer+appartement-3-chambre-112-m-en-centre-ville+87515866",
-     "titre": "Appartement 3 chambre 112 m² en centre-ville"
-    },
-    "titre_hors_cible:local commercial": {
-     "url": "https://immobilieredefrance.com/fr/propriete/vente+locaux-d-activite-entrepots+boulogne-sur-mer+murs-d-un-local-commercial-entierement-renove+83188256",
-     "titre": "Murs d'un local commercial entièrement rénové"
-    },
-    "titre_hors_cible:investissement locatif": {
-     "url": "https://immobilieredefrance.com/fr/propriete/vente+commerce+outreau+investissement-locatif-batiment-loue-a-vendre+87526854",
-     "titre": "Investissement locatif batiment loué à vendre"
-    }
-   },
+   "adresses_ecartees": 19,
+   "sitemap_dates": 5,
+   "sitemap": "ok 8",
+   "deja_ecartees": 5,
    "illisible_exemple": {
-    "url": "https://immobilieredefrance.com/fr/propriete/location+appartement+saint-omer+studio-proche-centre-ville-saint-omer+83194823",
+    "url": "https://www.agence-joly.com/vendre-appartement-caen.html",
     "cause": "aucune annonce lue",
-    "titre": "Studio proche centre ville Saint Omer",
-    "octets": 125534
+    "titre": "Comment bien vendre son appartement ou sa maison à Caen",
+    "octets": 191030
    }
   },
   {
-   "agence": "Immobilière de Lille",
-   "secondes": 2,
+   "agence": "Agence Mosellane Immobilière",
+   "secondes": 6,
    "pages": 0,
    "gardes": 0,
    "vendus": 0,
@@ -207,15 +275,29 @@
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 34,
-   "sitemap_dates": 23,
-   "sitemap": "ok 23",
-   "deja_ecartees": 23
+   "sitemap_statut": 202,
+   "sitemap": "HTTP 202",
+   "index_statut": 202,
+   "index_titre": ""
   },
   {
-   "agence": "Indicateur Vendômois",
-   "secondes": 62,
+   "agence": "Agence Olleon",
+   "secondes": 5,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 404,
+   "sitemap": "HTTP 404",
+   "index_statut": 403,
+   "index_titre": "403 Forbidden"
+  },
+  {
+   "agence": "Agence Saint-Joseph",
+   "secondes": 86,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -224,14 +306,12 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 94,
-   "sitemap_dates": 240,
-   "sitemap": "ok 240",
-   "deja_ecartees": 4
+   "adresses_ecartees": 46,
+   "sitemap": "ok 136"
   },
   {
-   "agence": "Investimmo",
-   "secondes": 58,
+   "agence": "Agence de l'étoile",
+   "secondes": 78,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -240,16 +320,146 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 59,
-   "sitemap_dates": 21,
-   "sitemap": "ok 21",
+   "adresses_ecartees": 49,
+   "sitemap": "ok 41",
    "deja_ecartees": 2
   },
   {
-   "agence": "J.B. Immobilier",
-   "secondes": 58,
-   "pages": 8,
+   "agence": "Agence des Lacs",
+   "secondes": 7,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 404,
+   "sitemap": "HTTP 404",
+   "index_statut": 200,
+   "index_titre": "Agence immobilière des Lacs à Brienne le Chateau."
+  },
+  {
+   "agence": "Agence du Terroir",
+   "secondes": 4,
+   "pages": 1,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "absent",
+   "sitemap_statut": 200,
+   "sitemap_dates": 124,
+   "sitemap": "ok 124",
+   "deja_ecartees": 123,
+   "illisible_exemple": {
+    "url": "https://www.agenceduterroir.com/maison-a-vendre-perche-sargyo-sur-braye-1536.html",
+    "cause": "aucune annonce lue",
+    "titre": "Agence du Terroir - Maison à vendre Sargé sur Braye",
+    "octets": 29845
+   }
+  },
+  {
+   "agence": "Paillette Immobilier",
+   "secondes": 86,
+   "pages": 9,
    "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 124,
+   "sitemap": "ok 251",
+   "deja_ecartees": 16,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.pailletteimmobilier.fr/vente/maison-bourgeoise-8-pieces-fontaine-la-mallet-76290,VM36895",
+     "titre": "Maison bourgeoise à vendre, 8 pièces - Fontaine-la-Mallet 76290"
+    }
+   }
+  },
+  {
+   "agence": "Panther'Immo",
+   "secondes": 51,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 29,
+   "sitemap_dates": 21,
+   "sitemap": "ok 21",
+   "deja_ecartees": 2,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.pantherimmo.com/vente/347-st-jean-st-germain/propriete/t15/172-situation-unique-et-rare-propriete-composee-de-3-maisons-salle-de-reception-terrain-12000m2/",
+     "titre": "Propriete 15pièce(s) 10chambre(s) 310 m² Saint-Jean-Saint-Germain (37600)"
+    }
+   }
+  },
+  {
+   "agence": "Pas-de-Calais Habitat (Bailleur social)",
+   "secondes": 55,
+   "pages": 9,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 3,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 73,
+   "sitemap_dates": 10,
+   "sitemap": "ok 10",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.pasdecalais-habitat.fr/je-cherche-un-local-professionnel/annonces-pro/",
+    "cause": "aucune annonce lue",
+    "titre": "Nos biens pour les pros - Pas-de-Calais habitat",
+    "octets": 177872
+   }
+  },
+  {
+   "agence": "Pays d'Auge Sotheby's International Realty",
+   "secondes": 85,
+   "pages": 19,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 11,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 110,
+   "sitemap_dates": 92,
+   "sitemap": "ok 92",
+   "motifs": {
+    "prix_trop_haut": 11
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.paysdauge-sothebysrealty.com/fr/nos-biens/ref-de2-807/vente-maison-st-desir-7-pieces-4-chambres-14100/",
+     "titre": "Vente Maison Saint-Désir 7 Pièces 235 m²"
+    }
+   }
+  },
+  {
+   "agence": "Perch'Immo",
+   "secondes": 49,
+   "pages": 4,
+   "gardes": 4,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
@@ -257,88 +467,26 @@
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 13,
-   "sitemap_dates": 15,
-   "sitemap": "ok 15",
-   "deja_ecartees": 1
+   "sitemap": "ok 108"
   },
   {
-   "agence": "JF Meyer",
-   "secondes": 57,
-   "pages": 8,
-   "gardes": 8,
+   "agence": "Perche et Demeures",
+   "secondes": 29,
+   "pages": 4,
+   "gardes": 4,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap_dates": 37,
-   "sitemap": "ok 37",
+   "sitemap_dates": 169,
+   "sitemap": "ok 170",
    "deja_ecartees": 1
   },
   {
-   "agence": "Lecoeur Immobilier",
-   "secondes": 14,
-   "pages": 7,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 7,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap_dates": 8,
-   "sitemap": "ok 8",
-   "deja_ecartees": 1,
-   "illisible_exemple": {
-    "url": "https://www.lecoeurtransactions.fr/annonces-divers",
-    "cause": "aucune annonce lue",
-    "titre": "Divers | LECOEUR IMMOBILIER",
-    "octets": 101817
-   }
-  },
-  {
-   "agence": "Leforestier Immobilier",
-   "secondes": 103,
-   "pages": 45,
-   "gardes": 0,
-   "vendus": 44,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 556,
-   "sitemap_dates": 712,
-   "sitemap": "ok 712",
-   "deja_ecartees": 310,
-   "illisible_exemple": {
-    "url": "https://www.leforestier-immobilier.com/fr/propriete/manoir-hautot-sur-mer-varengeville",
-    "cause": "aucune annonce lue",
-    "titre": "Manoir Hautot sur Mer - Varengeville",
-    "octets": 234508
-   },
-   "vendus_dans_l_adresse": 4
-  },
-  {
-   "agence": "Lelièvre immobilier",
-   "secondes": 34,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 288,
-   "sitemap_dates": 110,
-   "sitemap": "ok 110"
-  },
-  {
-   "agence": "Lemaistre Immobilier Yvetot",
-   "secondes": 65,
+   "agence": "Picart Immobilier",
+   "secondes": 60,
    "pages": 10,
    "gardes": 8,
    "vendus": 0,
@@ -347,278 +495,211 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap": "ok 433",
-   "deja_ecartees": 18,
-   "illisible_exemple": {
-    "url": "https://www.lemaistre-immo.fr/fr/vendre-bien-immobilier-le-havre.htm",
-    "cause": "aucune annonce lue",
-    "titre": "Agence Immobilière Le Havre - Lemaistre immobilier Le Havre et sa périphérie",
-    "octets": 48406
-   },
+   "adresses_ecartees": 1,
+   "sitemap_dates": 23,
+   "sitemap": "ok 23",
    "motifs": {
-    "titre_hors_cible:local commercial": 1
+    "titre_hors_cible:annonces": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:local commercial": {
-     "url": "https://www.lemaistre-immo.fr/vente-achat/local-commercial-le-havre-76600/61866913.htm",
-     "titre": "vente achat Local Commercial LE HAVRE 76600"
+    "titre_hors_cible:annonces": {
+     "url": "https://www.picartimmobilier.fr/vente/1",
+     "titre": "Annonces immobilières | Stéphane PICART & POINT IMMOBILIER"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://www.picartimmobilier.fr/biens-vendus/1",
+    "cause": "aucune annonce lue",
+    "titre": "Nos biens vendus | Stéphane PICART &amp; POINT IMMOBILIER",
+    "octets": 94072
+   }
+  },
+  {
+   "agence": "Pierre Notarianni Immobilier",
+   "secondes": 242,
+   "pages": 40,
+   "gardes": 3,
+   "vendus": 35,
+   "ecartes": 1,
+   "illisibles": 1,
+   "fin": "temps de l'agence épuisé",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 141,
+   "sitemap": "ok 670",
+   "deja_ecartees": 235,
+   "illisible_exemple": {
+    "url": "https://www.notarianni-immobilier.fr/vente/chalet",
+    "cause": "aucune annonce lue",
+    "titre": "Chalets en vente",
+    "octets": 763733
+   },
+   "motifs": {
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.notarianni-immobilier.fr/vente/etang",
+     "titre": "Etang de loisirs aux portes de la forêt de Mormal – Preux-au-Bois"
     }
    }
   },
   {
-   "agence": "Les Artisans 2 l'immobilier",
-   "secondes": 62,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 1,
+   "agence": "Pierrimmo Ascq",
+   "secondes": 15,
+   "pages": 4,
+   "gardes": 3,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "ok 4",
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.pierrimmo.com/vente-maison-a-bouvines-pevele-melantois-bouv-820k-15845,b4728/",
+     "titre": "Pierrimmo"
+    }
+   }
+  },
+  {
+   "agence": "Pisani Immobilier",
+   "secondes": 4,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "sitemap": "ok 37",
-   "deja_ecartees": 4
+   "adresses_ecartees": 238,
+   "sitemap_dates": 8,
+   "sitemap": "ok 8",
+   "deja_ecartees": 8
   },
   {
-   "agence": "Les Clés de la Suisse Normande",
-   "secondes": 0,
-   "pages": 0,
-   "gardes": 0,
-   "fin": "robots.txt interdit",
-   "robots": "interdit"
-  },
-  {
-   "agence": "Les Clés du Littoral",
-   "secondes": 141,
-   "pages": 16,
+   "agence": "Propriétés de Sologne",
+   "secondes": 90,
+   "pages": 12,
    "gardes": 8,
-   "vendus": 4,
-   "ecartes": 3,
+   "vendus": 2,
+   "ecartes": 1,
    "illisibles": 1,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 21,
-   "sitemap": "ok 51",
-   "deja_ecartees": 2,
-   "illisible_exemple": {
-    "url": "https://www.lesclesdulittoral.com/vente/maison-ancienne-7-pieces-luc-sur-mer-14530,VM302",
-    "cause": "aucune annonce lue",
-    "titre": "À vendre - Maison ancienne, 7 pièces située à Luc-sur-Mer (14530)",
-    "octets": 984274
-   },
+   "adresses_ecartees": 18,
+   "sitemap_dates": 69,
+   "sitemap": "ok 69",
+   "deja_ecartees": 1,
    "motifs": {
-    "titre_hors_cible:box": 1,
-    "prix_trop_haut": 1,
-    "titre_hors_cible:maison neuve": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:box": {
-     "url": "https://www.lesclesdulittoral.com/vente/maison-ancienne-4-pieces-annebault-14430,VM714",
-     "titre": "Longère hangar et box"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.lesclesdulittoral.com/vente/maison-bourgeoise-22-pieces-malherbe-sur-ajon-14260,VM716",
-     "titre": "Domaine de caractère avec gîtes, piscine couverte et salle de réception – Normandie"
-    },
-    "titre_hors_cible:maison neuve": {
-     "url": "https://www.lesclesdulittoral.com/vente/maison-contemporaine-6-pieces-bieville-beuville-14112,VM718",
-     "titre": "Maison neuve, 4 chambres"
-    }
-   }
-  },
-  {
-   "agence": "Les nouvelles pépites",
-   "secondes": 101,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 89,
-   "sitemap": "ok 184",
-   "deja_ecartees": 106,
-   "motifs": {
-    "prix_trop_haut": 3
+    "prix_trop_haut": 1
    },
    "ecartes_exemples": {
     "prix_trop_haut": {
-     "url": "https://www.lesnouvellespepitesimmo.fr/vente/maison-individuelle-5-pieces-wasquehal-59290,VM1043",
-     "titre": "Maison individuelle 177 m² – 5 pièces – Jardin 1800 m² – Garages & stationnements privatifs – Wasquehal Boers"
-    }
-   }
-  },
-  {
-   "agence": "Nathalie Forest",
-   "secondes": 124,
-   "pages": 45,
-   "gardes": 6,
-   "vendus": 0,
-   "ecartes": 36,
-   "illisibles": 3,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 219,
-   "sitemap_dates": 129,
-   "sitemap": "ok 129",
-   "deja_ecartees": 3,
-   "motifs": {
-    "ni_surface_ni_prix_credible": 4,
-    "prix_trop_haut": 32
-   },
-   "ecartes_exemples": {
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.nathalieforest-sothebysrealty.com/fr/propriete-exception/&amp;new_research=1",
-     "titre": "Nos propriétés d'exception"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.nathalieforest-sothebysrealty.com/fr/nos-biens/ref-nf1-5464/vente-maison-de-luxe-lille-10-pieces-5-chambres-59000/",
-     "titre": "Vente Maison de luxe Lille 10 Pièces 252 m²"
+     "url": "https://proprietes-sologne.com/property/propriete-mennetou-sur-cher-2/",
+     "titre": "PROPRIÉTÉ MENNETOU SUR CHER"
     }
    },
    "illisible_exemple": {
-    "url": "https://www.nathalieforest-sothebysrealty.com/fr/vente-propriete-wazemmes-immobilier-lille/&amp;new_research=1",
+    "url": "https://proprietes-sologne.com/property/etang-romorantin-constructible/",
     "cause": "aucune annonce lue",
-    "titre": "Immobilier Wazemmes",
-    "octets": 259415
+    "titre": "Etang Romorantin avec une partie constructible de 2500m²",
+    "octets": 206798
    }
   },
   {
-   "agence": "Normandie maisons individuelles",
-   "secondes": 64,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "ok 24",
-   "sitemap_dates": 24
-  },
-  {
-   "agence": "Novadimm",
-   "secondes": 92,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 67,
-   "sitemap": "ok 67"
-  },
-  {
-   "agence": "Nuances Immobilières",
-   "secondes": 27,
-   "pages": 0,
+   "agence": "Radian Immobilier",
+   "secondes": 33,
+   "pages": 6,
    "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
-   "illisibles": 0,
+   "illisibles": 6,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 252,
-   "sitemap_dates": 26,
-   "sitemap": "ok 26",
-   "deja_ecartees": 26
-  },
-  {
-   "agence": "OXIA Rouen",
-   "secondes": 61,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 101,
-   "sitemap": "ok 114",
-   "deja_ecartees": 3,
-   "motifs": {
-    "prix_trop_haut": 1,
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.oxia.fr/biens/espace-polyvalent-paris-10eme-canal-saint-martin-2716",
-     "titre": "Espace polyvalent Paris 10ème - Canal Saint-Martin - oxia"
-    },
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.oxia.fr/biens/pharmacie-en-vente-3456",
-     "titre": "Pharmacie en vente - oxia"
-    }
+   "adresses_ecartees": 17,
+   "sitemap": "ok 6",
+   "illisible_exemple": {
+    "url": "https://www.radian-immobilier.fr/vente/maison-mitoyenne-2-cotes-5-pieces-lille-59000,VM311",
+    "cause": "aucune annonce lue",
+    "titre": "",
+    "octets": 205
    }
   },
   {
-   "agence": "Office B.",
-   "secondes": 47,
-   "pages": 6,
+   "agence": "Saint-Christophe Immobilier",
+   "secondes": 17,
+   "pages": 2,
+   "gardes": 2,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 5,
+   "sitemap_dates": 9,
+   "sitemap": "ok 9",
+   "deja_ecartees": 7
+  },
+  {
+   "agence": "Saint-Roch immobilier",
+   "secondes": 15,
+   "pages": 2,
+   "gardes": 1,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 86,
+   "sitemap": "ok 36",
+   "deja_ecartees": 34,
+   "illisible_exemple": {
+    "url": "https://www.saintrochimmo.com/vendre-immobilier-havre,108",
+    "cause": "aucune annonce lue",
+    "titre": "Vendre un bien au Havre - Saint Roch Immobilier",
+    "octets": 841447
+   }
+  },
+  {
+   "agence": "Sarl C2Si",
+   "secondes": 31,
+   "pages": 8,
    "gardes": 6,
    "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "ok 20",
-   "adresses_ecartees": 7,
-   "sitemap_dates": 20,
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Opidom",
-   "secondes": 21,
-   "pages": 5,
-   "gardes": 3,
-   "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 1,
-   "sitemap": "ok 5",
-   "motifs": {
-    "prix_trop_haut": 1,
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.opidom-immobilier.fr/acheter/maison-de-maitre-vieux-lille/",
-     "titre": "MAISON DE MAÎTRE – VIEUX LILLE"
-    },
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.opidom-immobilier.fr/acheter/maison-de-caractere-a-renover-centre-de-phalempin/",
-     "titre": "Maison de caractère à rénover – Centre de Phalempin"
-    }
-   }
-  },
-  {
-   "agence": "Orpi",
-   "secondes": 34,
-   "pages": 4,
-   "gardes": 4,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
+   "ecartes": 1,
+   "illisibles": 1,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 18,
-   "sitemap": "ok 149",
-   "deja_ecartees": 1
+   "adresses_ecartees": 13,
+   "sitemap_dates": 15,
+   "sitemap": "ok 15",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.c2s-immo.com/vente-en-viager",
+    "cause": "aucune annonce lue",
+    "titre": "Vente en viager | C2SI",
+    "octets": 165451
+   },
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.c2s-immo.com/vente/1-tours/maison/16103-ensemble-immobilier-3-maisons-dependances",
+     "titre": "Maison 15pièce(s) 9chambre(s) 351 m² Tours (37100)"
+    }
+   }
   }
  ]
 }
