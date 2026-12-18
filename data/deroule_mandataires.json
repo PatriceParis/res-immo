@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.4,
+  "seconde": 2.7,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.4,
+  "seconde": 2.7,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,141 +23,137 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.4,
+  "seconde": 2.7,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.7,
+  "seconde": 3.4,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 4.9,
+  "seconde": 3.8,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 5.6,
+  "seconde": 4.6,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 5.6,
+  "seconde": 4.6,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 6.1,
+  "seconde": 5.3,
   "reseau": "capifrance",
-  "connues": 20372,
-  "ecartees": 2323
+  "connues": 20480,
+  "ecartees": 2353
  },
  {
   "etape": "reseau_debut",
-  "seconde": 6.2,
+  "seconde": 5.3,
   "reseau": "iad",
-  "part_secondes": 598
+  "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 6.4,
+  "seconde": 5.7,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 18.2,
+  "seconde": 21.1,
   "reseau": "iad",
-  "n": 110700,
+  "n": 110225,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 19.9,
+  "seconde": 23.2,
   "reseau": "iad",
-  "notees": 32
+  "notees": 106
  },
  {
   "etape": "tentative_notee",
-  "seconde": 21.8,
+  "seconde": 25.8,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 22.4,
+  "seconde": 26.5,
   "reseau": "iad",
-  "connues": 20372,
-  "ecartees": 2323
+  "connues": 20480,
+  "ecartees": 2353
  },
  {
   "etape": "departement",
-  "seconde": 302.0,
+  "seconde": 315.8,
   "reseau": "iad",
-  "departement": "08",
+  "departement": "10",
   "visitees": 50,
-  "gardes": 40,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 40,
-   "vendu": 2,
-   "ecarte": 8,
+   "garde": 33,
+   "vendu": 11,
+   "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 6,
-   "location": 1
+   "url_type_exclu": 2,
+   "hors_perimetre": 4
   },
   "exemples": {
-   "prix_trop_haut": "Château 10 pièces de 450 m² à Haraucourt (08450)",
-   "hors_perimetre": "Maison 5 pièces de 110 m² à Saint-Marcel (01390)",
-   "location": "Maison de ville 6 pièces de 147 m² à Charleville-Mézières (08000)"
+   "url_type_exclu": "Immeuble de 208 m² à Brienne-le-Château (10500)",
+   "hors_perimetre": "107 982 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 568.1,
+  "seconde": 584.3,
   "reseau": "iad",
-  "departement": "45",
+  "departement": "51",
   "visitees": 50,
-  "gardes": 36,
+  "gardes": 32,
   "tronquee": true,
   "etats": {
-   "garde": 36,
-   "vendu": 9,
-   "ecarte": 5,
+   "garde": 32,
+   "vendu": 12,
+   "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
-   "location": 1,
-   "prix_trop_haut": 2,
+   "prix_trop_haut": 4,
    "hors_perimetre": 2
   },
   "exemples": {
-   "location": "Maison 7 pièces de 125 m² à Chaingy (45380)",
-   "prix_trop_haut": "Domaine 11 pièces de 313 m² à Orléans (45000)",
-   "hors_perimetre": "Maison de campagne 2 pièces de 56 m² à La Bussière (86310)"
+   "prix_trop_haut": "Maison d",
+   "hors_perimetre": "Maison de campagne 3 pièces de 49 m² à CHENIERS (23220)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 611.6,
+  "seconde": 608.8,
   "reseau": "iad",
-  "departement": "50",
-  "visitees": 7,
-  "gardes": 7,
+  "departement": "54",
+  "visitees": 3,
+  "gardes": 2,
   "tronquee": true,
   "etats": {
-   "garde": 7,
-   "vendu": 0,
+   "garde": 2,
+   "vendu": 1,
    "ecarte": 0,
    "illisible": 0
   },
@@ -166,98 +162,73 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 611.6,
+  "seconde": 608.8,
   "reseau": "safti",
-  "part_secondes": 591
+  "part_secondes": 594
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 612.4,
+  "seconde": 609.5,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 613.6,
+  "seconde": 610.5,
   "reseau": "safti",
-  "n": 28670,
+  "n": 28663,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 614.6,
+  "seconde": 611.6,
   "reseau": "safti",
-  "notees": 39
+  "notees": 117
  },
  {
   "etape": "tentative_notee",
-  "seconde": 615.1,
+  "seconde": 612.4,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 615.7,
+  "seconde": 613.1,
   "reseau": "safti",
-  "connues": 20394,
-  "ecartees": 2347
+  "connues": 20458,
+  "ecartees": 2329
  },
  {
   "etape": "departement",
-  "seconde": 895.4,
+  "seconde": 1003.2,
   "reseau": "safti",
-  "departement": "76",
+  "departement": "59",
   "visitees": 50,
-  "gardes": 37,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 2,
-   "ecarte": 11,
+   "garde": 49,
+   "vendu": 0,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 6
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à FRENEUSE de 88m²",
-   "prix_trop_haut": "Maison à vendre à BOIS-GUILLAUME de 365m²"
+   "prix_trop_haut": "Maison à vendre à GRUSON de 193m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1184.4,
+  "seconde": 1203.5,
   "reseau": "safti",
-  "departement": "80",
-  "visitees": 50,
-  "gardes": 38,
+  "departement": "60",
+  "visitees": 25,
+  "gardes": 25,
   "tronquee": true,
   "etats": {
-   "garde": 38,
-   "vendu": 3,
-   "ecarte": 9,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à MAUREPAS de 125m²",
-   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1204.2,
-  "reseau": "safti",
-  "departement": "88",
-  "visitees": 3,
-  "gardes": 3,
-  "tronquee": true,
-  "etats": {
-   "garde": 3,
+   "garde": 25,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -267,7 +238,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1204.3,
-  "gardes": 161
+  "seconde": 1203.5,
+  "gardes": 141
  }
 ]
