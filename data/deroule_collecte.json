@@ -1,290 +1,114 @@
 {
- "minutes": 28.1,
+ "minutes": 28.0,
  "agences": [
   {
-   "agence": "LH immo.com",
-   "secondes": 67,
-   "pages": 16,
+   "agence": "Century 21",
+   "secondes": 100,
+   "pages": 21,
    "gardes": 8,
    "vendus": 0,
-   "ecartes": 6,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 102,
-   "sitemap_dates": 70,
-   "sitemap": "ok 70",
-   "deja_ecartees": 1,
-   "illisible_exemple": {
-    "url": "https://www.lhimmo.com/iwp_offre/vente/",
-    "cause": "aucune annonce lue",
-    "titre": "Archives des Vente - LH immo",
-    "octets": 88674
-   },
-   "motifs": {
-    "titre_hors_cible:appartement": 4,
-    "location": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.lhimmo.com/annonce/hyper-centre-ville-appartement-t4/",
-     "titre": "HYPER CENTRE-VILLE – Appartement T4 avec parking - LH immo"
-    },
-    "location": {
-     "url": "https://www.lhimmo.com/annonce/rue-mazeline-t1-meuble-de-30-m2/",
-     "titre": "Rue Mazeline - T1 meublé de 30 m² - LH immo"
-    }
-   }
-  },
-  {
-   "agence": "LOR Immobilier",
-   "secondes": 106,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 12,
-   "sitemap": "ok 20",
-   "illisible_exemple": {
-    "url": "https://www.lorimmobilier.fr/vente/vente-maison-ansauville,LM288",
-    "cause": "aucune annonce lue",
-    "titre": "404 - Page introuvable",
-    "octets": 47717
-   },
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.lorimmobilier.fr/vente/vente-maison-luneville,VM366",
-     "titre": "CHATEAU"
-    }
-   }
-  },
-  {
-   "agence": "La Bonne Adresse",
-   "secondes": 66,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 3,
+   "ecartes": 13,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 7,
-   "sitemap_dates": 34,
-   "sitemap": "ok 34",
-   "deja_ecartees": 1,
+   "adresses_ecartees": 6,
+   "sitemap_dates": 212,
+   "sitemap": "ok 213",
+   "deja_ecartees": 71,
    "motifs": {
-    "titre_hors_cible:37 annonces": 1,
-    "prix_trop_haut": 2
+    "titre_hors_cible:appartement": 12,
+    "titre_hors_cible:parking": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:37 annonces": {
-     "url": "https://www.labonneadresseimmo.fr/vente/1",
-     "titre": "37 annonces de ventes immobilières"
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-joelpierre-nancy.com/trouver_logement/detail/15761543863/",
+     "titre": "Appartement F3 à vendre - 3 pièces - 63.1 m2 - JARVILLE LA MALGRANGE - 54 - LORRAINE - Century 21 Joël Pierre Immobilier"
     },
-    "prix_trop_haut": {
-     "url": "https://www.labonneadresseimmo.fr/vente/12-ste-mere-eglise/propriete/t6/664-superbe-propriete-du-18eme-avec-deux-gites-dependances-et-terrain/",
-     "titre": "SUPERBE PROPRIETE DU 18EME AVEC DEUX GITES, DEPENDANCES ET TERRAIN"
+    "titre_hors_cible:parking": {
+     "url": "https://www.century21-joelpierre-nancy.com/trouver_logement/detail/17223586960/",
+     "titre": "parking à louer - 20.0 m2 - NANCY - 54 - LORRAINE - Century 21 Joël Pierre Immobilier"
     }
    }
   },
   {
-   "agence": "La Cif",
-   "secondes": 46,
-   "pages": 17,
-   "gardes": 3,
+   "agence": "Century 21",
+   "secondes": 71,
+   "pages": 10,
+   "gardes": 8,
    "vendus": 0,
-   "ecartes": 8,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
+   "sitemap_dates": 88,
+   "sitemap": "ok 89",
+   "deja_ecartees": 57,
+   "motifs": {
+    "titre_hors_cible:appartement": 2
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-po-st-max.com/trouver_logement/detail/17198775873/",
+     "titre": "Appartement à vendre - 2 pièces - 40.77 m2 - NANCY - 54 - LORRAINE - Century 21 Les Portes D"
+    }
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 28,
+   "pages": 6,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
    "illisibles": 6,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 37,
-   "sitemap_dates": 17,
-   "sitemap": "ok 17",
-   "illisible_exemple": {
-    "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre-1/soyez-recompense-en-parrainant-vos-amis-ou-votre-famille-copie",
-    "cause": "aucune annonce lue",
-    "titre": "Parrainer avec CIF Normandie, c'est simple et rapide !",
-    "octets": 92122
-   },
-   "motifs": {
-    "titre_hors_cible:pourquoi choisir": 2,
-    "titre_hors_cible:maison neuve": 5,
-    "titre_hors_cible:appartement": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:pourquoi choisir": {
-     "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre",
-     "titre": "Pourquoi choisir CIF Normandie pour mettre en vente son logement"
-    },
-    "titre_hors_cible:maison neuve": {
-     "url": "https://www.groupecif-normandie.com/maison/vente-neuf-havre-maison-t4-cif-normandie-3",
-     "titre": "Vente maison neuve T4, Le Havre - Groupe PFN"
-    },
-    "titre_hors_cible:appartement": {
-     "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre-1",
-     "titre": "Pourquoi confier la vente de votre appartement ou maison au Havre à CIF Normandie ?"
-    }
-   }
-  },
-  {
-   "agence": "La Petite Agence.com",
-   "secondes": 84,
-   "pages": 16,
-   "gardes": 8,
-   "vendus": 5,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 31,
-   "sitemap_dates": 81,
-   "sitemap": "ok 81",
-   "motifs": {
-    "titre_hors_cible:annonces": 1,
-    "prix_trop_haut": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:annonces": {
-     "url": "https://www.lapetite-agence.com/vente/1",
-     "titre": "Annonces immobilières | LA PETITE AGENCE"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.lapetite-agence.com/vente/401-estivareilles/maison/8194-pavillon-de-plain-pied",
-     "titre": "PAVILLON DE PLAIN-PIED"
-    }
-   }
-  },
-  {
-   "agence": "La Plaine Immobilier",
-   "secondes": 64,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap_dates": 42,
-   "sitemap": "ok 42"
-  },
-  {
-   "agence": "La Vaux Immobilier",
-   "secondes": 76,
-   "pages": 15,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 2,
-   "illisibles": 4,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 16,
-   "sitemap_dates": 85,
-   "sitemap": "ok 85",
-   "deja_ecartees": 32,
-   "motifs": {
-    "titre_hors_cible:maison neuves": 1,
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:maison neuves": {
-     "url": "https://lavauximmobilier.com/bien/maison-neuves-maisons-3-pieces-73-m2/",
-     "titre": "Maison Neuves Maisons 3 pièces 73 m2"
-    },
-    "ni_surface_ni_prix_credible": {
-     "url": "https://lavauximmobilier.com/vendre-maison-succession-nancy/",
-     "titre": "Vendre une maison en succession à Nancy"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://lavauximmobilier.com/vendre-situation-particuliere/",
-    "cause": "aucune annonce lue",
-    "titre": "Vendre dans une situation particulière",
-    "octets": 26064
-   }
-  },
-  {
-   "agence": "AFTim",
-   "secondes": 12,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
    "sitemap": "aucune page de bien",
    "index_statut": 200,
-   "index_titre": "Agence immobilière au Touquet-Paris-Plage | AFTIM"
-  },
-  {
-   "agence": "AIC Immobilier",
-   "secondes": 122,
-   "pages": 45,
-   "gardes": 1,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 44,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap_dates": 71,
-   "sitemap": "ok 71",
-   "deja_ecartees": 2,
+   "index_titre": "Agence immobilière à Albert 80300 - Century 21 Agence Albert",
    "illisible_exemple": {
-    "url": "https://www.aicimmobilier.fr/property/luxury-family-home-4/",
+    "url": "https://century21-agence-albert.com/bien-vendu/15749914241/",
     "cause": "aucune annonce lue",
-    "titre": "Single family home – AIC Immobilier",
-    "octets": 106067
+    "titre": "Achat de maison à Albert – C21 – Consultez nos annonces de ventes de maison à Albert",
+    "octets": 189514
    }
   },
   {
-   "agence": "AJC immobilier",
+   "agence": "Century 21",
    "secondes": 59,
-   "pages": 8,
+   "pages": 10,
    "gardes": 8,
    "vendus": 0,
-   "ecartes": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 17,
-   "sitemap_dates": 27,
-   "sitemap": "ok 27"
+   "sitemap_dates": 23,
+   "sitemap": "ok 23",
+   "deja_ecartees": 12,
+   "motifs": {
+    "titre_hors_cible:appartement": 1,
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-arconance-honfleur.com/trouver_logement/detail/17212911599/",
+     "titre": "Appartement F2 à vendre - 2 pièces - 45.84 m2 - HONFLEUR - 14 - BASSE-NORMANDIE - Century 21 Arconance Immobilier"
+    },
+    "prix_trop_haut": {
+     "url": "https://www.century21-arconance-honfleur.com/trouver_logement/detail/13080497186/",
+     "titre": "maison à vendre - 5 pièces - 133.0 m2 - DEAUVILLE - 14 - BASSE-NORMANDIE - Century 21 Arconance Immobilier"
+    }
+   }
   },
   {
-   "agence": "AS Immobilier",
-   "secondes": 40,
-   "pages": 5,
-   "gardes": 5,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 48,
-   "sitemap_dates": 27,
-   "sitemap": "ok 27",
-   "deja_ecartees": 22
-  },
-  {
-   "agence": "Cabinet JC Lebourg",
+   "agence": "Century 21",
    "secondes": 62,
    "pages": 8,
    "gardes": 8,
@@ -294,153 +118,14 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 17,
-   "sitemap_dates": 22,
-   "sitemap": "ok 22",
-   "deja_ecartees": 2
+   "adresses_ecartees": 9,
+   "sitemap_dates": 36,
+   "sitemap": "ok 37",
+   "deja_ecartees": 9
   },
   {
-   "agence": "Cabinet Quesnée Immobilier",
-   "secondes": 33,
-   "pages": 2,
-   "gardes": 2,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 31,
-   "sitemap": "ok 4",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Cabinet Ray",
-   "secondes": 68,
-   "pages": 14,
-   "gardes": 8,
-   "vendus": 3,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "absent",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 1,
-   "sitemap_dates": 75,
-   "sitemap": "ok 75",
-   "deja_ecartees": 11,
-   "motifs": {
-    "prix_trop_haut": 3
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.immo-ray.com/fr/a/vente/maisons/chalonnais/2027/region-montcenis-belle-demeure-au-calme-avec-etang-3-ha-environ",
-     "titre": "Région Montcenis. BELLE DEMEURE AU CALME AVEC ETANG 3 HA ENVIRON"
-    }
-   }
-  },
-  {
-   "agence": "Cabinet Reca",
-   "secondes": 48,
-   "pages": 6,
-   "gardes": 6,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "aucune page de bien",
-   "index_statut": 200,
-   "index_titre": "Agence Immobilière à Noyon. Vente et location"
-  },
-  {
-   "agence": "Cabinet de Simencourt",
-   "secondes": 67,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 131,
-   "sitemap_dates": 73,
-   "sitemap": "ok 73",
-   "deja_ecartees": 3,
-   "illisible_exemple": {
-    "url": "https://www.de-simencourtimmobilier.fr/vente/vallee-de-la-bresle/1",
-    "cause": "aucune annonce lue",
-    "titre": "0 annonces immobilières dans La Vallée de la Bresle",
-    "octets": 191427
-   }
-  },
-  {
-   "agence": "Cap Immobilier",
-   "secondes": 76,
-   "pages": 6,
-   "gardes": 6,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap": "ok 23",
-   "deja_ecartees": 3
-  },
-  {
-   "agence": "Carrara Immobilier",
-   "secondes": 33,
-   "pages": 6,
-   "gardes": 4,
-   "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 21,
-   "sitemap_dates": 8,
-   "sitemap": "ok 8",
-   "deja_ecartees": 2,
-   "motifs": {
-    "prix_trop_haut": 2
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.carrara.immo/vente/40-vaux/propriete/10067-vaux-maison-d-exeption",
-     "titre": "Vaux - MAISON D’EXEPTION"
-    }
-   }
-  },
-  {
-   "agence": "Casa",
-   "secondes": 90,
-   "pages": 13,
-   "gardes": 8,
-   "vendus": 3,
-   "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 11,
-   "sitemap_dates": 433,
-   "sitemap": "ok 433",
-   "deja_ecartees": 8,
-   "illisible_exemple": {
-    "url": "https://www.immo-casa.fr/louer-un-bien/maison-de-ville-a-louvigny-sur-3-niveau/",
-    "cause": "aucune annonce lue",
-    "titre": "Maison de ville à LOUVIGNY sur 3 niveau - Casa Agence immobilière",
-    "octets": 249921
-   }
-  },
-  {
-   "agence": "Causeret Immobilier",
-   "secondes": 48,
+   "agence": "Century 21",
+   "secondes": 61,
    "pages": 9,
    "gardes": 8,
    "vendus": 0,
@@ -449,110 +134,99 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 98,
-   "sitemap": "ok 98",
+   "adresses_ecartees": 3,
+   "sitemap_dates": 29,
+   "sitemap": "ok 29",
+   "deja_ecartees": 8,
    "motifs": {
-    "prix_trop_haut": 1
+    "titre_hors_cible:appartement": 1
    },
    "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://causeretimmobilier.fr/maison/la-maison-iris/",
-     "titre": "La maison Iris - © CAUSERET IMMOBILIER"
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-guyon-epinal.com/trouver_logement/detail/17131974335/",
+     "titre": "Appartement à vendre - 4 pièces - 78.75 m2 - EPINAL - 88 - LORRAINE - Century 21 Guyon Immobilier"
     }
    }
   },
   {
-   "agence": "Century 21",
+   "agence": "Champanelle Immobilier",
    "secondes": 52,
-   "pages": 6,
-   "gardes": 6,
+   "pages": 8,
+   "gardes": 8,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 64,
-   "sitemap": "ok 65",
+   "adresses_ecartees": 9,
+   "sitemap_dates": 19,
+   "sitemap": "ok 19",
    "deja_ecartees": 4
   },
   {
-   "agence": "Century 21",
-   "secondes": 54,
-   "pages": 8,
-   "gardes": 6,
-   "vendus": 2,
+   "agence": "Château-Thierry Immobilier",
+   "secondes": 1,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 1,
-   "sitemap_dates": 53,
-   "sitemap": "ok 53",
-   "deja_ecartees": 13
+   "robots": "illisible",
+   "sitemap": "injoignable (ConnectionError)",
+   "index_statut": "Error"
   },
   {
-   "agence": "Century 21",
-   "secondes": 76,
-   "pages": 10,
+   "agence": "Clic house",
+   "secondes": 51,
+   "pages": 12,
    "gardes": 8,
-   "vendus": 0,
-   "ecartes": 2,
+   "vendus": 3,
+   "ecartes": 1,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap_dates": 59,
-   "sitemap": "ok 59",
-   "deja_ecartees": 33,
+   "adresses_ecartees": 35,
+   "sitemap_dates": 50,
+   "sitemap": "ok 50",
+   "deja_ecartees": 7,
    "motifs": {
-    "titre_hors_cible:appartement": 2
+    "titre_hors_cible:appartement": 1
    },
    "ecartes_exemples": {
     "titre_hors_cible:appartement": {
-     "url": "https://www.century21agencegrandsud.com/trouver_logement/detail/16945813373/",
-     "titre": "Appartement Studio à louer - 1 pièce - 12.0 m2 - TOURS - 37 - CENTRE - Century 21 Agence Grand Sud"
+     "url": "https://www.clichouse.fr/vente/14-calvados/22-villers-sur-mer/a-vendre-appartement-t2-villers-sur-mer/6787-rez-de-jardin",
+     "titre": "- A VENDRE APPARTEMENT T2 VILLERS SUR MER -"
     }
    }
   },
   {
-   "agence": "Century 21",
-   "secondes": 46,
-   "pages": 10,
+   "agence": "Concept Immo 54",
+   "secondes": 56,
+   "pages": 8,
    "gardes": 6,
    "vendus": 0,
-   "ecartes": 2,
+   "ecartes": 0,
    "illisibles": 2,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 41,
-   "sitemap": "ok 42",
-   "deja_ecartees": 32,
-   "motifs": {
-    "titre_hors_cible:appartement": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.century21-centre-habitat-tours.com/trouver_logement/detail/17217590222/",
-     "titre": "Appartement T2 à vendre - 2 pièces - 47.34 m2 - TOURS - 37 - CENTRE - Century 21 Centre Habitat"
-    }
-   },
+   "sitemap_statut": 500,
+   "sitemap": "HTTP 500",
+   "index_statut": 200,
+   "index_titre": "Agence immobilière à Toul et Saizerais | Concept Immo 54",
+   "deja_ecartees": 2,
    "illisible_exemple": {
-    "url": "https://www.century21-centre-habitat-tours.com/trouver_logement/detail/17173164894/",
+    "url": "https://concept-immo54.fr/biens-loues/1",
     "cause": "aucune annonce lue",
-    "titre": "parking à louer - 4.0 m2 - TOURS - 37 - CENTRE - Century 21 Centre Habitat",
-    "octets": 193711
+    "titre": "Biens immobiliers déjà loués | Concept Immo 54",
+    "octets": 576043
    }
   },
   {
-   "agence": "Century 21",
-   "secondes": 49,
+   "agence": "Concordis",
+   "secondes": 107,
    "pages": 9,
    "gardes": 8,
    "vendus": 0,
@@ -561,23 +235,22 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 63,
-   "sitemap": "ok 63",
-   "deja_ecartees": 16,
+   "adresses_ecartees": 110,
+   "sitemap": "ok 98",
+   "deja_ecartees": 2,
    "motifs": {
-    "titre_hors_cible:terrain": 1
+    "titre_hors_cible:terrain constructible": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:terrain": {
-     "url": "https://www.century21agencemassot-nouveau.com/trouver_logement/detail/17092456747/",
-     "titre": "terrain à vendre - 1000.0 m2 - MERCEUIL - 21 - BOURGOGNE - Century 21 Agence Massot-Nouveau"
+    "titre_hors_cible:terrain constructible": {
+     "url": "https://www.concordis-immo.fr/vente/maison-individuelle-7-pieces-toul-54200,VM51138",
+     "titre": "Maison 220 m² sur terrain constructible de 5 550 m²"
     }
    }
   },
   {
-   "agence": "Century 21",
-   "secondes": 67,
+   "agence": "La Voile Immobilier",
+   "secondes": 133,
    "pages": 15,
    "gardes": 8,
    "vendus": 0,
@@ -586,23 +259,87 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap_dates": 318,
-   "sitemap": "ok 319",
-   "deja_ecartees": 93,
+   "adresses_ecartees": 33,
+   "sitemap": "ok 23",
    "motifs": {
-    "titre_hors_cible:appartement": 7
+    "prix_trop_haut": 5,
+    "titre_hors_cible:maison neuve": 1,
+    "titre_hors_cible:local commercial": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.century21-martinot-immobilier-troyes.com/trouver_logement/detail/17208026417/",
-     "titre": "Appartement F5 à vendre - 5 pièces - 112.0 m2 - TROYES - 10 - CHAMPAGNE-ARDENNE - Century 21 Martinot Immobilier"
+    "prix_trop_haut": {
+     "url": "https://www.lavoileimmobilier.fr/vente/maison-individuelle-10-pieces-caen-14000,VM290",
+     "titre": "QUARTIER HASTINGS"
+    },
+    "titre_hors_cible:maison neuve": {
+     "url": "https://www.lavoileimmobilier.fr/vente/maison-individuelle-6-pieces-ifs-14123,VM368",
+     "titre": "MAISON NEUVE IFS"
+    },
+    "titre_hors_cible:local commercial": {
+     "url": "https://www.lavoileimmobilier.fr/vente/immobilier-pro-local-commercial-186-m2-caen-14000,VP068",
+     "titre": "Local commercial à vendre, 186 m² - Caen 14000"
     }
    }
   },
   {
-   "agence": "Century 21",
-   "secondes": 57,
+   "agence": "Lacomblez Immobilier",
+   "secondes": 96,
+   "pages": 25,
+   "gardes": 4,
+   "vendus": 3,
+   "ecartes": 17,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 112,
+   "sitemap_dates": 55,
+   "sitemap": "ok 55",
+   "deja_ecartees": 30,
+   "motifs": {
+    "titre_hors_cible:annonces": 1,
+    "prix_trop_haut": 12,
+    "titre_hors_cible:parking": 1,
+    "titre_hors_cible:appartement": 1,
+    "titre_hors_cible:studio": 1,
+    "titre_hors_cible:loft": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:annonces": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1",
+     "titre": "Annonces immobilières | Lacomblez Immobilier"
+    },
+    "prix_trop_haut": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/maison/715-lille-gambetta-wazemmes-une-maison-de-charme-a-decouvrir",
+     "titre": "LILLE – GAMBETTA / WAZEMMES : UNE MAISON DE CHARME À DÉCOUVRIR !"
+    },
+    "titre_hors_cible:parking": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/duplex/607-lille-wazemmes-t5-duplex-avec-terrasse-garage-parking",
+     "titre": "LILLE - WAZEMMES | T5 DUPLEX AVEC TERRASSE, GARAGE & PARKING"
+    },
+    "titre_hors_cible:appartement": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/propriete/685-lille-montebello-incroyable-appartement-de-217-m-style-loft-a-saisir-prestige",
+     "titre": "Lille Montebello - Incroyable appartement de 217 m² style loft a saisir !"
+    },
+    "titre_hors_cible:studio": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/maison/603-lille-wazemmes-maison-studio",
+     "titre": "Lille Wazemmes-Maison+Studio !"
+    },
+    "titre_hors_cible:loft": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/propriete/482-lille-vauban-prox-rue-nationale-magnifique-loft-de-302-m-avec-terrasses-et-garage-prestige",
+     "titre": "LILLE Vauban/Prox Rue Nationale - Magnifique Loft de 302 m² avec Terrasses et garage !"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://www.lacomblezimmobilier.com/vente/7-wattrelos/maison/22-grande-maison-wattrelos",
+    "cause": "navigation : TimeoutError",
+    "titre": "",
+    "octets": 0
+   }
+  },
+  {
+   "agence": "Coup de Coeur Immo",
+   "secondes": 63,
    "pages": 9,
    "gardes": 8,
    "vendus": 0,
@@ -611,34 +348,233 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 4,
-   "sitemap_dates": 67,
-   "sitemap": "ok 67",
-   "deja_ecartees": 20,
+   "adresses_ecartees": 10,
+   "sitemap_dates": 13,
+   "sitemap": "ok 13",
+   "deja_ecartees": 2,
    "motifs": {
-    "titre_hors_cible:appartement": 1
+    "ni_surface_ni_prix_credible": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.century21-bertin-caen.com/trouver_logement/detail/17066745907/",
-     "titre": "Appartement F1 à vendre - 1 pièce - 27.65 m2 - CAEN - 14 - BASSE-NORMANDIE - Century 21 Bertin Immobilier"
+    "ni_surface_ni_prix_credible": {
+     "url": "https://coup2coeurimmobilier.fr/vendre-succession/",
+     "titre": "Vendre une maison en succession à Longwy | Coup2Coeur"
     }
    }
   },
   {
-   "agence": "Century 21",
-   "secondes": 18,
-   "pages": 2,
-   "gardes": 2,
+   "agence": "Cv Immobilier",
+   "secondes": 66,
+   "pages": 11,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 2,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 13,
+   "sitemap_dates": 43,
+   "sitemap": "ok 43",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.cvimmobilier.fr/biens-vendus/1",
+    "cause": "aucune annonce lue",
+    "titre": "0 biens vendus | CV Immobilier",
+    "octets": 187520
+   },
+   "motifs": {
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.cvimmobilier.fr/nos-actualites/vendre-sa-maison-a-louviers-les-7-erreurs-de-renovation-qui-peuvent-vous-couter-cher.html",
+     "titre": "Selling your house in Louviers: 7 renovation mistakes that can cost you early"
+    }
+   }
+  },
+  {
+   "agence": "Cyril Thienpont Immobilier",
+   "secondes": 151,
+   "pages": 20,
+   "gardes": 8,
+   "vendus": 12,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 36,
+   "sitemap": "ok 106",
+   "deja_ecartees": 1
+  },
+  {
+   "agence": "Côté Ouest Immobilier",
+   "secondes": 115,
+   "pages": 14,
+   "gardes": 8,
+   "vendus": 4,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 73,
+   "sitemap": "ok 84",
+   "deja_ecartees": 1,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.cote-ouest-immo.fr/vente/maison-7-pieces-saint-martin-du-manoir-76290,VM4952",
+     "titre": "SAINT MARTIN DU MANOIR"
+    }
+   }
+  },
+  {
+   "agence": "Damonte Immobilier",
+   "secondes": 5,
+   "pages": 0,
+   "gardes": 0,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "sans <loc>",
+   "index_statut": 200,
+   "index_titre": "Agence immobilière à Troyes depuis 1965 | Groupe Damonte"
+  },
+  {
+   "agence": "De Noray Immobilier",
+   "secondes": 73,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 38,
+   "sitemap_dates": 84,
+   "sitemap": "ok 84",
+   "deja_ecartees": 8
+  },
+  {
+   "agence": "Delafosse & Associée",
+   "secondes": 88,
+   "pages": 12,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 3,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 171,
+   "sitemap_dates": 435,
+   "sitemap": "ok 435",
+   "deja_ecartees": 6,
+   "motifs": {
+    "prix_trop_haut": 2,
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://delafosse.immo/annonces/propriete-style-anglo-normande/",
+     "titre": "PROPRIÉTÉ STYLE ANGLO-NORMANDE - Delafosse & Associée"
+    },
+    "ni_surface_ni_prix_credible": {
+     "url": "https://delafosse.immo/annonces/elegante-propriete-de-caractere-avec-vue-mer/",
+     "titre": "ÉLÉGANTE PROPRIÉTÉ DE CARACTÈRE AVEC VUE MER - Delafosse & Associée"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://delafosse.immo/nos-biens-a-deauville/",
+    "cause": "aucune annonce lue",
+    "titre": "WordPress &gt; Erreur",
+    "octets": 3469
+   }
+  },
+  {
+   "agence": "Delaitre immobilier",
+   "secondes": 147,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 12,
+   "sitemap_dates": 347,
+   "sitemap": "ok 348",
+   "deja_ecartees": 34,
+   "motifs": {
+    "prix_trop_haut": 1,
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.delaitreimmobilier.fr/biens/402/bien-exceptionnel-sur-site-exceptionnel-maison-ancienne-renovee-avec-vue-incroyable",
+     "titre": "Bien exceptionnel sur site exceptionnel, maison ancienne rénovée avec vue incroyable , stationnements, jardin"
+    },
+    "ni_surface_ni_prix_credible": {
+     "url": "https://www.delaitreimmobilier.fr/biens/427/mont-saint-aignan-maison-de-qualite-calme-lumineuse-de-170-m2",
+     "titre": "mont Saint Aignan Maison de qualité calme, lumineuse de 170 m2"
+    }
+   }
+  },
+  {
+   "agence": "Deletan Immobilier",
+   "secondes": 80,
+   "pages": 18,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 9,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap": "ok 34",
+   "adresses_ecartees": 2,
+   "sitemap_dates": 34,
+   "deja_ecartees": 1,
+   "motifs": {
+    "prix_trop_haut": 9
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://deletang-immobilier.com/nos-biens/contemporaine-de-plain-pied-d-rsquo-architecte-parc-1-hectare-7-120",
+     "titre": "Deletang Immobilier : des demeures d"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://deletang-immobilier.com/nos-biens/hyper-centre-tours-appartement-t2-de-charme-129",
+    "cause": "aucune annonce lue",
+    "titre": "Deletang Immobilier : des demeures d'exception",
+    "octets": 72623
+   }
+  },
+  {
+   "agence": "Demeures du Perche et de Normandie",
+   "secondes": 17,
+   "pages": 1,
+   "gardes": 1,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "sitemap_dates": 98,
-   "sitemap": "ok 98",
-   "deja_ecartees": 4
+   "adresses_ecartees": 1,
+   "sitemap_dates": 30,
+   "sitemap": "ok 30",
+   "deja_ecartees": 20
   }
  ]
 }
