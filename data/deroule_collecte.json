@@ -2,322 +2,222 @@
  "minutes": 28.1,
  "agences": [
   {
-   "agence": "Bagnoles Immobilier",
-   "secondes": 203,
-   "pages": 31,
+   "agence": "LH immo.com",
+   "secondes": 67,
+   "pages": 16,
    "gardes": 8,
-   "vendus": 23,
-   "ecartes": 0,
-   "illisibles": 0,
+   "vendus": 0,
+   "ecartes": 6,
+   "illisibles": 2,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 106,
-   "sitemap": "ok 184"
+   "adresses_ecartees": 102,
+   "sitemap_dates": 70,
+   "sitemap": "ok 70",
+   "deja_ecartees": 1,
+   "illisible_exemple": {
+    "url": "https://www.lhimmo.com/iwp_offre/vente/",
+    "cause": "aucune annonce lue",
+    "titre": "Archives des Vente - LH immo",
+    "octets": 88674
+   },
+   "motifs": {
+    "titre_hors_cible:appartement": 4,
+    "location": 2
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.lhimmo.com/annonce/hyper-centre-ville-appartement-t4/",
+     "titre": "HYPER CENTRE-VILLE – Appartement T4 avec parking - LH immo"
+    },
+    "location": {
+     "url": "https://www.lhimmo.com/annonce/rue-mazeline-t1-meuble-de-30-m2/",
+     "titre": "Rue Mazeline - T1 meublé de 30 m² - LH immo"
+    }
+   }
   },
   {
-   "agence": "Baudart Immo",
-   "secondes": 21,
-   "pages": 2,
-   "gardes": 2,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 202,
-   "sitemap": "HTTP 202",
-   "index_statut": 202,
-   "index_titre": "Loading https://www.baudartimmo.fr/annonces/transaction/vent",
-   "deja_ecartees": 6
-  },
-  {
-   "agence": "Benedic Immobilier",
-   "secondes": 42,
-   "pages": 6,
-   "gardes": 5,
+   "agence": "LOR Immobilier",
+   "secondes": 106,
+   "pages": 10,
+   "gardes": 8,
    "vendus": 0,
    "ecartes": 1,
-   "illisibles": 0,
+   "illisibles": 1,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 30,
-   "sitemap": "aucune page de bien",
-   "index_statut": 200,
-   "index_titre": "Benedic immobilier Agence immobilière à Metz Nancy ... | Ben",
+   "adresses_ecartees": 12,
+   "sitemap": "ok 20",
+   "illisible_exemple": {
+    "url": "https://www.lorimmobilier.fr/vente/vente-maison-ansauville,LM288",
+    "cause": "aucune annonce lue",
+    "titre": "404 - Page introuvable",
+    "octets": 47717
+   },
    "motifs": {
     "prix_trop_haut": 1
    },
    "ecartes_exemples": {
     "prix_trop_haut": {
-     "url": "https://benedicsa.com/particuliers/ventes/maison-d-architecte-courcelles-chaussy-7-pieces-153-m2-11005",
-     "titre": "Maison d"
+     "url": "https://www.lorimmobilier.fr/vente/vente-maison-luneville,VM366",
+     "titre": "CHATEAU"
     }
    }
   },
   {
-   "agence": "Berry Immobilier",
-   "secondes": 49,
-   "pages": 12,
+   "agence": "La Bonne Adresse",
+   "secondes": 66,
+   "pages": 11,
    "gardes": 8,
-   "vendus": 1,
+   "vendus": 0,
    "ecartes": 3,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 51,
-   "sitemap_dates": 150,
-   "sitemap": "ok 150",
+   "adresses_ecartees": 7,
+   "sitemap_dates": 34,
+   "sitemap": "ok 34",
    "deja_ecartees": 1,
+   "motifs": {
+    "titre_hors_cible:37 annonces": 1,
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:37 annonces": {
+     "url": "https://www.labonneadresseimmo.fr/vente/1",
+     "titre": "37 annonces de ventes immobilières"
+    },
+    "prix_trop_haut": {
+     "url": "https://www.labonneadresseimmo.fr/vente/12-ste-mere-eglise/propriete/t6/664-superbe-propriete-du-18eme-avec-deux-gites-dependances-et-terrain/",
+     "titre": "SUPERBE PROPRIETE DU 18EME AVEC DEUX GITES, DEPENDANCES ET TERRAIN"
+    }
+   }
+  },
+  {
+   "agence": "La Cif",
+   "secondes": 46,
+   "pages": 17,
+   "gardes": 3,
+   "vendus": 0,
+   "ecartes": 8,
+   "illisibles": 6,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 37,
+   "sitemap_dates": 17,
+   "sitemap": "ok 17",
+   "illisible_exemple": {
+    "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre-1/soyez-recompense-en-parrainant-vos-amis-ou-votre-famille-copie",
+    "cause": "aucune annonce lue",
+    "titre": "Parrainer avec CIF Normandie, c'est simple et rapide !",
+    "octets": 92122
+   },
+   "motifs": {
+    "titre_hors_cible:pourquoi choisir": 2,
+    "titre_hors_cible:maison neuve": 5,
+    "titre_hors_cible:appartement": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:pourquoi choisir": {
+     "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre",
+     "titre": "Pourquoi choisir CIF Normandie pour mettre en vente son logement"
+    },
+    "titre_hors_cible:maison neuve": {
+     "url": "https://www.groupecif-normandie.com/maison/vente-neuf-havre-maison-t4-cif-normandie-3",
+     "titre": "Vente maison neuve T4, Le Havre - Groupe PFN"
+    },
+    "titre_hors_cible:appartement": {
+     "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre-1",
+     "titre": "Pourquoi confier la vente de votre appartement ou maison au Havre à CIF Normandie ?"
+    }
+   }
+  },
+  {
+   "agence": "La Petite Agence.com",
+   "secondes": 84,
+   "pages": 16,
+   "gardes": 8,
+   "vendus": 5,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 31,
+   "sitemap_dates": 81,
+   "sitemap": "ok 81",
    "motifs": {
     "titre_hors_cible:annonces": 1,
     "prix_trop_haut": 2
    },
    "ecartes_exemples": {
     "titre_hors_cible:annonces": {
-     "url": "https://www.agence-berry-immobilier.fr/vente/1",
-     "titre": "Annonces immobilières | BERRY IMMOBILIER"
+     "url": "https://www.lapetite-agence.com/vente/1",
+     "titre": "Annonces immobilières | LA PETITE AGENCE"
     },
     "prix_trop_haut": {
-     "url": "https://www.agence-berry-immobilier.fr/vente/1-issoudun/maison/3512-chouday-36100-belle-longere-de-plain-pied-sur-un-terrain-de-2190m2",
-     "titre": "CHOUDAY (36100) - Belle longère de plain-pied sur un terrain de 2190m2"
+     "url": "https://www.lapetite-agence.com/vente/401-estivareilles/maison/8194-pavillon-de-plain-pied",
+     "titre": "PAVILLON DE PLAIN-PIED"
     }
-   },
-   "vendus_dans_l_adresse": 1
+   }
   },
   {
-   "agence": "Bias Immobilier",
-   "secondes": 0,
-   "pages": 0,
-   "gardes": 0,
-   "fin": "robots.txt interdit",
-   "robots": "interdit"
-  },
-  {
-   "agence": "Bien chez soi immobilier",
-   "secondes": 55,
-   "pages": 12,
+   "agence": "La Plaine Immobilier",
+   "secondes": 64,
+   "pages": 8,
    "gardes": 8,
-   "vendus": 2,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 49,
-   "sitemap_dates": 69,
-   "sitemap": "ok 69",
-   "deja_ecartees": 1,
-   "motifs": {
-    "ni_surface_ni_prix_credible": 1,
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.bienchezsoi-immo.com/vendre-son-bien-immobilier",
-     "titre": "Vendre son bien immobilier Troyes | Bien chez soi Immobilier"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.bienchezsoi-immo.com/vente/10-aube/16-st-pouange/22-propriete/t9/861-a-vendre-a-10km-gare-troyes-propriete-294m-dependance-350m-parc-paysager-de-3140m/",
-     "titre": "A VENDRE A 10km GARE TROYES PROPRIETE 294m², DEPENDANCE 350m², PARC PAYSAGER DE 3140m²"
-    }
-   },
-   "vendus_dans_l_adresse": 1
-  },
-  {
-   "agence": "Bon'Appart",
-   "secondes": 51,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 1,
+   "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 51,
+   "sitemap_dates": 42,
+   "sitemap": "ok 42"
+  },
+  {
+   "agence": "La Vaux Immobilier",
+   "secondes": 76,
+   "pages": 15,
+   "gardes": 8,
+   "vendus": 1,
+   "ecartes": 2,
+   "illisibles": 4,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 16,
    "sitemap_dates": 85,
    "sitemap": "ok 85",
-   "deja_ecartees": 3
-  },
-  {
-   "agence": "Bonnabelle",
-   "secondes": 61,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "absent",
-   "sitemap_statut": 200,
-   "sitemap_dates": 58,
-   "sitemap": "ok 58"
-  },
-  {
-   "agence": "Boost Immo",
-   "secondes": 45,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 10,
-   "sitemap_dates": 31,
-   "sitemap": "ok 31",
-   "deja_ecartees": 4
-  },
-  {
-   "agence": "Bouctot Immobilier & Commerces",
-   "secondes": 95,
-   "pages": 34,
-   "gardes": 0,
-   "vendus": 2,
-   "ecartes": 4,
-   "illisibles": 28,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 34,
-   "sitemap": "ok 34",
-   "illisible_exemple": {
-    "url": "https://agence-immobiliere-cherbourg.net/project/salon-de-coiffure-mixte-3/vente-salon-de-coiffure-ec2232/",
-    "cause": "aucune annonce lue",
-    "titre": "Vente salon de coiffure ec2232 - Bouctot Immobilier",
-    "octets": 167403
-   },
+   "deja_ecartees": 32,
    "motifs": {
-    "prix_trop_haut": 1,
-    "ni_surface_ni_prix_credible": 3
+    "titre_hors_cible:maison neuves": 1,
+    "ni_surface_ni_prix_credible": 1
    },
    "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://agence-immobiliere-cherbourg.net/project/maison-darchitecte-a-cherbourg-en-cotentin/",
-     "titre": "Maison d"
+    "titre_hors_cible:maison neuves": {
+     "url": "https://lavauximmobilier.com/bien/maison-neuves-maisons-3-pieces-73-m2/",
+     "titre": "Maison Neuves Maisons 3 pièces 73 m2"
     },
     "ni_surface_ni_prix_credible": {
-     "url": "https://agence-immobiliere-cherbourg.net/project/maison-recente-de-plain-pied-dans-le-cotentin/",
-     "titre": "Maison récente de plain pied dans le Cotentin - Bouctot Immobilier"
+     "url": "https://lavauximmobilier.com/vendre-maison-succession-nancy/",
+     "titre": "Vendre une maison en succession à Nancy"
     }
-   }
-  },
-  {
-   "agence": "Bourgogne Buxy Immobilier",
-   "secondes": 49,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 14,
-   "sitemap_dates": 12,
-   "sitemap": "ok 12"
-  },
-  {
-   "agence": "Brique rouge",
-   "secondes": 51,
-   "pages": 18,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 10,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 42,
-   "sitemap": "ok 169",
-   "deja_ecartees": 1,
-   "motifs": {
-    "prix_trop_haut": 1,
-    "ni_surface_ni_prix_credible": 9
    },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.brique-rouge-immobilier.fr/vente/maison/campagne-de-bethune-domaine-familial_19969",
-     "titre": "Campagne de Béthune - Domaine familial - ESSARS"
-    },
-    "ni_surface_ni_prix_credible": {
-     "url": "https://www.brique-rouge-immobilier.fr/acheter/maison/essars/tous_quartiers/toutes_chambres/0-0",
-     "titre": "Acheter une maison à Essars - Brique Rouge Immobilier"
-    }
-   }
-  },
-  {
-   "agence": "Brosset Immobilier",
-   "secondes": 4,
-   "pages": 1,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap_dates": 7,
-   "sitemap": "ok 7",
-   "deja_ecartees": 6,
    "illisible_exemple": {
-    "url": "https://www.brosset-immobilier.fr/vendre-son-appartement-maison",
+    "url": "https://lavauximmobilier.com/vendre-situation-particuliere/",
     "cause": "aucune annonce lue",
-    "titre": "Comment bien vendre votre appartement ou maison à Tours | Brosset Immobilier",
-    "octets": 62271
+    "titre": "Vendre dans une situation particulière",
+    "octets": 26064
    }
   },
   {
-   "agence": "Bréville immobilier",
-   "secondes": 42,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 94,
-   "sitemap_dates": 44,
-   "sitemap": "ok 44",
-   "deja_ecartees": 3,
-   "vendus_dans_l_adresse": 1
-  },
-  {
-   "agence": "Cabinet Aelion immobilier",
-   "secondes": 15,
-   "pages": 3,
-   "gardes": 2,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 10,
-   "sitemap_dates": 4,
-   "sitemap": "ok 4",
-   "deja_ecartees": 1,
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.aelion-immobilier.com/vente/381-cresseveuille/propriete/t5/24-propriete-150-m-avec-dependances-19-ha-de-terrain/",
-     "titre": "PROPRIÉTÉ 150 M² AVEC DÉPENDANCES - 19 ha de terrain"
-    }
-   }
-  },
-  {
-   "agence": "Cabinet Choquet",
-   "secondes": 15,
+   "agence": "AFTim",
+   "secondes": 12,
    "pages": 0,
    "gardes": 0,
    "vendus": 0,
@@ -328,368 +228,122 @@
    "sitemap_statut": 200,
    "sitemap": "aucune page de bien",
    "index_statut": 200,
-   "index_titre": "Cabinet Choquet - agence immobilière à Lille"
+   "index_titre": "Agence immobilière au Touquet-Paris-Plage | AFTIM"
   },
   {
-   "agence": "Cabinet Courel",
-   "secondes": 11,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 4,
-   "sitemap_dates": 1,
-   "sitemap": "ok 1",
-   "deja_ecartees": 1
-  },
-  {
-   "agence": "Cabinet Dero Renard",
-   "secondes": 245,
-   "pages": 42,
-   "gardes": 1,
-   "vendus": 37,
-   "ecartes": 0,
-   "illisibles": 4,
-   "fin": "temps de l'agence épuisé",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 165,
-   "sitemap": "ok 123",
-   "deja_ecartees": 62,
-   "illisible_exemple": {
-    "url": "https://www.immorenard.com/vente/maison-6-pieces-sainte-adresse-76310,VM300",
-    "cause": "aucune annonce lue",
-    "titre": "À vendre - Maison, 6 pièces située à Sainte-Adresse (76310)",
-    "octets": 890697
-   }
-  },
-  {
-   "agence": "Cabinet Faudais",
-   "secondes": 55,
-   "pages": 12,
-   "gardes": 8,
-   "vendus": 3,
-   "ecartes": 0,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 151,
-   "sitemap_dates": 353,
-   "sitemap": "ok 353",
-   "vendus_dans_l_adresse": 1,
-   "illisible_exemple": {
-    "url": "https://www.cabinet-faudais.com/nos-actualites/vendre-maison-hiver-normandie.html",
-    "cause": "aucune annonce lue",
-    "titre": "Vendre sa maison en hiver en Normandie – Cabinet Faudais",
-    "octets": 147814
-   }
-  },
-  {
-   "agence": "Cabinet Lintot",
-   "secondes": 14,
-   "pages": 2,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap_dates": 13,
-   "sitemap": "ok 13",
-   "deja_ecartees": 11,
-   "illisible_exemple": {
-    "url": "https://www.cabinet-lintot.fr/annonces-immobilieres",
-    "cause": "aucune annonce lue",
-    "titre": "Biens immobiliers",
-    "octets": 5036
-   }
-  },
-  {
-   "agence": "Cabinet Vasse",
-   "secondes": 13,
-   "pages": 3,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "aucune page de bien",
-   "index_statut": 200,
-   "index_titre": "Cabinet Vasse - 2 agences immobilières à Caen dans le Calvad",
-   "deja_ecartees": 4,
-   "motifs": {
-    "titre_hors_cible:appartement": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://cabinet-vasse.com/fr/propriete/location+appartement+caen+82356146",
-     "titre": "Location immobilière : Appartement à Caen 1 pièce 30.54 m² 565 € / Mois (Charges comprises)- CABINET VASSE."
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://cabinet-vasse.com/fr/propriete/location+garage-parking+caen+87512161",
-    "cause": "aucune annonce lue",
-    "titre": "Location immobilière : Garage à Caen 128&nbsp;€ / Mois (Charges comprises)- CABINET VASSE.",
-    "octets": 147745
-   }
-  },
-  {
-   "agence": "Jacques Klein Immeubles",
-   "secondes": 75,
-   "pages": 14,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 3,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 40,
-   "sitemap_dates": 16,
-   "sitemap": "ok 16",
-   "motifs": {
-    "ni_surface_ni_prix_credible": 1,
-    "titre_hors_cible:appartement": 1,
-    "location": 1
-   },
-   "ecartes_exemples": {
-    "ni_surface_ni_prix_credible": {
-     "url": "https://jki-immo.fr/annonces/maison-plapeville/",
-     "titre": "Maison - PLAPEVILLE - Jacques Klein Immobilier"
-    },
-    "titre_hors_cible:appartement": {
-     "url": "https://jki-immo.fr/annonces/metz-hyper-centre-f3-f4-en-parfait-etat/",
-     "titre": "Appartement T4 - METZ HYPER CENTRE - Jacques Klein Immobilier"
-    },
-    "location": {
-     "url": "https://jki-immo.fr/annonces/briey-bas-t3-meuble/",
-     "titre": "BRIEY-BAS - T3 meublé - Jacques Klein Immobilier"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://jki-immo.fr/annonces/maison-individuelle-metz-queuleu/",
-    "cause": "aucune annonce lue",
-    "titre": "Maison individuelle - METZ QUEULEU - Jacques Klein Immobilier",
-    "octets": 303318
-   }
-  },
-  {
-   "agence": "Jean Jaurès Immobilier",
-   "secondes": 47,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 2,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 50,
-   "sitemap_dates": 97,
-   "sitemap": "ok 97",
-   "deja_ecartees": 5,
-   "vendus_dans_l_adresse": 1
-  },
-  {
-   "agence": "Joubeaux Immobilier",
-   "secondes": 48,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 1,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 27,
-   "sitemap_dates": 43,
-   "sitemap": "ok 43",
-   "motifs": {
-    "titre_hors_cible:48 biens": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:48 biens": {
-     "url": "https://www.joubeaux-immobilier.com/vente/1",
-     "titre": "48 biens immobiliers à vendre | Joubeaux Père et fils"
-    }
-   },
-   "vendus_dans_l_adresse": 1
-  },
-  {
-   "agence": "Jourdaine Aktion",
-   "secondes": 32,
-   "pages": 10,
-   "gardes": 3,
-   "vendus": 2,
-   "ecartes": 5,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap": "ok 10",
-   "motifs": {
-    "titre_hors_cible:appartement": 1,
-    "titre_hors_cible:vente d'immeubles": 2,
-    "titre_hors_cible:appartements": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.jourdainneaktion.fr/nos-biens-a-la-vente-appartements-w1",
-     "titre": "Acheter un appartement à Rouen et aux alentours - Jourdainne Aktion"
-    },
-    "titre_hors_cible:vente d'immeubles": {
-     "url": "https://www.jourdainneaktion.fr/nos-biens-a-la-vente-immeubles-w1",
-     "titre": "Vente d'immeubles pour investissement Rouen - Jourdainne Aktion"
-    },
-    "titre_hors_cible:appartements": {
-     "url": "https://www.jourdainneaktion.fr/nos-biens-a-la-vente-w1",
-     "titre": "Vente biens immobiliers Rouen : Maisons, appartements, terrains... - Jourdainne Aktion"
-    }
-   }
-  },
-  {
-   "agence": "Julie Étienne Immobilier",
-   "secondes": 106,
+   "agence": "AIC Immobilier",
+   "secondes": 122,
    "pages": 45,
    "gardes": 1,
-   "vendus": 4,
-   "ecartes": 2,
-   "illisibles": 38,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 44,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "sitemap": "ok 70",
-   "deja_ecartees": 4,
+   "adresses_ecartees": 19,
+   "sitemap_dates": 71,
+   "sitemap": "ok 71",
+   "deja_ecartees": 2,
    "illisible_exemple": {
-    "url": "https://www.julieetienneimmobilier.fr/index.php/detail-annonce/?id=4",
+    "url": "https://www.aicimmobilier.fr/property/luxury-family-home-4/",
     "cause": "aucune annonce lue",
-    "titre": "Détails annonces - Julie Etienne Immobilier",
-    "octets": 59261
-   },
-   "motifs": {
-    "titre_hors_cible:appartement": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.julieetienneimmobilier.fr/index.php/detail-annonce/?id=85",
-     "titre": "Appartement 3 pièces 70m2"
-    }
+    "titre": "Single family home – AIC Immobilier",
+    "octets": 106067
    }
   },
   {
-   "agence": "L'Agence",
-   "secondes": 2,
-   "pages": 0,
-   "gardes": 0,
+   "agence": "AJC immobilier",
+   "secondes": 59,
+   "pages": 8,
+   "gardes": 8,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 3,
-   "sitemap_dates": 2,
-   "sitemap": "ok 2",
+   "adresses_ecartees": 17,
+   "sitemap_dates": 27,
+   "sitemap": "ok 27"
+  },
+  {
+   "agence": "AS Immobilier",
+   "secondes": 40,
+   "pages": 5,
+   "gardes": 5,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 48,
+   "sitemap_dates": 27,
+   "sitemap": "ok 27",
+   "deja_ecartees": 22
+  },
+  {
+   "agence": "Cabinet JC Lebourg",
+   "secondes": 62,
+   "pages": 8,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 17,
+   "sitemap_dates": 22,
+   "sitemap": "ok 22",
    "deja_ecartees": 2
   },
   {
-   "agence": "L'Agence Smith",
-   "secondes": 51,
-   "pages": 10,
-   "gardes": 8,
+   "agence": "Cabinet Quesnée Immobilier",
+   "secondes": 33,
+   "pages": 2,
+   "gardes": 2,
    "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 58,
-   "sitemap_dates": 135,
-   "sitemap": "ok 137",
-   "deja_ecartees": 2,
-   "motifs": {
-    "titre_hors_cible:appartement": 1,
-    "titre_hors_cible:parking": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartement": {
-     "url": "https://www.agence-smith.com/bien-immobilier/rouen-luciline-appartement-t4-92-m2-avec-balcon-ascense/",
-     "titre": "L'agence Smith - Rouen Luciline - appartement T4 - 92 m2 avec balcon, ascense"
-    },
-    "titre_hors_cible:parking": {
-     "url": "https://www.agence-smith.com/bien-immobilier/place-de-parking-securisee-rouen-centre-square-des-arts/",
-     "titre": "L'agence Smith - Place de parking sécurisée Rouen centre, Square des Arts"
-    }
-   }
-  },
-  {
-   "agence": "L'Aribout Immobilier",
-   "secondes": 42,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 8,
-   "sitemap_dates": 22,
-   "sitemap": "ok 22",
-   "motifs": {
-    "titre_hors_cible:annonces": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:annonces": {
-     "url": "https://www.laribout-immobilier.fr/vente/1",
-     "titre": "Annonces immobilières | L"
-    }
-   }
-  },
-  {
-   "agence": "L'Hôtel Immobilier",
-   "secondes": 42,
-   "pages": 9,
-   "gardes": 7,
-   "vendus": 0,
-   "ecartes": 2,
+   "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 31,
-   "sitemap_dates": 9,
-   "sitemap": "ok 9",
+   "sitemap": "ok 4",
+   "deja_ecartees": 2
+  },
+  {
+   "agence": "Cabinet Ray",
+   "secondes": 68,
+   "pages": 14,
+   "gardes": 8,
+   "vendus": 3,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "absent",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
+   "sitemap_dates": 75,
+   "sitemap": "ok 75",
+   "deja_ecartees": 11,
    "motifs": {
-    "titre_hors_cible:biens immobiliers": 1,
-    "titre_hors_cible:vente de maisons": 1
+    "prix_trop_haut": 3
    },
    "ecartes_exemples": {
-    "titre_hors_cible:biens immobiliers": {
-     "url": "https://www.hotelimmobilier.fr/vente/1",
-     "titre": "Biens immobiliers à vendre en Lorraine | L"
-    },
-    "titre_hors_cible:vente de maisons": {
-     "url": "https://www.hotelimmobilier.fr/vente/maisons/1",
-     "titre": "Vente de maisons | L"
+    "prix_trop_haut": {
+     "url": "https://www.immo-ray.com/fr/a/vente/maisons/chalonnais/2027/region-montcenis-belle-demeure-au-calme-avec-etang-3-ha-environ",
+     "titre": "Région Montcenis. BELLE DEMEURE AU CALME AVEC ETANG 3 HA ENVIRON"
     }
    }
   },
   {
-   "agence": "L'Immobilière Conseils",
-   "secondes": 7,
-   "pages": 0,
-   "gardes": 0,
+   "agence": "Cabinet Reca",
+   "secondes": 48,
+   "pages": 6,
+   "gardes": 6,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
@@ -698,35 +352,97 @@
    "sitemap_statut": 200,
    "sitemap": "aucune page de bien",
    "index_statut": 200,
-   "index_titre": "L’immobilière Conseils : agence immobilière Noyon, transacti"
+   "index_titre": "Agence Immobilière à Noyon. Vente et location"
   },
   {
-   "agence": "L'Immobilière Normande",
-   "secondes": 41,
-   "pages": 9,
+   "agence": "Cabinet de Simencourt",
+   "secondes": 67,
+   "pages": 10,
    "gardes": 8,
    "vendus": 0,
    "ecartes": 0,
-   "illisibles": 1,
+   "illisibles": 2,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 24,
-   "sitemap_dates": 131,
-   "sitemap": "ok 131",
+   "adresses_ecartees": 131,
+   "sitemap_dates": 73,
+   "sitemap": "ok 73",
    "deja_ecartees": 3,
    "illisible_exemple": {
-    "url": "https://www.limmobilierenormande.com/annonce/270084850-somptueuse-propriete-bordee-de-sa-plage-privee-de-sable-blanc/",
+    "url": "https://www.de-simencourtimmobilier.fr/vente/vallee-de-la-bresle/1",
     "cause": "aucune annonce lue",
-    "titre": "Somptueuse Propriété bordée de sa plage privée de sable blanc – Propriété à vendre à Sepituba | L’Immobilière Normande",
-    "octets": 57473
+    "titre": "0 annonces immobilières dans La Vallée de la Bresle",
+    "octets": 191427
    }
   },
   {
-   "agence": "L'Immobilière du Loison",
-   "secondes": 21,
-   "pages": 5,
+   "agence": "Cap Immobilier",
+   "secondes": 76,
+   "pages": 6,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 19,
+   "sitemap": "ok 23",
+   "deja_ecartees": 3
+  },
+  {
+   "agence": "Carrara Immobilier",
+   "secondes": 33,
+   "pages": 6,
    "gardes": 4,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 21,
+   "sitemap_dates": 8,
+   "sitemap": "ok 8",
+   "deja_ecartees": 2,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.carrara.immo/vente/40-vaux/propriete/10067-vaux-maison-d-exeption",
+     "titre": "Vaux - MAISON D’EXEPTION"
+    }
+   }
+  },
+  {
+   "agence": "Casa",
+   "secondes": 90,
+   "pages": 13,
+   "gardes": 8,
+   "vendus": 3,
+   "ecartes": 0,
+   "illisibles": 2,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 11,
+   "sitemap_dates": 433,
+   "sitemap": "ok 433",
+   "deja_ecartees": 8,
+   "illisible_exemple": {
+    "url": "https://www.immo-casa.fr/louer-un-bien/maison-de-ville-a-louvigny-sur-3-niveau/",
+    "cause": "aucune annonce lue",
+    "titre": "Maison de ville à LOUVIGNY sur 3 niveau - Casa Agence immobilière",
+    "octets": 249921
+   }
+  },
+  {
+   "agence": "Causeret Immobilier",
+   "secondes": 48,
+   "pages": 9,
+   "gardes": 8,
    "vendus": 0,
    "ecartes": 1,
    "illisibles": 0,
@@ -734,32 +450,195 @@
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 2,
-   "sitemap_dates": 5,
-   "sitemap": "ok 5",
+   "sitemap_dates": 98,
+   "sitemap": "ok 98",
    "motifs": {
-    "titre_hors_cible:annonces": 1
+    "prix_trop_haut": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:annonces": {
-     "url": "https://www.immobiliereduloison.com/vente/1",
-     "titre": "Annonces immobilières - Vente | L"
+    "prix_trop_haut": {
+     "url": "https://causeretimmobilier.fr/maison/la-maison-iris/",
+     "titre": "La maison Iris - © CAUSERET IMMOBILIER"
     }
    }
   },
   {
-   "agence": "L'immobilière Guignard",
-   "secondes": 31,
-   "pages": 3,
-   "gardes": 3,
+   "agence": "Century 21",
+   "secondes": 52,
+   "pages": 6,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 2,
+   "sitemap_dates": 64,
+   "sitemap": "ok 65",
+   "deja_ecartees": 4
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 54,
+   "pages": 8,
+   "gardes": 6,
+   "vendus": 2,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
+   "sitemap_dates": 53,
+   "sitemap": "ok 53",
+   "deja_ecartees": 13
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 76,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 6,
+   "sitemap_dates": 59,
+   "sitemap": "ok 59",
+   "deja_ecartees": 33,
+   "motifs": {
+    "titre_hors_cible:appartement": 2
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21agencegrandsud.com/trouver_logement/detail/16945813373/",
+     "titre": "Appartement Studio à louer - 1 pièce - 12.0 m2 - TOURS - 37 - CENTRE - Century 21 Agence Grand Sud"
+    }
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 46,
+   "pages": 10,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 2,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 2,
+   "sitemap_dates": 41,
+   "sitemap": "ok 42",
+   "deja_ecartees": 32,
+   "motifs": {
+    "titre_hors_cible:appartement": 2
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-centre-habitat-tours.com/trouver_logement/detail/17217590222/",
+     "titre": "Appartement T2 à vendre - 2 pièces - 47.34 m2 - TOURS - 37 - CENTRE - Century 21 Centre Habitat"
+    }
+   },
+   "illisible_exemple": {
+    "url": "https://www.century21-centre-habitat-tours.com/trouver_logement/detail/17173164894/",
+    "cause": "aucune annonce lue",
+    "titre": "parking à louer - 4.0 m2 - TOURS - 37 - CENTRE - Century 21 Centre Habitat",
+    "octets": 193711
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 49,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 2,
+   "sitemap_dates": 63,
+   "sitemap": "ok 63",
+   "deja_ecartees": 16,
+   "motifs": {
+    "titre_hors_cible:terrain": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:terrain": {
+     "url": "https://www.century21agencemassot-nouveau.com/trouver_logement/detail/17092456747/",
+     "titre": "terrain à vendre - 1000.0 m2 - MERCEUIL - 21 - BOURGOGNE - Century 21 Agence Massot-Nouveau"
+    }
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 67,
+   "pages": 15,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 7,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 6,
+   "sitemap_dates": 318,
+   "sitemap": "ok 319",
+   "deja_ecartees": 93,
+   "motifs": {
+    "titre_hors_cible:appartement": 7
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-martinot-immobilier-troyes.com/trouver_logement/detail/17208026417/",
+     "titre": "Appartement F5 à vendre - 5 pièces - 112.0 m2 - TROYES - 10 - CHAMPAGNE-ARDENNE - Century 21 Martinot Immobilier"
+    }
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 57,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 4,
+   "sitemap_dates": 67,
+   "sitemap": "ok 67",
+   "deja_ecartees": 20,
+   "motifs": {
+    "titre_hors_cible:appartement": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:appartement": {
+     "url": "https://www.century21-bertin-caen.com/trouver_logement/detail/17066745907/",
+     "titre": "Appartement F1 à vendre - 1 pièce - 27.65 m2 - CAEN - 14 - BASSE-NORMANDIE - Century 21 Bertin Immobilier"
+    }
+   }
+  },
+  {
+   "agence": "Century 21",
+   "secondes": 18,
+   "pages": 2,
+   "gardes": 2,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 68,
-   "sitemap": "ok 86",
-   "deja_ecartees": 1
+   "sitemap_dates": 98,
+   "sitemap": "ok 98",
+   "deja_ecartees": 4
   }
  ]
 }
