@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 1.4,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.8,
+  "seconde": 1.7,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,228 +23,230 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.8,
+  "seconde": 1.7,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.5,
+  "seconde": 2.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 3.4,
+  "seconde": 2.4,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.0,
+  "seconde": 3.0,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.0,
+  "seconde": 3.2,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 4.5,
+  "seconde": 3.8,
   "reseau": "capifrance",
-  "connues": 20542,
-  "ecartees": 2353
+  "connues": 20483,
+  "ecartees": 2297
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.6,
+  "seconde": 3.8,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.8,
+  "seconde": 4.3,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 17.6,
+  "seconde": 16.7,
   "reseau": "iad",
   "n": 110712,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 19.4,
+  "seconde": 18.4,
   "reseau": "iad",
-  "notees": 86
+  "notees": 60
  },
  {
   "etape": "tentative_notee",
-  "seconde": 21.3,
+  "seconde": 20.3,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 21.8,
+  "seconde": 20.8,
   "reseau": "iad",
-  "connues": 20542,
-  "ecartees": 2353
+  "connues": 20483,
+  "ecartees": 2297
  },
  {
   "etape": "departement",
-  "seconde": 280.2,
+  "seconde": 254.2,
   "reseau": "iad",
-  "departement": "57",
+  "departement": "61",
   "visitees": 50,
-  "gardes": 37,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 11,
-   "ecarte": 2,
+   "garde": 33,
+   "vendu": 10,
+   "ecarte": 7,
    "illisible": 0
   },
   "motifs": {
-   "location": 2
+   "hors_perimetre": 7
   },
   "exemples": {
-   "location": "Maison 4 pièces de 75 m² à Amanvillers (57865)"
+   "hors_perimetre": "Pavillon 5 pièces de 119 m² à Fleuré (86340)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 512.7,
+  "seconde": 484.8,
   "reseau": "iad",
-  "departement": "59",
+  "departement": "14",
   "visitees": 50,
-  "gardes": 30,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 30,
-   "vendu": 14,
+   "garde": 33,
+   "vendu": 8,
+   "ecarte": 9,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 4,
+   "prix_trop_haut": 5
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 10 pièces de 246 m² à La Boissière (34150)",
+   "prix_trop_haut": "Demeure 10 pièces de 276 m² à Honfleur (14600)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 603.7,
+  "reseau": "iad",
+  "departement": "18",
+  "visitees": 24,
+  "gardes": 18,
+  "tronquee": true,
+  "etats": {
+   "garde": 18,
+   "vendu": 0,
    "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 5,
-   "hors_perimetre": 1
+   "hors_perimetre": 6
   },
   "exemples": {
-   "prix_trop_haut": "Maison 1 pièce de 240 m² à Lille (59000)",
-   "hors_perimetre": "Maison de campagne 3 pièces de 53 m² à Naves (19460)"
+   "hors_perimetre": "Longère 11 pièces de 270 m² à Saint-Palais (03370)"
   }
  },
  {
-  "etape": "departement",
-  "seconde": 612.9,
-  "reseau": "iad",
-  "departement": "60",
-  "visitees": 16,
-  "gardes": 15,
-  "tronquee": true,
-  "etats": {
-   "garde": 15,
-   "vendu": 1,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
- },
- {
   "etape": "reseau_debut",
-  "seconde": 612.9,
+  "seconde": 603.7,
   "reseau": "safti",
-  "part_secondes": 589
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 613.7,
+  "seconde": 604.3,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 614.7,
+  "seconde": 605.1,
   "reseau": "safti",
   "n": 28533,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 615.6,
+  "seconde": 606.1,
   "reseau": "safti",
-  "notees": 120
+  "notees": 41
  },
  {
   "etape": "tentative_notee",
-  "seconde": 616.2,
+  "seconde": 606.6,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 616.7,
+  "seconde": 607.2,
   "reseau": "safti",
-  "connues": 20482,
-  "ecartees": 2287
+  "connues": 20502,
+  "ecartees": 2324
  },
  {
   "etape": "departement",
-  "seconde": 932.7,
+  "seconde": 918.4,
   "reseau": "safti",
-  "departement": "25",
+  "departement": "28",
   "visitees": 50,
-  "gardes": 43,
+  "gardes": 47,
   "tronquee": true,
   "etats": {
-   "garde": 43,
-   "vendu": 1,
-   "ecarte": 6,
+   "garde": 47,
+   "vendu": 0,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 1
+   "prix_trop_haut": 2,
+   "hors_perimetre": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à BELMONT de 113m²",
-   "prix_trop_haut": "Maison à vendre à LE RUSSEY de 805m²"
+   "prix_trop_haut": "Maison à vendre à SOREL-MOUSSEL de 476m²",
+   "hors_perimetre": "Maison à vendre à ALLONNES de 110m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1204.4,
+  "seconde": 1211.6,
   "reseau": "safti",
-  "departement": "27",
-  "visitees": 44,
-  "gardes": 37,
+  "departement": "36",
+  "visitees": 46,
+  "gardes": 45,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 1,
-   "ecarte": 6,
+   "garde": 45,
+   "vendu": 0,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
    "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à LA TRINITE de 180m²",
-   "prix_trop_haut": "Maison à vendre à Bézu-Saint-Éloi de 365m²"
+   "prix_trop_haut": "Maison à vendre à PAULNAY de 231m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1204.4,
-  "gardes": 162
+  "seconde": 1211.6,
+  "gardes": 176
  }
 ]
