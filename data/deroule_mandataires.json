@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.4,
+  "seconde": 2.1,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.4,
+  "seconde": 2.1,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,45 +23,45 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.4,
+  "seconde": 2.1,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.3,
+  "seconde": 3.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 3.7,
+  "seconde": 3.4,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.3,
+  "seconde": 4.1,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.3,
+  "seconde": 4.1,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 4.7,
+  "seconde": 4.6,
   "reseau": "capifrance",
-  "connues": 20576,
-  "ecartees": 2327
+  "connues": 20542,
+  "ecartees": 2326
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.8,
+  "seconde": 4.7,
   "reseau": "iad",
   "part_secondes": 599
  },
@@ -73,212 +73,84 @@
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.9,
+  "seconde": 14.3,
   "reseau": "iad",
   "n": 110538,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 24.4,
+  "seconde": 16.0,
   "reseau": "iad",
-  "notees": 82
+  "notees": 29
  },
  {
   "etape": "tentative_notee",
-  "seconde": 26.1,
+  "seconde": 18.0,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 26.5,
+  "seconde": 18.5,
   "reseau": "iad",
-  "connues": 20576,
-  "ecartees": 2327
+  "connues": 20542,
+  "ecartees": 2326
  },
  {
   "etape": "departement",
-  "seconde": 181.3,
+  "seconde": 240.4,
   "reseau": "iad",
-  "departement": "21",
+  "departement": "70",
   "visitees": 50,
   "gardes": 27,
   "tronquee": true,
   "etats": {
    "garde": 27,
-   "vendu": 7,
-   "ecarte": 16,
+   "vendu": 15,
+   "ecarte": 8,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 2,
-   "hors_perimetre": 14
+   "hors_perimetre": 8
   },
   "exemples": {
-   "prix_trop_haut": "Château 21 pièces de 630 m² à Viévy (21230)",
-   "hors_perimetre": "Maison 1 pièce de 120 m² à Colombier (24560)"
+   "hors_perimetre": "Maison de ville 2 pièces de 28 m² à LA ROCHELLE (17000)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 332.3,
+  "seconde": 501.1,
   "reseau": "iad",
-  "departement": "52",
+  "departement": "71",
   "visitees": 50,
-  "gardes": 30,
+  "gardes": 34,
   "tronquee": true,
   "etats": {
-   "garde": 30,
-   "vendu": 11,
-   "ecarte": 9,
+   "garde": 34,
+   "vendu": 9,
+   "ecarte": 7,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "hors_perimetre": 7
-  },
-  "exemples": {
-   "location": "Maison de village 5 pièces de 113 m² à Roches-sur-Marne (52410)",
-   "hors_perimetre": "Demeure 12 pièces de 617 m² à Saint-Maurice (94410)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 481.3,
-  "reseau": "iad",
-  "departement": "53",
-  "visitees": 50,
-  "gardes": 28,
-  "tronquee": true,
-  "etats": {
-   "garde": 28,
-   "vendu": 18,
-   "ecarte": 4,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 3,
+   "hors_perimetre": 6,
    "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 6 pièces de 176 m² à DÉSERTINES (03630)",
-   "prix_trop_haut": "Demeure 9 pièces de 266 m² à SAINT GEORGES BUTTAVENT (53100)"
+   "hors_perimetre": "Maison 12 pièces de 290 m² à La Frette (38260)",
+   "prix_trop_haut": "Demeure 12 pièces de 380 m² à Charrecey (71510)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 604.6,
+  "seconde": 610.6,
   "reseau": "iad",
-  "departement": "62",
-  "visitees": 35,
-  "gardes": 32,
+  "departement": "80",
+  "visitees": 15,
+  "gardes": 15,
   "tronquee": true,
   "etats": {
-   "garde": 32,
-   "vendu": 2,
-   "ecarte": 1,
-   "illisible": 0
-  },
-  "motifs": {
-   "location": 1
-  },
-  "exemples": {
-   "location": "Maison 4 pièces de 82 m² à Bruay-la-Buissière (62700)"
-  }
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 604.7,
-  "reseau": "safti",
-  "part_secondes": 598
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 605.3,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 606.3,
-  "reseau": "safti",
-  "n": 28414,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 607.1,
-  "reseau": "safti",
-  "notees": 111
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 607.6,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 608.1,
-  "reseau": "safti",
-  "connues": 20563,
-  "ecartees": 2319
- },
- {
-  "etape": "departement",
-  "seconde": 811.9,
-  "reseau": "safti",
-  "departement": "61",
-  "visitees": 50,
-  "gardes": 39,
-  "tronquee": true,
-  "etats": {
-   "garde": 39,
-   "vendu": 5,
-   "ecarte": 6,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à FLEURE de 90m²",
-   "prix_trop_haut": "Maison à vendre à BAGNOLES DE L'ORNE NORMANDIE de 790m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1007.5,
-  "reseau": "safti",
-  "departement": "62",
-  "visitees": 50,
-  "gardes": 46,
-  "tronquee": true,
-  "etats": {
-   "garde": 46,
-   "vendu": 1,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à ARRAS de 240m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1202.8,
-  "reseau": "safti",
-  "departement": "02",
-  "visitees": 46,
-  "gardes": 46,
-  "tronquee": true,
-  "etats": {
-   "garde": 46,
+   "garde": 15,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -287,8 +159,88 @@
   "exemples": {}
  },
  {
+  "etape": "reseau_debut",
+  "seconde": 610.6,
+  "reseau": "safti",
+  "part_secondes": 591
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 611.2,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 612.1,
+  "reseau": "safti",
+  "n": 28414,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 613.1,
+  "reseau": "safti",
+  "notees": 48
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 613.7,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 614.3,
+  "reseau": "safti",
+  "connues": 20559,
+  "ecartees": 2348
+ },
+ {
+  "etape": "departement",
+  "seconde": 949.1,
+  "reseau": "safti",
+  "departement": "08",
+  "visitees": 50,
+  "gardes": 44,
+  "tronquee": true,
+  "etats": {
+   "garde": 44,
+   "vendu": 1,
+   "ecarte": 5,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à APREMONT de 100m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1203.3,
+  "reseau": "safti",
+  "departement": "37",
+  "visitees": 38,
+  "gardes": 36,
+  "tronquee": true,
+  "etats": {
+   "garde": 36,
+   "vendu": 0,
+   "ecarte": 2,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 2
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à CHAMBRAY-LES-TOURS de 216m²"
+  }
+ },
+ {
   "etape": "fin",
-  "seconde": 1202.8,
-  "gardes": 248
+  "seconde": 1203.3,
+  "gardes": 156
  }
 ]
