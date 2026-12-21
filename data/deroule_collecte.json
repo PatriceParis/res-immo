@@ -2,270 +2,158 @@
  "minutes": 28.1,
  "agences": [
   {
-   "agence": "Abbesses Immobilier",
-   "secondes": 111,
-   "pages": 41,
-   "gardes": 2,
-   "vendus": 34,
-   "ecartes": 2,
-   "illisibles": 3,
+   "agence": "Dorimmo",
+   "secondes": 69,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 1,
+   "ecartes": 1,
+   "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 94,
-   "sitemap_dates": 97,
-   "sitemap": "ok 97",
-   "deja_ecartees": 56,
+   "adresses_ecartees": 9,
+   "sitemap_dates": 214,
+   "sitemap": "ok 214",
    "motifs": {
-    "titre_hors_cible:biens a vendre": 1,
-    "prix_trop_haut": 1
+    "titre_hors_cible:56 annonces": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:biens a vendre": {
-     "url": "https://www.abbesses-immobilier.fr/vente/1",
-     "titre": "Biens à vendre | ABBESSES IMMOBILIER"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.abbesses-immobilier.fr/vente/1-remiremont/maison/t12/1614-extra-centre-magnifique-demeure-de-1904-avec-jardin-paysage-et-piscine/",
-     "titre": "Extra Centre : Magnifique demeure de 1904 avec jardin paysagé et piscine"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://www.abbesses-immobilier.fr/vente/8-st-etienne-les-remiremont/terrain-a-batir/1539-saint-etienne-les-remiremont-terrain-d-environ-2-248-m",
-    "cause": "aucune annonce lue",
-    "titre": "SAINT ETIENNE LES REMIREMONT : Terrain d'environ 2 248 m² | ABBESSES IMMOBILIER",
-    "octets": 235453
-   },
-   "vendus_dans_l_adresse": 1
-  },
-  {
-   "agence": "Abithéa",
-   "secondes": 63,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 263,
-   "sitemap_dates": 499,
-   "sitemap": "ok 499",
-   "deja_ecartees": 36
-  },
-  {
-   "agence": "Abrinor Immobilier",
-   "secondes": 52,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 297,
-   "sitemap_dates": 273,
-   "sitemap": "ok 273",
-   "deja_ecartees": 1,
-   "motifs": {
-    "prix_trop_haut": 3
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.abrinor.fr/annonce/vente-maison-croix-59170-mb-36425-va/",
-     "titre": "Belle demeure de 220 m² habitables, dans l&rsquo;une des rues les plus prisées de la ville de croix."
-    }
-   }
-  },
-  {
-   "agence": "Accord Immobilier",
-   "secondes": 56,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 117,
-   "sitemap_dates": 99,
-   "sitemap": "ok 99",
-   "deja_ecartees": 26
-  },
-  {
-   "agence": "Action Vente 37",
-   "secondes": 97,
-   "pages": 26,
-   "gardes": 1,
-   "vendus": 22,
-   "ecartes": 3,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 20,
-   "sitemap": "ok 27",
-   "deja_ecartees": 1,
-   "motifs": {
-    "titre_hors_cible:recherche": 1,
-    "titre_hors_cible:appartement": 1,
-    "titre_hors_cible:immeuble de rapport": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:recherche": {
-     "url": "https://www.action-vente37.fr/property-search/",
-     "titre": "Recherche de Biens – Action Vente 37"
-    },
-    "titre_hors_cible:appartement": {
-     "url": "https://www.action-vente37.fr/property/joue-cente-appartement-109m%c2%b2-balcon-garage-et-cave/",
-     "titre": "JOUE CENTRE – Appartement 109m², balcon, garage et cave – Action Vente 37"
-    },
-    "titre_hors_cible:immeuble de rapport": {
-     "url": "https://www.action-vente37.fr/property/st-cyr-sur-loire-maison-190m%c2%b2-parc-1-hectare/",
-     "titre": "IMMEUBLE DE RAPPORT – Cité Royale au Sud de Tours – Action Vente 37"
+    "titre_hors_cible:56 annonces": {
+     "url": "https://www.dorimmo.com/vente/1",
+     "titre": "56 Annonces de ventes immobilières"
     }
    },
    "vendus_dans_l_adresse": 1
   },
   {
-   "agence": "AdressImmo",
-   "secondes": 97,
+   "agence": "Du Côté de Chez Vous",
+   "secondes": 73,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 1,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 171,
+   "sitemap_dates": 333,
+   "sitemap": "ok 333",
+   "deja_ecartees": 7,
+   "motifs": {
+    "titre_hors_cible:biens immobiliers": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:biens immobiliers": {
+     "url": "https://www.ducotedechezvous-immo.com/vente/1",
+     "titre": "Biens immobiliers à vendre | Du Côté de Chez Vous"
+    }
+   },
+   "vendus_dans_l_adresse": 1
+  },
+  {
+   "agence": "E&B Immo",
+   "secondes": 65,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 44,
-   "sitemap": "ok 150"
-  },
-  {
-   "agence": "Agence Afico",
-   "secondes": 164,
-   "pages": 45,
-   "gardes": 6,
-   "vendus": 34,
-   "ecartes": 3,
-   "illisibles": 2,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 101,
-   "sitemap_dates": 70,
-   "sitemap": "ok 70",
-   "deja_ecartees": 20,
-   "illisible_exemple": {
-    "url": "https://www.afico.fr/iwp_type/maison-villa/",
-    "cause": "aucune annonce lue",
-    "titre": "Archives des Maison/Villa - Afico",
-    "octets": 61314
-   },
-   "motifs": {
-    "titre_hors_cible:appartements": 1,
-    "prix_trop_haut": 2
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:appartements": {
-     "url": "https://www.afico.fr/annonce/tours-immeuble-204m%c2%b2-4-apprt/",
-     "titre": "Tours Immeuble - 204M² - 4 Appartements - Afico"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.afico.fr/annonce/particulier-hyper-centre-avec-jardin-sud-et-garage-167m%c2%b2/",
-     "titre": "Maison de Ville - 167 m² - TOURS - Afico"
-    }
-   }
+   "sitemap_dates": 63,
+   "sitemap": "ok 63"
   },
   {
-   "agence": "Agence Albert 1er",
-   "secondes": 244,
-   "pages": 41,
-   "gardes": 3,
-   "vendus": 38,
-   "ecartes": 0,
+   "agence": "Echinard",
+   "secondes": 248,
+   "pages": 22,
+   "gardes": 4,
+   "vendus": 15,
+   "ecartes": 3,
    "illisibles": 0,
    "fin": "temps de l'agence épuisé",
    "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 154,
-   "sitemap": "ok 112",
-   "deja_ecartees": 5
+   "sitemap_statut": 404,
+   "sitemap": "HTTP 404",
+   "index_statut": 200,
+   "index_titre": "Immobilier Beaune : Cabinet immobilier Echinard - immobilier",
+   "motifs": {
+    "titre_hors_cible:locaux professionnels": 1,
+    "page_catalogue": 1,
+    "titre_hors_cible:appartement": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:locaux professionnels": {
+     "url": "https://echinard.com/annonces/liste-locaux-professionnels-a-vendre-a-beaune-10-0-0.html",
+     "titre": "Locaux professionnels à vendre à Beaune - page 1"
+    },
+    "page_catalogue": {
+     "url": "https://echinard.com/annonces/liste-nouveautes-a-vendre-a-beaune-11-0-0.html",
+     "titre": "Nouveautés à vendre à Beaune - page 1"
+    },
+    "titre_hors_cible:appartement": {
+     "url": "https://echinard.com/annonces/vente-9349.html",
+     "titre": "vente APPARTEMENT DE TYPE 4 - Cabinet immobilier Echinard - 11701"
+    }
+   }
   },
   {
-   "agence": "Agence Armance Immobilier",
-   "secondes": 44,
-   "pages": 6,
-   "gardes": 5,
-   "vendus": 1,
-   "ecartes": 0,
+   "agence": "Eco Immo 60",
+   "secondes": 40,
+   "pages": 8,
+   "gardes": 6,
+   "vendus": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "HTTP 404",
-   "index_statut": 200,
-   "index_titre": "Armance immobilier",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Agence Blancoise",
-   "secondes": 58,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 1,
-   "fin": "terminée",
-   "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 11,
-   "sitemap_dates": 44,
-   "sitemap": "ok 44",
-   "deja_ecartees": 1,
+   "adresses_ecartees": 18,
+   "sitemap_dates": 21,
+   "sitemap": "ok 21",
    "motifs": {
-    "titre_hors_cible:annonces": 1
+    "titre_hors_cible:32 annonces": 1,
+    "titre_hors_cible:villas et maisons": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:annonces": {
-     "url": "https://www.agenceblancoise.com/vente/1",
-     "titre": "Annonces immobilières | Agence Blancoise"
+    "titre_hors_cible:32 annonces": {
+     "url": "https://www.eco-immo60.com/vente/1",
+     "titre": "32 Annonces de ventes immobilières"
+    },
+    "titre_hors_cible:villas et maisons": {
+     "url": "https://www.eco-immo60.com/vente/maison-villa/1",
+     "titre": "18 Villas et maisons à vendre"
     }
-   },
-   "illisible_exemple": {
-    "url": "https://www.agenceblancoise.com/biens-vendus/1",
-    "cause": "aucune annonce lue",
-    "titre": "Biens vendus | Agence Blancoise",
-    "octets": 169037
    }
   },
   {
-   "agence": "Agence Boilot",
-   "secondes": 24,
-   "pages": 11,
-   "gardes": 0,
-   "vendus": 0,
+   "agence": "Ernoult Immobilier",
+   "secondes": 243,
+   "pages": 40,
+   "gardes": 2,
+   "vendus": 37,
    "ecartes": 0,
-   "illisibles": 11,
-   "fin": "terminée",
+   "illisibles": 1,
+   "fin": "temps de l'agence épuisé",
    "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "HTTP 404",
-   "index_statut": 200,
-   "index_titre": "Agence immobilière à Château-Thierry 02 : vente et location ",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 18,
+   "sitemap": "ok 58",
+   "deja_ecartees": 16,
    "illisible_exemple": {
-    "url": "https://www.agence-boilot.net/vente-maison-viffort.php",
+    "url": "https://www.ernoult-immobilier.fr/vente/,VM382",
     "cause": "aucune annonce lue",
-    "titre": "Vente de maison à Viffort, dans l’Aisne (02)&nbsp;: AGENCE BOILOT",
-    "octets": 33293
+    "titre": "FREDERIQUE ERNOULT IMMOBILIER",
+    "octets": 848589
    }
   },
   {
-   "agence": "Agence Creil Immo",
-   "secondes": 58,
+   "agence": "Espace Pro",
+   "secondes": 92,
    "pages": 9,
    "gardes": 8,
    "vendus": 0,
@@ -274,58 +162,79 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap_dates": 12,
-   "sitemap": "ok 12",
-   "deja_ecartees": 3,
+   "adresses_ecartees": 96,
+   "sitemap_dates": 194,
+   "sitemap": "ok 194",
+   "deja_ecartees": 16,
    "motifs": {
-    "titre_hors_cible:biens immobiliers": 1
+    "prix_trop_haut": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:biens immobiliers": {
-     "url": "https://www.creilimmo.fr/vente/1",
-     "titre": "Biens immobiliers à vendre | Creil IMMO"
+    "prix_trop_haut": {
+     "url": "https://www.espacepro-immobilier.fr/propriete/maison-a-vendre-beaumont-en-auge/",
+     "titre": "Maison à vendre Beaumont-en-Auge"
     }
    }
   },
   {
-   "agence": "Agence Du Centre",
-   "secondes": 68,
-   "pages": 12,
+   "agence": "Espaces Atypiques",
+   "secondes": 90,
+   "pages": 14,
+   "gardes": 4,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 9,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 2,
+   "sitemap_dates": 15,
+   "sitemap": "ok 14",
+   "illisible_exemple": {
+    "url": "https://www.espaces-atypiques.com/architecture-et-inspiration/maison-de-maitre-a-vendre-narbonne-salles-d-aude/",
+    "cause": "aucune annonce lue",
+    "titre": "Maison de maître à vendre près de Narbonne, à Salles-d'Aude",
+    "octets": 154841
+   },
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.espaces-atypiques.com/architecture-et-inspiration/biens-professionnels-atypiques-a-vendre/",
+     "titre": "Immobilier professionnel : 5 biens atypiques à vendre pour entreprendre autrement"
+    }
+   }
+  },
+  {
+   "agence": "Estime",
+   "secondes": 67,
+   "pages": 10,
    "gardes": 8,
    "vendus": 1,
-   "ecartes": 3,
+   "ecartes": 1,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 61,
-   "sitemap_dates": 52,
-   "sitemap": "ok 52",
+   "adresses_ecartees": 124,
+   "sitemap_dates": 59,
+   "sitemap": "ok 59",
+   "deja_ecartees": 1,
    "motifs": {
-    "titre_hors_cible:53 biens": 1,
-    "titre_hors_cible:25 maisons": 1,
-    "prix_trop_haut": 1
+    "titre_hors_cible:34 biens": 1
    },
    "ecartes_exemples": {
-    "titre_hors_cible:53 biens": {
-     "url": "https://www.agenceducentre.net/vente/1",
-     "titre": "53 biens immobiliers à vendre | Agence du Centre"
-    },
-    "titre_hors_cible:25 maisons": {
-     "url": "https://www.agenceducentre.net/vente/maison/1",
-     "titre": "25 Maisons en vente"
-    },
-    "prix_trop_haut": {
-     "url": "https://www.agenceducentre.net/vente/1-fecamp/maison/5929-villa-avec-terrasse-jardin-dependance-et-garage-en-vente-a-fecamp-prestige",
-     "titre": "Maison 11pièce(s) 4chambre(s) 370 m² Fécamp (76400)"
+    "titre_hors_cible:34 biens": {
+     "url": "https://www.estime-immo.com/vente/1",
+     "titre": "34 biens immobiliers à vendre | ESTIME"
     }
    },
    "vendus_dans_l_adresse": 1
   },
   {
-   "agence": "Agence Greub",
-   "secondes": 89,
+   "agence": "Flix'immo",
+   "secondes": 75,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -334,47 +243,109 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 6,
-   "sitemap": "ok 8"
+   "sitemap_dates": 15,
+   "sitemap": "ok 15"
   },
   {
-   "agence": "Agence Immobilière Océane Cric",
-   "secondes": 92,
-   "pages": 8,
+   "agence": "Flo Immobilier",
+   "secondes": 118,
+   "pages": 30,
    "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
+   "vendus": 18,
+   "ecartes": 4,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 44,
-   "sitemap": "ok 27"
-  },
-  {
-   "agence": "Agence Joly",
-   "secondes": 20,
-   "pages": 4,
-   "gardes": 2,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap_dates": 5,
-   "sitemap": "ok 8",
-   "deja_ecartees": 4,
-   "illisible_exemple": {
-    "url": "https://www.agence-joly.com/vendre-en-viager-caen-agence-joly.html",
-    "cause": "aucune annonce lue",
-    "titre": "Vendre en viager à Caen : bouquet, rente, estimation",
-    "octets": 219754
+   "adresses_ecartees": 117,
+   "sitemap_dates": 33,
+   "sitemap": "ok 33",
+   "vendus_dans_l_adresse": 1,
+   "motifs": {
+    "prix_trop_haut": 4
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://flo-immobilier.fr/vente/14-calvados/13-bieville-beuville/maison-a-vendre-bieville-beuville/623-maison",
+     "titre": "Maison à vendre Biéville-Beuville"
+    }
    }
   },
   {
-   "agence": "Agence Mosellane Immobilière",
+   "agence": "Foch immobilier",
+   "secondes": 71,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 1,
+   "sitemap": "ok 47",
+   "deja_ecartees": 1,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.fochimmobilier.com/biens/5229-sainte-adresse",
+     "titre": "Sainte Adresse"
+    }
+   }
+  },
+  {
+   "agence": "Fontette Immobilier",
+   "secondes": 124,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 42,
+   "sitemap": "ok 81",
+   "deja_ecartees": 6,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.fontette-immobilier.fr/vente/maison-individuelle-8-pieces-caen-14000,VM296",
+     "titre": "Maison individuelle à vendre, 8 pièces - Caen 14000"
+    }
+   }
+  },
+  {
+   "agence": "France Pro Immobilier",
+   "secondes": 61,
+   "pages": 11,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 3,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 10,
+   "sitemap_dates": 23,
+   "sitemap": "ok 23",
+   "deja_ecartees": 4,
+   "motifs": {
+    "prix_trop_haut": 3
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.franceproimmobilier.com/vente/1410-la-hague/maison/526-propriete-de-charme-a-proximite-de-la-mer",
+     "titre": "Propriété de charme à proximité de la mer"
+    }
+   }
+  },
+  {
+   "agence": "France4U",
    "secondes": 5,
    "pages": 0,
    "gardes": 0,
@@ -383,29 +354,29 @@
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 202,
-   "sitemap": "HTTP 202",
-   "index_statut": 202,
-   "index_titre": ""
+   "sitemap_statut": 200,
+   "sitemap": "sans <loc>",
+   "index_statut": 200,
+   "index_titre": "France4u a définitivement fermé"
   },
   {
-   "agence": "Agence Olleon",
-   "secondes": 3,
-   "pages": 0,
+   "agence": "Frère Immobilier",
+   "secondes": 23,
+   "pages": 13,
    "gardes": 0,
-   "vendus": 0,
+   "vendus": 13,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "HTTP 404",
-   "index_statut": 403,
-   "index_titre": "403 Forbidden"
+   "sitemap_statut": 200,
+   "sitemap_dates": 37,
+   "sitemap": "ok 50",
+   "deja_ecartees": 37
   },
   {
-   "agence": "Agence Saint-Joseph",
-   "secondes": 87,
+   "agence": "GIN Immobilier",
+   "secondes": 72,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -414,82 +385,41 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 46,
-   "sitemap": "ok 137"
+   "adresses_ecartees": 115,
+   "sitemap_dates": 200,
+   "sitemap": "ok 200",
+   "deja_ecartees": 7
   },
   {
-   "agence": "Agence de l'étoile",
-   "secondes": 103,
-   "pages": 10,
+   "agence": "GSM Immobilier",
+   "secondes": 78,
+   "pages": 8,
    "gardes": 8,
-   "vendus": 2,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 50,
-   "sitemap": "ok 41"
-  },
-  {
-   "agence": "Agence des Lacs",
-   "secondes": 6,
-   "pages": 0,
-   "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
-   "sitemap_statut": 404,
-   "sitemap": "HTTP 404",
-   "index_statut": 200,
-   "index_titre": "Agence immobilière des Lacs à Brienne le Chateau."
-  },
-  {
-   "agence": "Agence du Terroir",
-   "secondes": 112,
-   "pages": 60,
-   "gardes": 0,
-   "vendus": 20,
-   "ecartes": 40,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "absent",
    "sitemap_statut": 200,
-   "sitemap_dates": 124,
-   "sitemap": "ok 124",
-   "deja_ecartees": 63,
-   "motifs": {
-    "page_catalogue": 40
-   },
-   "ecartes_exemples": {
-    "page_catalogue": {
-     "url": "https://www.agenceduterroir.com/maison-a-vendre-perche-mondoubleau-1857.html",
-     "titre": "Agence du Terroir - Immobilier dans le Perche - Mondoubleau, Vendome, Loir et Cher"
-    }
-   }
+   "adresses_ecartees": 100,
+   "sitemap": "ok 252",
+   "deja_ecartees": 79
   },
   {
-   "agence": "Demonchy",
-   "secondes": 28,
-   "pages": 3,
-   "gardes": 0,
-   "vendus": 2,
+   "agence": "Girault Immo",
+   "secondes": 75,
+   "pages": 7,
+   "gardes": 7,
+   "vendus": 0,
    "ecartes": 0,
-   "illisibles": 1,
+   "illisibles": 0,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 30,
-   "sitemap": "ok 74",
-   "deja_ecartees": 6,
-   "illisible_exemple": {
-    "url": "https://www.agence-demonchy.fr/nos-biens-vendus/",
-    "cause": "aucune annonce lue",
-    "titre": "appartements, maisons, terrains vendu à Aumale,Poix de Picardie | %site_title%",
-    "octets": 158287
-   }
+   "adresses_ecartees": 12,
+   "sitemap_dates": 32,
+   "sitemap": "ok 32",
+   "deja_ecartees": 8
   }
  ]
 }
