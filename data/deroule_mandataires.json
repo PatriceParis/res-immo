@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 13.1,
+  "seconde": 1.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 13.1,
+  "seconde": 1.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,192 +23,228 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 13.1,
+  "seconde": 1.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 13.9,
+  "seconde": 5.3,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 14.3,
+  "seconde": 7.2,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 15.1,
+  "seconde": 8.0,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 15.1,
+  "seconde": 8.0,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 15.8,
+  "seconde": 8.7,
   "reseau": "capifrance",
-  "connues": 20620,
-  "ecartees": 2355
+  "connues": 20437,
+  "ecartees": 2252
  },
  {
   "etape": "reseau_debut",
-  "seconde": 15.8,
+  "seconde": 8.7,
   "reseau": "iad",
-  "part_secondes": 599
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 16.2,
+  "seconde": 9.1,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 33.6,
+  "seconde": 24.1,
   "reseau": "iad",
   "n": 110432,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 35.8,
+  "seconde": 26.3,
   "reseau": "iad",
-  "notees": 41
+  "notees": 10
  },
  {
   "etape": "tentative_notee",
-  "seconde": 38.6,
+  "seconde": 28.7,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 39.3,
+  "seconde": 29.4,
   "reseau": "iad",
-  "connues": 20620,
-  "ecartees": 2355
+  "connues": 20437,
+  "ecartees": 2252
  },
  {
   "etape": "departement",
-  "seconde": 398.8,
+  "seconde": 337.7,
   "reseau": "iad",
-  "departement": "25",
+  "departement": "28",
   "visitees": 50,
-  "gardes": 28,
+  "gardes": 44,
   "tronquee": true,
   "etats": {
-   "garde": 28,
-   "vendu": 2,
-   "ecarte": 20,
+   "garde": 44,
+   "vendu": 3,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 17,
-   "outre_mer": 2,
-   "titre_hors_cible:appartement": 1
+   "location": 1,
+   "hors_perimetre": 2
   },
   "exemples": {
-   "hors_perimetre": "108 067 biens immobiliers à vendre",
-   "outre_mer": "Maison 3 pièces de 61 m² à Sainte-Anne (97227)",
-   "titre_hors_cible:appartement": "Appartement 3 pièces de 79 m² à Montferrand-le-Château (25320)"
+   "location": "Maison 5 pièces de 140 m² à Ymonville (28150)",
+   "hors_perimetre": "Maison 4 pièces de 103 m² à Baigneaux (33760)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 616.9,
+  "seconde": 556.4,
   "reseau": "iad",
-  "departement": "27",
-  "visitees": 18,
-  "gardes": 16,
+  "departement": "02",
+  "visitees": 50,
+  "gardes": 22,
   "tronquee": true,
   "etats": {
-   "garde": 16,
-   "vendu": 0,
-   "ecarte": 2,
+   "garde": 22,
+   "vendu": 4,
+   "ecarte": 24,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 1,
-   "prix_trop_haut": 1
+   "titre_hors_cible:appartement": 22,
+   "url_type_exclu": 1,
+   "location": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 11 pièces de 266 m² à Bois-le-Roi (77590)",
-   "prix_trop_haut": "Demeure 15 pièces de 392 m² à Pressagny-l"
+   "titre_hors_cible:appartement": "Appartement 3 pièces de 74 m² à CHÂTEAU-THIERRY (02400)",
+   "url_type_exclu": "Immeuble de 50 m² à Château-Thierry (02400)",
+   "location": "Maison 2 pièces de 33 m² à CHÂTEAU-THIERRY (02400)"
   }
+ },
+ {
+  "etape": "departement",
+  "seconde": 608.8,
+  "reseau": "iad",
+  "departement": "36",
+  "visitees": 8,
+  "gardes": 8,
+  "tronquee": true,
+  "etats": {
+   "garde": 8,
+   "vendu": 0,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 616.9,
+  "seconde": 608.8,
   "reseau": "safti",
-  "part_secondes": 596
+  "part_secondes": 593
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 617.7,
+  "seconde": 609.6,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 618.7,
+  "seconde": 610.8,
   "reseau": "safti",
   "n": 28402,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 619.9,
+  "seconde": 612.0,
   "reseau": "safti",
-  "notees": 72
+  "notees": 17
  },
  {
   "etape": "tentative_notee",
-  "seconde": 620.7,
+  "seconde": 612.7,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 621.4,
+  "seconde": 613.4,
   "reseau": "safti",
-  "connues": 20517,
-  "ecartees": 2248
+  "connues": 20468,
+  "ecartees": 2286
  },
  {
   "etape": "departement",
-  "seconde": 1215.3,
+  "seconde": 950.1,
   "reseau": "safti",
-  "departement": "39",
+  "departement": "54",
   "visitees": 50,
-  "gardes": 42,
+  "gardes": 47,
   "tronquee": true,
   "etats": {
-   "garde": 42,
-   "vendu": 1,
-   "ecarte": 7,
+   "garde": 47,
+   "vendu": 2,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 2
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à CHATENOIS de 135m²",
-   "prix_trop_haut": "Maison à vendre à NEUVILLEY de 485m²"
+   "prix_trop_haut": "Maison à vendre à NANCY de 244m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1204.2,
+  "reseau": "safti",
+  "departement": "55",
+  "visitees": 39,
+  "gardes": 37,
+  "tronquee": true,
+  "etats": {
+   "garde": 37,
+   "vendu": 1,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à Bar-le-Duc de 631m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1215.3,
-  "gardes": 86
+  "seconde": 1204.2,
+  "gardes": 158
  }
 ]
