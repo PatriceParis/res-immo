@@ -120,3 +120,33 @@ def test_partenaire_dans_un_nom_de_photo_n_est_pas_un_logo(url):
 def test_le_chargement_ne_montre_pas_un_logo_de_partenaire():
     annonce = {"id": "bessin", "photo": None, "photos": [PARTENAIRE]}
     assert photo_retenue(annonce, set()) is None
+
+
+# --- les badges servis à la racine de la fiche -------------------------------
+#
+# Chez Lacomblez, la galerie d'une maison sans photo réduite à
+# `…/vente/-/maison/images/avis.png` (le badge « avis clients ») et
+# `interkab.png`, logés HORS du dossier `partners/`. La répétition les
+# écarte au chargement, mais pas toujours au passage de la collecte, qui ne
+# voit que les annonces du jour : la fiche alternait d'un passage à l'autre
+# entre « photo publiée » et « aucune », et l'audit le signalait à chaque
+# fois. Le NOM du fichier suffit — mais lui seul : un domaine
+# `avis-immobilier.fr` ou `fnaim-quelquechose.fr` ne doit rien perdre.
+
+@pytest.mark.parametrize("url", [
+    "https://www.lacomblezimmobilier.com/vente/-/maison/images/avis.png",
+    "https://www.lacomblezimmobilier.com/vente/-/maison/images/interkab.png",
+    "https://www.agence.fr/vente/x/images/fnaim.webp",
+    "https://www.agence.fr/vente/x/images/snpi.png?v=3",
+])
+def test_un_badge_d_avis_ou_de_syndicat_est_de_l_habillage(url):
+    assert RE_IMG_HABILLAGE.search(url)
+
+
+@pytest.mark.parametrize("url", [
+    "https://www.avis-immobilier.fr/biens/12/salon.jpg",
+    "https://fnaim-normandie.fr/photos/maison-12.jpg",
+    "https://agence.fr/biens/12/avis-de-valeur-facade.jpg",
+])
+def test_le_mot_dans_un_domaine_ou_un_nom_de_photo_ne_suffit_pas(url):
+    assert not RE_IMG_HABILLAGE.search(url)

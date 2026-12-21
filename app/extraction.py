@@ -447,7 +447,12 @@ RE_IMG_HABILLAGE = re.compile(
     # occurrences dans les galeries, jamais une maison. Le 16 décembre
     # 2026, le logo Interkab tenait lieu de photo à une maison du Bessin.
     # On vise le DOSSIER, pas le mot : `partner-house-facade.jpg` passe.
-    r"|/partners?/|/partenaires?/",
+    r"|/partners?/|/partenaires?/"
+    # Les mêmes badges servis hors de ce dossier (`…/maison/images/avis.png`,
+    # `interkab.png` chez Lacomblez) : on reconnaît le NOM DE FICHIER entier,
+    # jamais le mot seul — un domaine `avis-immobilier.fr` ou
+    # `fnaim-normandie.fr` ne perd rien.
+    r"|/(?:avis|interkab|fnaim|snpi)\.(?:png|jpe?g|gif|webp|svg)(?:$|\?)",
     re.IGNORECASE)
 
 # Le sélecteur de langue. Son image s'appelle « FR.png », « en_GB.gif »,
