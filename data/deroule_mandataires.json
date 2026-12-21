@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.1,
+  "seconde": 13.1,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.1,
+  "seconde": 13.1,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,224 +23,192 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.1,
+  "seconde": 13.1,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.0,
+  "seconde": 13.9,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 3.4,
+  "seconde": 14.3,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.1,
+  "seconde": 15.1,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.1,
+  "seconde": 15.1,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 4.6,
+  "seconde": 15.8,
   "reseau": "capifrance",
-  "connues": 20542,
-  "ecartees": 2326
+  "connues": 20620,
+  "ecartees": 2355
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.7,
+  "seconde": 15.8,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.9,
+  "seconde": 16.2,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 14.3,
+  "seconde": 33.6,
   "reseau": "iad",
-  "n": 110538,
+  "n": 110432,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 16.0,
+  "seconde": 35.8,
   "reseau": "iad",
-  "notees": 29
+  "notees": 41
  },
  {
   "etape": "tentative_notee",
-  "seconde": 18.0,
+  "seconde": 38.6,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 18.5,
+  "seconde": 39.3,
   "reseau": "iad",
-  "connues": 20542,
-  "ecartees": 2326
+  "connues": 20620,
+  "ecartees": 2355
  },
  {
   "etape": "departement",
-  "seconde": 240.4,
+  "seconde": 398.8,
   "reseau": "iad",
-  "departement": "70",
+  "departement": "25",
   "visitees": 50,
-  "gardes": 27,
+  "gardes": 28,
   "tronquee": true,
   "etats": {
-   "garde": 27,
-   "vendu": 15,
-   "ecarte": 8,
+   "garde": 28,
+   "vendu": 2,
+   "ecarte": 20,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 8
+   "hors_perimetre": 17,
+   "outre_mer": 2,
+   "titre_hors_cible:appartement": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison de ville 2 pièces de 28 m² à LA ROCHELLE (17000)"
+   "hors_perimetre": "108 067 biens immobiliers à vendre",
+   "outre_mer": "Maison 3 pièces de 61 m² à Sainte-Anne (97227)",
+   "titre_hors_cible:appartement": "Appartement 3 pièces de 79 m² à Montferrand-le-Château (25320)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 501.1,
+  "seconde": 616.9,
   "reseau": "iad",
-  "departement": "71",
-  "visitees": 50,
-  "gardes": 34,
+  "departement": "27",
+  "visitees": 18,
+  "gardes": 16,
   "tronquee": true,
   "etats": {
-   "garde": 34,
-   "vendu": 9,
-   "ecarte": 7,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 6,
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison 12 pièces de 290 m² à La Frette (38260)",
-   "prix_trop_haut": "Demeure 12 pièces de 380 m² à Charrecey (71510)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 610.6,
-  "reseau": "iad",
-  "departement": "80",
-  "visitees": 15,
-  "gardes": 15,
-  "tronquee": true,
-  "etats": {
-   "garde": 15,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
- },
- {
-  "etape": "reseau_debut",
-  "seconde": 610.6,
-  "reseau": "safti",
-  "part_secondes": 591
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 611.2,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 612.1,
-  "reseau": "safti",
-  "n": 28414,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 613.1,
-  "reseau": "safti",
-  "notees": 48
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 613.7,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 614.3,
-  "reseau": "safti",
-  "connues": 20559,
-  "ecartees": 2348
- },
- {
-  "etape": "departement",
-  "seconde": 949.1,
-  "reseau": "safti",
-  "departement": "08",
-  "visitees": 50,
-  "gardes": 44,
-  "tronquee": true,
-  "etats": {
-   "garde": 44,
-   "vendu": 1,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à APREMONT de 100m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1203.3,
-  "reseau": "safti",
-  "departement": "37",
-  "visitees": 38,
-  "gardes": 36,
-  "tronquee": true,
-  "etats": {
-   "garde": 36,
+   "garde": 16,
    "vendu": 0,
    "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
+   "hors_perimetre": 1,
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 11 pièces de 266 m² à Bois-le-Roi (77590)",
+   "prix_trop_haut": "Demeure 15 pièces de 392 m² à Pressagny-l"
+  }
+ },
+ {
+  "etape": "reseau_debut",
+  "seconde": 616.9,
+  "reseau": "safti",
+  "part_secondes": 596
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 617.7,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 618.7,
+  "reseau": "safti",
+  "n": 28402,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 619.9,
+  "reseau": "safti",
+  "notees": 72
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 620.7,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 621.4,
+  "reseau": "safti",
+  "connues": 20517,
+  "ecartees": 2248
+ },
+ {
+  "etape": "departement",
+  "seconde": 1215.3,
+  "reseau": "safti",
+  "departement": "39",
+  "visitees": 50,
+  "gardes": 42,
+  "tronquee": true,
+  "etats": {
+   "garde": 42,
+   "vendu": 1,
+   "ecarte": 7,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
    "prix_trop_haut": 2
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à CHAMBRAY-LES-TOURS de 216m²"
+   "hors_perimetre": "Maison à vendre à CHATENOIS de 135m²",
+   "prix_trop_haut": "Maison à vendre à NEUVILLEY de 485m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1203.3,
-  "gardes": 156
+  "seconde": 1215.3,
+  "gardes": 86
  }
 ]
