@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 11.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.9,
+  "seconde": 12.0,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,138 +23,138 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.9,
+  "seconde": 12.0,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.3,
+  "seconde": 12.6,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 7.2,
+  "seconde": 13.5,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 8.0,
+  "seconde": 14.1,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 8.0,
+  "seconde": 14.1,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 8.7,
+  "seconde": 14.7,
   "reseau": "capifrance",
-  "connues": 20437,
-  "ecartees": 2252
+  "connues": 20524,
+  "ecartees": 2290
  },
  {
   "etape": "reseau_debut",
-  "seconde": 8.7,
+  "seconde": 14.7,
   "reseau": "iad",
-  "part_secondes": 597
+  "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 9.1,
+  "seconde": 14.8,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 24.1,
+  "seconde": 27.9,
   "reseau": "iad",
-  "n": 110432,
+  "n": 109936,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 26.3,
+  "seconde": 29.6,
   "reseau": "iad",
-  "notees": 10
+  "notees": 57
  },
  {
   "etape": "tentative_notee",
-  "seconde": 28.7,
+  "seconde": 31.6,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 29.4,
+  "seconde": 32.2,
   "reseau": "iad",
-  "connues": 20437,
-  "ecartees": 2252
+  "connues": 20524,
+  "ecartees": 2290
  },
  {
   "etape": "departement",
-  "seconde": 337.7,
+  "seconde": 344.3,
   "reseau": "iad",
-  "departement": "28",
+  "departement": "37",
   "visitees": 50,
-  "gardes": 44,
+  "gardes": 36,
   "tronquee": true,
   "etats": {
-   "garde": 44,
-   "vendu": 3,
+   "garde": 36,
+   "vendu": 8,
+   "ecarte": 6,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 4,
+   "location": 1,
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison de ville 13 pièces de 450 m² à Tours (37000)",
+   "location": "Maison 6 pièces de 102 m² à Courçay (37310)",
+   "hors_perimetre": "Gîte 11 pièces de 371 m² à Souvigné (16240)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 609.4,
+  "reseau": "iad",
+  "departement": "58",
+  "visitees": 50,
+  "gardes": 29,
+  "tronquee": true,
+  "etats": {
+   "garde": 29,
+   "vendu": 18,
    "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "location": 1,
+   "url_type_exclu": 1,
    "hors_perimetre": 2
   },
   "exemples": {
-   "location": "Maison 5 pièces de 140 m² à Ymonville (28150)",
-   "hors_perimetre": "Maison 4 pièces de 103 m² à Baigneaux (33760)"
+   "url_type_exclu": "Immeuble de 266 m² à CHATEAU CHINON (VILLE) (58120)",
+   "hors_perimetre": "Maison de village 5 pièces de 90 m² à Saint-Sulpice (46160)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 556.4,
+  "seconde": 626.6,
   "reseau": "iad",
-  "departement": "02",
-  "visitees": 50,
-  "gardes": 22,
+  "departement": "72",
+  "visitees": 1,
+  "gardes": 1,
   "tronquee": true,
   "etats": {
-   "garde": 22,
-   "vendu": 4,
-   "ecarte": 24,
-   "illisible": 0
-  },
-  "motifs": {
-   "titre_hors_cible:appartement": 22,
-   "url_type_exclu": 1,
-   "location": 1
-  },
-  "exemples": {
-   "titre_hors_cible:appartement": "Appartement 3 pièces de 74 m² à CHÂTEAU-THIERRY (02400)",
-   "url_type_exclu": "Immeuble de 50 m² à Château-Thierry (02400)",
-   "location": "Maison 2 pièces de 33 m² à CHÂTEAU-THIERRY (02400)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 608.8,
-  "reseau": "iad",
-  "departement": "36",
-  "visitees": 8,
-  "gardes": 8,
-  "tronquee": true,
-  "etats": {
-   "garde": 8,
+   "garde": 1,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -164,87 +164,83 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 608.8,
+  "seconde": 626.6,
   "reseau": "safti",
-  "part_secondes": 593
+  "part_secondes": 585
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 609.6,
+  "seconde": 626.9,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 610.8,
+  "seconde": 627.8,
   "reseau": "safti",
-  "n": 28402,
+  "n": 28391,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 612.0,
+  "seconde": 628.7,
   "reseau": "safti",
-  "notees": 17
+  "notees": 64
  },
  {
   "etape": "tentative_notee",
-  "seconde": 612.7,
+  "seconde": 629.3,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 613.4,
+  "seconde": 629.9,
   "reseau": "safti",
-  "connues": 20468,
-  "ecartees": 2286
+  "connues": 20461,
+  "ecartees": 2220
  },
  {
   "etape": "departement",
-  "seconde": 950.1,
+  "seconde": 1001.2,
   "reseau": "safti",
-  "departement": "54",
+  "departement": "70",
   "visitees": 50,
-  "gardes": 47,
+  "gardes": 44,
   "tronquee": true,
   "etats": {
-   "garde": 47,
-   "vendu": 2,
-   "ecarte": 1,
+   "garde": 44,
+   "vendu": 1,
+   "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1
+   "hors_perimetre": 5
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à NANCY de 244m²"
+   "hors_perimetre": "Maison à vendre à LA ROCHELLE de 67m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1204.2,
+  "seconde": 1211.9,
   "reseau": "safti",
-  "departement": "55",
-  "visitees": 39,
-  "gardes": 37,
+  "departement": "10",
+  "visitees": 25,
+  "gardes": 25,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 1,
-   "ecarte": 1,
+   "garde": 25,
+   "vendu": 0,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à Bar-le-Duc de 631m²"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "fin",
-  "seconde": 1204.2,
-  "gardes": 158
+  "seconde": 1211.9,
+  "gardes": 135
  }
 ]
