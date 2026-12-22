@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 11.8,
+  "seconde": 1.3,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 12.0,
+  "seconde": 1.3,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,214 +23,235 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 12.0,
+  "seconde": 1.3,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 12.6,
+  "seconde": 2.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 13.5,
+  "seconde": 2.7,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 14.1,
+  "seconde": 3.5,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 14.1,
+  "seconde": 3.5,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 14.7,
+  "seconde": 4.2,
   "reseau": "capifrance",
-  "connues": 20524,
-  "ecartees": 2290
+  "connues": 20444,
+  "ecartees": 2225
  },
  {
   "etape": "reseau_debut",
-  "seconde": 14.7,
+  "seconde": 4.2,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 14.8,
+  "seconde": 4.6,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 27.9,
+  "seconde": 18.3,
   "reseau": "iad",
   "n": 109936,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 29.6,
+  "seconde": 20.5,
   "reseau": "iad",
-  "notees": 57
+  "notees": 45
  },
  {
   "etape": "tentative_notee",
-  "seconde": 31.6,
+  "seconde": 22.9,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 32.2,
+  "seconde": 23.6,
   "reseau": "iad",
-  "connues": 20524,
-  "ecartees": 2290
+  "connues": 20444,
+  "ecartees": 2225
  },
  {
   "etape": "departement",
-  "seconde": 344.3,
+  "seconde": 316.5,
   "reseau": "iad",
-  "departement": "37",
+  "departement": "88",
   "visitees": 50,
-  "gardes": 36,
+  "gardes": 42,
   "tronquee": true,
   "etats": {
-   "garde": 36,
-   "vendu": 8,
-   "ecarte": 6,
+   "garde": 42,
+   "vendu": 6,
+   "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 4,
-   "location": 1,
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison de ville 13 pièces de 450 m² à Tours (37000)",
-   "location": "Maison 6 pièces de 102 m² à Courçay (37310)",
-   "hors_perimetre": "Gîte 11 pièces de 371 m² à Souvigné (16240)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 609.4,
-  "reseau": "iad",
-  "departement": "58",
-  "visitees": 50,
-  "gardes": 29,
-  "tronquee": true,
-  "etats": {
-   "garde": 29,
-   "vendu": 18,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "url_type_exclu": 1,
    "hors_perimetre": 2
   },
   "exemples": {
-   "url_type_exclu": "Immeuble de 266 m² à CHATEAU CHINON (VILLE) (58120)",
-   "hors_perimetre": "Maison de village 5 pièces de 90 m² à Saint-Sulpice (46160)"
+   "hors_perimetre": "Maison de campagne 6 pièces de 204 m² à Pierrefitte (79330)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 626.6,
+  "seconde": 559.4,
   "reseau": "iad",
-  "departement": "72",
-  "visitees": 1,
-  "gardes": 1,
+  "departement": "08",
+  "visitees": 50,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 1,
-   "vendu": 0,
-   "ecarte": 0,
+   "garde": 33,
+   "vendu": 10,
+   "ecarte": 7,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 7
+  },
+  "exemples": {
+   "hors_perimetre": "Maison de village 1 pièce de 270 m² à Sainte Marie (35600)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 603.0,
+  "reseau": "iad",
+  "departement": "39",
+  "visitees": 7,
+  "gardes": 6,
+  "tronquee": true,
+  "etats": {
+   "garde": 6,
+   "vendu": 0,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "outre_mer": 1
+  },
+  "exemples": {
+   "outre_mer": "Maison de ville 4 pièces de 80 m² à Saint-Pierre (97410)"
+  }
  },
  {
   "etape": "reseau_debut",
-  "seconde": 626.6,
+  "seconde": 603.0,
   "reseau": "safti",
-  "part_secondes": 585
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 626.9,
+  "seconde": 603.4,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 627.8,
+  "seconde": 604.3,
   "reseau": "safti",
-  "n": 28391,
+  "n": 28304,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 628.7,
+  "seconde": 605.4,
   "reseau": "safti",
-  "notees": 64
+  "notees": 65
  },
  {
   "etape": "tentative_notee",
-  "seconde": 629.3,
+  "seconde": 606.2,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 629.9,
+  "seconde": 606.9,
   "reseau": "safti",
   "connues": 20461,
-  "ecartees": 2220
+  "ecartees": 2250
  },
  {
   "etape": "departement",
-  "seconde": 1001.2,
+  "seconde": 896.9,
   "reseau": "safti",
-  "departement": "70",
+  "departement": "14",
   "visitees": 50,
-  "gardes": 44,
+  "gardes": 47,
   "tronquee": true,
   "etats": {
-   "garde": 44,
-   "vendu": 1,
-   "ecarte": 5,
+   "garde": 47,
+   "vendu": 0,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5
+   "prix_trop_haut": 3
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à LA ROCHELLE de 67m²"
+   "prix_trop_haut": "Maison à vendre à LE BREUIL-EN-AUGE de 300m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1211.9,
+  "seconde": 1182.9,
   "reseau": "safti",
-  "departement": "10",
-  "visitees": 25,
-  "gardes": 25,
+  "departement": "41",
+  "visitees": 50,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 25,
+   "garde": 41,
+   "vendu": 1,
+   "ecarte": 7,
+   "illisible": 1
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 2
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à LISLE de 159m²",
+   "prix_trop_haut": "Maison à vendre à BLOIS de 360m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1207.8,
+  "reseau": "safti",
+  "departement": "45",
+  "visitees": 3,
+  "gardes": 3,
+  "tronquee": true,
+  "etats": {
+   "garde": 3,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -240,7 +261,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1211.9,
-  "gardes": 135
+  "seconde": 1207.8,
+  "gardes": 172
  }
 ]
