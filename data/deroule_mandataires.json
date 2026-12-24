@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.3,
+  "seconde": 3.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.3,
+  "seconde": 3.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,281 +23,220 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.3,
+  "seconde": 3.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.3,
+  "seconde": 4.7,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 4.2,
+  "seconde": 5.7,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.8,
+  "seconde": 6.4,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.8,
+  "seconde": 6.4,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 5.2,
+  "seconde": 7.0,
   "reseau": "capifrance",
-  "connues": 20420,
-  "ecartees": 2212
+  "connues": 20544,
+  "ecartees": 2267
  },
  {
   "etape": "reseau_debut",
-  "seconde": 5.3,
+  "seconde": 7.0,
   "reseau": "iad",
-  "part_secondes": 599
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.4,
+  "seconde": 7.5,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.4,
+  "seconde": 22.3,
   "reseau": "iad",
-  "n": 108979,
+  "n": 108250,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 23.8,
+  "seconde": 24.3,
   "reseau": "iad",
-  "notees": 57
+  "notees": 99
  },
  {
   "etape": "tentative_notee",
-  "seconde": 25.6,
+  "seconde": 26.6,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 26.0,
+  "seconde": 27.2,
   "reseau": "iad",
-  "connues": 20420,
-  "ecartees": 2212
+  "connues": 20544,
+  "ecartees": 2267
  },
  {
   "etape": "departement",
-  "seconde": 187.7,
+  "seconde": 336.9,
   "reseau": "iad",
-  "departement": "10",
-  "visitees": 50,
-  "gardes": 34,
-  "tronquee": true,
-  "etats": {
-   "garde": 34,
-   "vendu": 7,
-   "ecarte": 9,
-   "illisible": 0
-  },
-  "motifs": {
-   "titre_hors_cible:appartement": 1,
-   "location": 1,
-   "hors_perimetre": 7
-  },
-  "exemples": {
-   "titre_hors_cible:appartement": "Appartement 6 pièces de 122 m² à Brienne-le-Château (10500)",
-   "location": "Maison de ville 6 pièces de 114 m² à Sainte-Savine (10300)",
-   "hors_perimetre": "Ferme 10 pièces de 270 m² à Poligny (77167)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 356.3,
-  "reseau": "iad",
-  "departement": "51",
+  "departement": "76",
   "visitees": 50,
   "gardes": 38,
   "tronquee": true,
   "etats": {
    "garde": 38,
-   "vendu": 10,
-   "ecarte": 2,
+   "vendu": 5,
+   "ecarte": 7,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 2
+   "location": 2,
+   "prix_trop_haut": 4,
+   "hors_perimetre": 1
   },
   "exemples": {
-   "hors_perimetre": "106 432 biens immobiliers à vendre"
+   "location": "Maison de ville 3 pièces de 48 m² à Saint-Étienne-du-Rouvray (76800)",
+   "prix_trop_haut": "Demeure 10 pièces de 385 m² à Bois-Guillaume (76420)",
+   "hors_perimetre": "Maison de campagne 12 pièces de 340 m² à Guerville (78930)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 518.7,
+  "seconde": 606.0,
   "reseau": "iad",
-  "departement": "54",
-  "visitees": 50,
-  "gardes": 34,
+  "departement": "89",
+  "visitees": 45,
+  "gardes": 36,
   "tronquee": true,
   "etats": {
-   "garde": 34,
-   "vendu": 14,
+   "garde": 36,
+   "vendu": 7,
    "ecarte": 2,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 2
+   "location": 1,
+   "hors_perimetre": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison 5 pièces de 134 m² à Andilly, Sérigny (17230)"
+   "location": "Maison de ville 3 pièces de 72 m² à Ancy-le-Franc (89160)",
+   "hors_perimetre": "Maison de ville 4 pièces de 70 m² à Saint-Martin-du-Tertre (95270)"
   }
- },
- {
-  "etape": "departement",
-  "seconde": 604.3,
-  "reseau": "iad",
-  "departement": "55",
-  "visitees": 24,
-  "gardes": 24,
-  "tronquee": true,
-  "etats": {
-   "garde": 24,
-   "vendu": 0,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 604.3,
+  "seconde": 606.0,
   "reseau": "safti",
   "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 604.9,
+  "seconde": 606.8,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 606.0,
+  "seconde": 607.8,
   "reseau": "safti",
-  "n": 28275,
+  "n": 28194,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 606.8,
+  "seconde": 608.9,
   "reseau": "safti",
-  "notees": 17
+  "notees": 124
  },
  {
   "etape": "tentative_notee",
-  "seconde": 607.3,
+  "seconde": 609.6,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 607.8,
+  "seconde": 610.3,
   "reseau": "safti",
-  "connues": 20463,
-  "ecartees": 2256
+  "connues": 20516,
+  "ecartees": 2240
  },
  {
   "etape": "departement",
-  "seconde": 790.9,
+  "seconde": 943.8,
   "reseau": "safti",
-  "departement": "50",
+  "departement": "72",
   "visitees": 50,
-  "gardes": 40,
+  "gardes": 43,
   "tronquee": true,
   "etats": {
-   "garde": 40,
-   "vendu": 1,
-   "ecarte": 9,
+   "garde": 43,
+   "vendu": 2,
+   "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 4,
+   "prix_trop_haut": 2,
+   "hors_perimetre": 3
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à LA CHARTRE-SUR-LE-LOIR de 257m²",
+   "hors_perimetre": "Maison à vendre à LE TRONCHET de 120m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1100.2,
+  "reseau": "safti",
+  "departement": "52",
+  "visitees": 25,
+  "gardes": 20,
+  "tronquee": false,
+  "etats": {
+   "garde": 20,
+   "vendu": 0,
+   "ecarte": 5,
+   "illisible": 0
+  },
+  "motifs": {
    "hors_perimetre": 5
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à PORT BAIL SUR MER de 325m²",
-   "hors_perimetre": "Maison à vendre à SAINT-JOSEPH de 210m²"
+   "hors_perimetre": "Maison à vendre à BOURG de 95m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 974.4,
+  "seconde": 1205.3,
   "reseau": "safti",
-  "departement": "51",
-  "visitees": 50,
-  "gardes": 41,
+  "departement": "53",
+  "visitees": 15,
+  "gardes": 15,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 0,
-   "ecarte": 8,
-   "illisible": 1
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 3
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à L' EPINE de 77m²",
-   "prix_trop_haut": "Maison à vendre à BEZANNES de 485m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1172.2,
-  "reseau": "safti",
-  "departement": "58",
-  "visitees": 50,
-  "gardes": 48,
-  "tronquee": true,
-  "etats": {
-   "garde": 48,
-   "vendu": 0,
-   "ecarte": 2,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
-   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1205.0,
-  "reseau": "safti",
-  "departement": "71",
-  "visitees": 8,
-  "gardes": 8,
-  "tronquee": true,
-  "etats": {
-   "garde": 8,
+   "garde": 15,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -307,7 +246,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1205.0,
-  "gardes": 267
+  "seconde": 1205.3,
+  "gardes": 152
  }
 ]
