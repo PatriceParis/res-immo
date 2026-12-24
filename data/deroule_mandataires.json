@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 3.8,
+  "seconde": 2.1,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 3.9,
+  "seconde": 2.2,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,220 +23,237 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 3.9,
+  "seconde": 2.2,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.7,
+  "seconde": 3.3,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 5.7,
+  "seconde": 3.8,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 6.4,
+  "seconde": 4.5,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 6.4,
+  "seconde": 4.5,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 7.0,
+  "seconde": 5.0,
   "reseau": "capifrance",
-  "connues": 20544,
-  "ecartees": 2267
+  "connues": 20497,
+  "ecartees": 2247
  },
  {
   "etape": "reseau_debut",
-  "seconde": 7.0,
+  "seconde": 5.0,
   "reseau": "iad",
-  "part_secondes": 598
+  "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 7.5,
+  "seconde": 5.4,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.3,
+  "seconde": 23.8,
   "reseau": "iad",
   "n": 108250,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 24.3,
+  "seconde": 25.5,
   "reseau": "iad",
-  "notees": 99
+  "notees": 41
  },
  {
   "etape": "tentative_notee",
-  "seconde": 26.6,
+  "seconde": 27.4,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 27.2,
+  "seconde": 28.0,
   "reseau": "iad",
-  "connues": 20544,
-  "ecartees": 2267
+  "connues": 20497,
+  "ecartees": 2247
  },
  {
   "etape": "departement",
-  "seconde": 336.9,
+  "seconde": 303.5,
   "reseau": "iad",
-  "departement": "76",
+  "departement": "14",
   "visitees": 50,
-  "gardes": 38,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 38,
-   "vendu": 5,
-   "ecarte": 7,
+   "garde": 41,
+   "vendu": 1,
+   "ecarte": 8,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "prix_trop_haut": 4,
-   "hors_perimetre": 1
+   "hors_perimetre": 8
   },
   "exemples": {
-   "location": "Maison de ville 3 pièces de 48 m² à Saint-Étienne-du-Rouvray (76800)",
-   "prix_trop_haut": "Demeure 10 pièces de 385 m² à Bois-Guillaume (76420)",
-   "hors_perimetre": "Maison de campagne 12 pièces de 340 m² à Guerville (78930)"
+   "hors_perimetre": "105 600 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 606.0,
+  "seconde": 531.4,
   "reseau": "iad",
-  "departement": "89",
-  "visitees": 45,
-  "gardes": 36,
+  "departement": "18",
+  "visitees": 50,
+  "gardes": 30,
   "tronquee": true,
   "etats": {
-   "garde": 36,
-   "vendu": 7,
-   "ecarte": 2,
+   "garde": 30,
+   "vendu": 10,
+   "ecarte": 10,
    "illisible": 0
   },
   "motifs": {
    "location": 1,
-   "hors_perimetre": 1
+   "hors_perimetre": 7,
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "location": "Maison de ville 3 pièces de 72 m² à Ancy-le-Franc (89160)",
-   "hors_perimetre": "Maison de ville 4 pièces de 70 m² à Saint-Martin-du-Tertre (95270)"
+   "location": "Maison 5 pièces de 94 m² à Baugy (60113)",
+   "hors_perimetre": "Maison 10 pièces de 318 m² à Saint-Ambroix (30500)",
+   "prix_trop_haut": "Château 12 pièces de 450 m² à Vornay (18130)"
   }
  },
  {
+  "etape": "departement",
+  "seconde": 613.0,
+  "reseau": "iad",
+  "departement": "57",
+  "visitees": 13,
+  "gardes": 12,
+  "tronquee": true,
+  "etats": {
+   "garde": 12,
+   "vendu": 1,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
   "etape": "reseau_debut",
-  "seconde": 606.0,
+  "seconde": 613.0,
   "reseau": "safti",
-  "part_secondes": 598
+  "part_secondes": 589
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.8,
+  "seconde": 613.8,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.8,
+  "seconde": 614.8,
   "reseau": "safti",
   "n": 28194,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.9,
+  "seconde": 615.8,
   "reseau": "safti",
-  "notees": 124
+  "notees": 47
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.6,
+  "seconde": 616.4,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 610.3,
+  "seconde": 617.0,
   "reseau": "safti",
-  "connues": 20516,
-  "ecartees": 2240
+  "connues": 20525,
+  "ecartees": 2277
  },
  {
   "etape": "departement",
-  "seconde": 943.8,
+  "seconde": 896.7,
   "reseau": "safti",
-  "departement": "72",
+  "departement": "76",
   "visitees": 50,
-  "gardes": 43,
+  "gardes": 36,
   "tronquee": true,
   "etats": {
-   "garde": 43,
+   "garde": 36,
    "vendu": 2,
-   "ecarte": 5,
-   "illisible": 0
+   "ecarte": 11,
+   "illisible": 1
   },
   "motifs": {
-   "prix_trop_haut": 2,
-   "hors_perimetre": 3
+   "hors_perimetre": 5,
+   "prix_trop_haut": 6
   },
   "exemples": {
-   "prix_trop_haut": "Maison à vendre à LA CHARTRE-SUR-LE-LOIR de 257m²",
-   "hors_perimetre": "Maison à vendre à LE TRONCHET de 120m²"
+   "hors_perimetre": "Maison à vendre à FRENEUSE de 120m²",
+   "prix_trop_haut": "Maison à vendre à BOIS-GUILLAUME de 365m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1100.2,
+  "seconde": 1180.7,
   "reseau": "safti",
-  "departement": "52",
-  "visitees": 25,
-  "gardes": 20,
-  "tronquee": false,
-  "etats": {
-   "garde": 20,
-   "vendu": 0,
-   "ecarte": 5,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BOURG de 95m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1205.3,
-  "reseau": "safti",
-  "departement": "53",
-  "visitees": 15,
-  "gardes": 15,
+  "departement": "80",
+  "visitees": 50,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 15,
+   "garde": 38,
+   "vendu": 3,
+   "ecarte": 9,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 4
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à MAUREPAS de 176m²",
+   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1204.4,
+  "reseau": "safti",
+  "departement": "88",
+  "visitees": 3,
+  "gardes": 3,
+  "tronquee": true,
+  "etats": {
+   "garde": 3,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -246,7 +263,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1205.3,
-  "gardes": 152
+  "seconde": 1204.4,
+  "gardes": 160
  }
 ]
