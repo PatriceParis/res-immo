@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.1,
+  "seconde": 2.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.2,
+  "seconde": 2.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,137 +23,91 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.2,
+  "seconde": 2.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.3,
+  "seconde": 4.1,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 3.8,
+  "seconde": 5.3,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.5,
+  "seconde": 6.0,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.5,
+  "seconde": 6.0,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 5.0,
+  "seconde": 6.7,
   "reseau": "capifrance",
-  "connues": 20497,
-  "ecartees": 2247
+  "connues": 20585,
+  "ecartees": 2282
  },
  {
   "etape": "reseau_debut",
-  "seconde": 5.0,
+  "seconde": 6.7,
   "reseau": "iad",
-  "part_secondes": 599
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 5.4,
+  "seconde": 7.0,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 23.8,
+  "seconde": 23.6,
   "reseau": "iad",
-  "n": 108250,
+  "n": 107427,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
   "seconde": 25.5,
   "reseau": "iad",
-  "notees": 41
+  "notees": 82
  },
  {
   "etape": "tentative_notee",
-  "seconde": 27.4,
+  "seconde": 27.7,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 28.0,
+  "seconde": 28.4,
   "reseau": "iad",
-  "connues": 20497,
-  "ecartees": 2247
+  "connues": 20585,
+  "ecartees": 2282
  },
  {
   "etape": "departement",
-  "seconde": 303.5,
+  "seconde": 341.0,
   "reseau": "iad",
-  "departement": "14",
+  "departement": "59",
   "visitees": 50,
   "gardes": 41,
   "tronquee": true,
   "etats": {
    "garde": 41,
-   "vendu": 1,
-   "ecarte": 8,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 8
-  },
-  "exemples": {
-   "hors_perimetre": "105 600 biens immobiliers à vendre"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 531.4,
-  "reseau": "iad",
-  "departement": "18",
-  "visitees": 50,
-  "gardes": 30,
-  "tronquee": true,
-  "etats": {
-   "garde": 30,
-   "vendu": 10,
-   "ecarte": 10,
-   "illisible": 0
-  },
-  "motifs": {
-   "location": 1,
-   "hors_perimetre": 7,
-   "prix_trop_haut": 2
-  },
-  "exemples": {
-   "location": "Maison 5 pièces de 94 m² à Baugy (60113)",
-   "hors_perimetre": "Maison 10 pièces de 318 m² à Saint-Ambroix (30500)",
-   "prix_trop_haut": "Château 12 pièces de 450 m² à Vornay (18130)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 613.0,
-  "reseau": "iad",
-  "departement": "57",
-  "visitees": 13,
-  "gardes": 12,
-  "tronquee": true,
-  "etats": {
-   "garde": 12,
-   "vendu": 1,
+   "vendu": 9,
    "ecarte": 0,
    "illisible": 0
   },
@@ -161,109 +115,113 @@
   "exemples": {}
  },
  {
+  "etape": "departement",
+  "seconde": 622.2,
+  "reseau": "iad",
+  "departement": "60",
+  "visitees": 45,
+  "gardes": 37,
+  "tronquee": true,
+  "etats": {
+   "garde": 37,
+   "vendu": 4,
+   "ecarte": 4,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 2,
+   "hors_perimetre": 2
+  },
+  "exemples": {
+   "location": "Maison 3 pièces de 63 m² à COMPIÈGNE (60200)",
+   "hors_perimetre": "Longère 4 pièces de 150 m² à Allonne (79130)"
+  }
+ },
+ {
   "etape": "reseau_debut",
-  "seconde": 613.0,
+  "seconde": 622.2,
   "reseau": "safti",
-  "part_secondes": 589
+  "part_secondes": 581
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 613.8,
+  "seconde": 622.7,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 614.8,
+  "seconde": 623.7,
   "reseau": "safti",
-  "n": 28194,
+  "n": 28121,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 615.8,
+  "seconde": 624.7,
   "reseau": "safti",
-  "notees": 47
+  "notees": 121
  },
  {
   "etape": "tentative_notee",
-  "seconde": 616.4,
+  "seconde": 625.5,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 617.0,
+  "seconde": 626.1,
   "reseau": "safti",
-  "connues": 20525,
-  "ecartees": 2277
+  "connues": 20443,
+  "ecartees": 2139
  },
  {
   "etape": "departement",
-  "seconde": 896.7,
+  "seconde": 945.8,
   "reseau": "safti",
-  "departement": "76",
+  "departement": "21",
   "visitees": 50,
-  "gardes": 36,
+  "gardes": 41,
   "tronquee": true,
   "etats": {
-   "garde": 36,
+   "garde": 41,
    "vendu": 2,
-   "ecarte": 11,
-   "illisible": 1
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 6
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à FRENEUSE de 120m²",
-   "prix_trop_haut": "Maison à vendre à BOIS-GUILLAUME de 365m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1180.7,
-  "reseau": "safti",
-  "departement": "80",
-  "visitees": 50,
-  "gardes": 38,
-  "tronquee": true,
-  "etats": {
-   "garde": 38,
-   "vendu": 3,
-   "ecarte": 9,
+   "ecarte": 7,
    "illisible": 0
   },
   "motifs": {
    "hors_perimetre": 5,
-   "prix_trop_haut": 4
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à MAUREPAS de 176m²",
-   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
+   "hors_perimetre": "Maison à vendre à BUXEROLLES de 186m²",
+   "prix_trop_haut": "Maison à vendre à ATHIE de 284m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1204.4,
+  "seconde": 1207.4,
   "reseau": "safti",
-  "departement": "88",
-  "visitees": 3,
-  "gardes": 3,
+  "departement": "59",
+  "visitees": 36,
+  "gardes": 34,
   "tronquee": true,
   "etats": {
-   "garde": 3,
-   "vendu": 0,
-   "ecarte": 0,
+   "garde": 34,
+   "vendu": 1,
+   "ecarte": 1,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à DUNKERQUE de 186m²"
+  }
  },
  {
   "etape": "fin",
-  "seconde": 1204.4,
-  "gardes": 160
+  "seconde": 1207.4,
+  "gardes": 153
  }
 ]
