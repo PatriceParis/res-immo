@@ -51,6 +51,8 @@
   "densite_hab_km2": 4670.4,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 48.0,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -60,9 +62,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 48.0,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://aetbconseil.staticlbi.com/1200xauto/images/biens/1/198c9e934886a742668f5b616a63b4db/photo_0f33839709ed0fc933d7db79d868abb2.jpg",
@@ -108,7 +108,7 @@
    "https://aetbconseil.staticlbi.com/original/images/biens/1/16475883ff53c58793b96630c00266cf/photo_7e45e8aa2573617dacc939ccf588759d.jpg"
   ],
   "vue_le": "2026-11-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -318,6 +318,8 @@
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -327,9 +329,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/08/2026-130253-1024x724.jpg",
@@ -345,7 +345,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/08/2026-130252.jpg"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -402,6 +402,8 @@
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -411,9 +413,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-095223-1024x768.jpg",
@@ -426,7 +426,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-095223.jpg"
   ],
   "vue_le": "2026-12-05",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -479,10 +479,12 @@
   "viager": 0,
   "lat": 49.225399,
   "lon": -0.490016,
-  "altitude": 47.0,
+  "altitude": 49.0,
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -492,9 +494,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/10/chambre3-1024x768.jpg",
@@ -516,7 +516,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/10/2026-160739.jpg"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -644,6 +644,8 @@
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -653,9 +655,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-091257-1024x576.jpg",
@@ -668,7 +668,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-091257.jpg"
   ],
   "vue_le": "2026-12-05",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -809,10 +809,12 @@
   "viager": 0,
   "lat": 49.225399,
   "lon": -0.490016,
-  "altitude": 49.0,
+  "altitude": 47.0,
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -822,9 +824,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/11/salle-de-bain-1024x768.jpeg",
@@ -844,7 +844,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-131928.jpg"
   ],
   "vue_le": "2026-12-05",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1075,6 +1075,8 @@
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -1084,9 +1086,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/08/2026-171246-1024x576.jpg",
@@ -1099,7 +1099,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/08/2026-171246.jpg"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1587,10 +1587,12 @@
   "viager": 0,
   "lat": 49.225399,
   "lon": -0.490016,
-  "altitude": 49.0,
+  "altitude": 47.0,
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -1600,9 +1602,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/10/2026-084722-1024x576.jpg",
@@ -1615,7 +1615,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/10/2026-084722.jpg"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1672,6 +1672,8 @@
   "densite_hab_km2": 108.5,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 106.5,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -1681,9 +1683,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.5,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-145012-1024x768.jpg",
@@ -1697,7 +1697,7 @@
    "https://a-tri-home.fr/wp-content/uploads/2026/12/2026-145012.jpg"
   ],
   "vue_le": "2026-12-05",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -14633,10 +14633,12 @@
   "viager": 0,
   "lat": 47.795789,
   "lon": 1.062738,
-  "altitude": 81.0,
+  "altitude": 79.0,
   "densite_hab_km2": 660.3,
   "dpe": "C",
   "risques": {
+   "nucleaire_km": 39.4,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -14646,9 +14648,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.4,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/d12dedfeda27fa287e169188e91ab27e/photo_96ea1a38cfd3140901e191d7e7f41627.jpg",
@@ -14711,7 +14711,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/d12dedfeda27fa287e169188e91ab27e/photo_9bdc917af8d3f2fe93ad6ddfbffc320d.jpg"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -15027,6 +15027,8 @@
   "densite_hab_km2": 484.3,
   "dpe": "A",
   "risques": {
+   "nucleaire_km": 8.0,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 3,
@@ -15036,9 +15038,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 8.0,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/3124d6eadb6ca6ee16e61d71e829df41/photo_ca21c79041e276606851089fd8d80f9f_Inc_0.jpg",
@@ -15068,7 +15068,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/3124d6eadb6ca6ee16e61d71e829df41/photo_7c7e992d3959a8e6678fb55780782050_Inc_0.jpg"
   ],
   "vue_le": "2026-12-21",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -16585,6 +16585,8 @@
   "densite_hab_km2": 660.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 39.4,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -16594,9 +16596,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.4,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/933361b03f954ada289b5be5677f6173/photo_5077687c39610b43087176acea54382b.jpg",
@@ -16659,7 +16659,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/933361b03f954ada289b5be5677f6173/photo_f88ad949c26a68d6f2fa8040c21bb82b.jpg"
   ],
   "vue_le": "2026-12-19",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -19520,6 +19520,8 @@
   "densite_hab_km2": 660.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 39.4,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -19529,9 +19531,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.4,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/57a1a0650a3a1ada25490f0239637786/photo_23fc067bb683bc329c73e2250b360cc3.jpg",
@@ -19567,7 +19567,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/57a1a0650a3a1ada25490f0239637786/photo_1fa120af994918df6fc5c995eab02630.jpg"
   ],
   "vue_le": "2026-12-19",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -21151,6 +21151,8 @@
   "densite_hab_km2": 660.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 39.4,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -21160,9 +21162,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.4,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/46a915ccd60d815e05ec7087392243e9/photo_df8ffe3adc9f0fcb94e5ff2883824a9d.jpg",
@@ -21222,7 +21222,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/46a915ccd60d815e05ec7087392243e9/photo_b6f99feb675183041716c217ead2956d.jpg"
   ],
   "vue_le": "2026-12-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -22068,6 +22068,8 @@
   "densite_hab_km2": 171.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 54.8,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -22077,9 +22079,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 54.8,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://cbiimmobilier.staticlbi.com/1200xauto/images/biens/1/6f45d84c989fb270e52462dccedc2251/photo_0220f6263da2f44f3da9e14f636ff476.jpg",
@@ -22133,7 +22133,7 @@
    "https://cbiimmobilier.staticlbi.com/580xauto/images/biens/1/6f45d84c989fb270e52462dccedc2251/photo_b7cf42b414dbd674a488830f726b5935.jpg"
   ],
   "vue_le": "2026-12-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -29787,10 +29787,12 @@
   "viager": 1,
   "lat": 49.184601,
   "lon": -0.358635,
-  "altitude": 16.0,
+  "altitude": 11.0,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 103.7,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -29800,9 +29802,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 103.7,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/06/photo_20c453046794487b7dcbd42fffbc073c-783903-0.jpg",
@@ -29828,7 +29828,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-11-28",
-  "revue_le": "2026-12-19",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -30286,10 +30286,12 @@
   "viager": 1,
   "lat": 49.283901,
   "lon": -0.315076,
-  "altitude": 10.0,
+  "altitude": 12.0,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 93.6,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -30299,9 +30301,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 93.6,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/11/photo_cc6353f9c2f04843d111036af88e6948-797712-0.jpg",
@@ -30326,7 +30326,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-12-17",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -30618,6 +30618,8 @@
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 100.3,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -30627,9 +30629,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 100.3,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/10/photo_cf6c1163bcdc040a029cbca2440ca575-797122-0.jpg",
@@ -30657,7 +30657,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-10-20",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -30917,6 +30917,8 @@
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 84.8,
+   "nucleaire_nom": "Flamanville",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -30926,9 +30928,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 84.8,
-   "nucleaire_nom": "Flamanville"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/10/photo_ddb1879f629db4c06a1b8cb8c59d3be2-797028-0.jpg",
@@ -30959,7 +30959,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-10-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 355000,
   "prix_baisse_le": "2026-12-12"
@@ -31170,10 +31170,12 @@
   "viager": 1,
   "lat": 49.1581,
   "lon": -0.392534,
-  "altitude": 15.0,
+  "altitude": 11.0,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 107.5,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -31183,9 +31185,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 107.5,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/10/photo_5e1f6f44c3b167f07e5a807b440afeba-796956-0.jpg",
@@ -31205,7 +31205,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-10-11",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -31461,6 +31461,8 @@
   "densite_hab_km2": null,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 61.9,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -31470,9 +31472,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 61.9,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_8c4a887a7b762c7612af03c25652673d-777497-0.jpg",
@@ -31494,9 +31494,9 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_4b291c593b6c03e5d84975bd44eee804-777497-0-780x768.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_8e61b341820837f5c348a088f7304cd6-777497-0-780x768.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_ffd36caaaf5bb414734d6a6e491609a8-777497-0-780x768.jpg",
+   "https://agence-aci.com/wp-content/uploads/2026/09/photo_a54dda21c19650f72522b4d7864b53ad-797059-0-584x438.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/11/photo_5e1f6f44c3b167f07e5a807b440afeba-797721-0.jpg",
-   "https://agence-aci.com/wp-content/uploads/2026/11/photo_767ca4b06e97706fee701efd471a1362-797693-0.jpg",
-   "https://agence-aci.com/wp-content/uploads/2026/11/photo_810a2339023a9e1842ff152040137281-797712-0.jpg",
+   "https://agence-aci.com/wp-content/uploads/2026/11/photo_cc6353f9c2f04843d111036af88e6948-797712-0.jpg",
    "https://demo32-eng.houzez.co/wp-content/uploads/2023/01/Group-18-Copy.png",
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_ffd36caaaf5bb414734d6a6e491609a8-777497-0.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/04/photo_cbd31d0d3fda2409c70c44a5651bc428-777497-0.jpg",
@@ -31518,7 +31518,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-09-13",
-  "revue_le": "2026-11-28",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 556500,
   "prix_baisse_le": "2026-11-14"
@@ -31571,7 +31571,7 @@
   "viager": 1,
   "lat": 0.0,
   "lon": 0.0,
-  "altitude": 0.0,
+  "altitude": null,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
@@ -31588,7 +31588,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/08/photo_c01398034d1f32653a15c8b7f662e741-794077-0-780x780.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/08/photo_f4d8f1730fbb7aeea80bb4125d0ce7da-794077-0-780x780.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/08/photo_3f57eb74f507c2d41b8774127a8746bf-794077-0-780x780.jpg",
-   "https://agence-aci.com/wp-content/uploads/2026/12/photo_f24bfac83888a385dd0cc2ede4910d32-797869-0.jpg",
+   "https://agence-aci.com/wp-content/uploads/2026/09/photo_a54dda21c19650f72522b4d7864b53ad-797059-0-584x438.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/11/photo_5e1f6f44c3b167f07e5a807b440afeba-797721-0.jpg",
    "https://agence-aci.com/wp-content/uploads/2026/11/photo_cc6353f9c2f04843d111036af88e6948-797712-0.jpg",
    "https://demo32-eng.houzez.co/wp-content/uploads/2023/01/Group-18-Copy.png",
@@ -31602,7 +31602,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-10-11",
-  "revue_le": "2026-12-19",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 218000,
   "prix_baisse_le": "2026-11-23"
@@ -31853,10 +31853,12 @@
   "viager": 1,
   "lat": 49.288506,
   "lon": 0.18697,
-  "altitude": 10.0,
+  "altitude": 12.0,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 71.1,
+   "nucleaire_nom": "Paluel",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -31866,9 +31868,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 71.1,
-   "nucleaire_nom": "Paluel"
+   "source": "georisques"
   },
   "photos": [
    "https://agence-aci.com/wp-content/uploads/2026/09/photo_a970c55b92cad8ec67f7afd6e6a7b37d-795850-0.jpg",
@@ -31894,7 +31894,7 @@
    "https://agence-aci.com/wp-content/uploads/2026/04/Fichier-13@1500x.png"
   ],
   "vue_le": "2026-10-11",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -59196,6 +59196,8 @@
   "densite_hab_km2": 317.8,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 215.6,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -59205,9 +59207,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 215.6,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/4/cc39dfc875f5a5a8da437c914db84c8c/photo_5c2503960604a3da697a4b74291902ee.png",
@@ -59261,12 +59261,12 @@
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/4/cc39dfc875f5a5a8da437c914db84c8c/photo_069a890096fbe27c766a35273b070dad.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/4/cc39dfc875f5a5a8da437c914db84c8c/photo_0cd6b6f86fc8d2e8ff90b387c2965dae.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/4/cc39dfc875f5a5a8da437c914db84c8c/photo_459ea9f1d47fcfcfc32cc26bb37f5593.jpg",
-   "https://allgroupeimmo.staticlbi.com/original/images/biens/4/409397b548ab86b6e74ec90434eabf86/photo_7d53f9275b38cb8ace14fd0074087c8e.jpg",
    "https://allgroupeimmo.staticlbi.com/original/images/biens/4/59ae1e2d68c3d1a722331c23b27625cf/photo_aaef40324cfb7b03a5e5c13882f89af6.png",
-   "https://allgroupeimmo.staticlbi.com/original/images/biens/4/8ce7497a515adf32d488fb7088aa7d29/photo_0d29060bf6bd357437293e3426e49fcf.jpg"
+   "https://allgroupeimmo.staticlbi.com/original/images/biens/4/8ce7497a515adf32d488fb7088aa7d29/photo_0d29060bf6bd357437293e3426e49fcf.jpg",
+   "https://allgroupeimmo.staticlbi.com/original/images/biens/4/d366ae5efe267979d19024dbcd594264/photo_89e258d6f3238a3fe006af1926d8c287.jpg"
   ],
   "vue_le": "2026-12-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -60659,7 +60659,7 @@
   "region": "Bourgogne-Franche-Comté",
   "agence": "Alliance Immobilier",
   "agence_url": "https://allianceimmobilier.com",
-  "photo": "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+  "photo": "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
   "features": {
    "cave": false,
    "puits": false,
@@ -60694,6 +60694,8 @@
   "densite_hab_km2": 731.8,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 221.2,
+   "nucleaire_nom": "Bugey",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -60703,14 +60705,12 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 221.2,
-   "nucleaire_nom": "Bugey"
+   "source": "georisques"
   },
   "photos": [
-   "https://allgroupeimmo.staticlbi.com/600xauto/images/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
-   "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
-   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/600xauto/images/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
+   "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60718,11 +60718,10 @@
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60730,11 +60729,10 @@
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60742,11 +60740,10 @@
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60754,11 +60751,10 @@
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60766,11 +60762,10 @@
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60778,11 +60773,10 @@
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
-   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_179ae6c549adf8e77982a56b2037cb7b.jpg",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_efb5213d4c0364121876fe518861fe42.png",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_2a4f42df18a738d3adf95a901bb7d7ba.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_34be2949b49c0ecf8befa764189a1e3d.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_5891331480e558080d458458a41e93f8.jpg",
@@ -60790,7 +60784,6 @@
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_0bc5ca3e306db633b534ebcedaf20e20.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_91a2832af35c25c33b5551c8530ccf2f.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_a3a922cfc96b15c5bf73ca11ee08dce6.jpg",
-   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_acd57411d66b054e68419a4772fd6354.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_e182fff67b0185baf769ceadbe56ebbf.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_9a62e86d72a9cb3419d80e88fbf0c591.jpg",
    "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/7bd1f272c91047f4ab0b7a79818d97fc/photo_7b719899111669d09079348d33e5317d.jpg",
@@ -60798,7 +60791,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/1/da0898acf106db8676c0f813d01027dc/photo_deea8f4d241783944d28eb0a6e61bdbc.jpg"
   ],
   "vue_le": "2026-12-01",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -63140,6 +63133,110 @@
   "prix_baisse_le": ""
  },
  {
+  "id": "alliance-immobilier-5f882449b659",
+  "source": "alliance-immobilier",
+  "url": "https://www.allianceimmobilier.com/vente/15-exincourt/maison/41687-maison-individuelle-quartier-residentiel-recherche-beau-terrain",
+  "titre": "Maison 5pièce(s) 3chambre(s) 94,96 m² Exincourt (25400)",
+  "description": null,
+  "type_bien": "maison",
+  "prix": 155500,
+  "surface_m2": 94.96,
+  "terrain_m2": 630.0,
+  "pieces": 5,
+  "commune": "Audincourt",
+  "code_postal": "25400",
+  "departement": "25",
+  "region": "Bourgogne-Franche-Comté",
+  "agence": "Alliance Immobilier",
+  "agence_url": "https://allianceimmobilier.com",
+  "photo": "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+  "features": {
+   "cave": true,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": false,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": true,
+   "troglodyte": false,
+   "source": false,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": false,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "inconnu",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 47.479572,
+  "lon": 6.846659,
+  "altitude": 327.0,
+  "densite_hab_km2": 1603.4,
+  "dpe": null,
+  "risques": {
+   "nucleaire_km": 220.3,
+   "nucleaire_nom": "Cattenom"
+  },
+  "photos": [
+   "https://allgroupeimmo.staticlbi.com/600xauto/images/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/1600x1600/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/980xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/980x980/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/580xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/580x580/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_cf4b1345d85bc3b099bee924dd84ddf2_Inc_0.png",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_e4499923af5545380197e641b253f1e5.png",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_0a0509cfb1787ac086812e5433d5b1af_Inc_2.jpg",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_82fcd7079efe0a10e1ded9a089dbb582_Inc_3.jpg",
+   "https://allgroupeimmo.staticlbi.com/160xauto/images/biens/1/3a414a9d3b12b04c7836d30a154b634b/photo_6f58c66e69a0649321801f4471f50378_Inc_0.jpg",
+   "https://allgroupeimmo.staticlbi.com/original/images/agences/1_41c02106f699b952f3afa5ff66184a98.jpg",
+   "https://allgroupeimmo.staticlbi.com/original/images/biens/1/e985bdf735247a601bfa4a5b0e98f847/photo_85c141979fd29b37338f84dc50fe7cf6.jpg",
+   "https://allgroupeimmo.staticlbi.com/original/images/biens/1/310faecc5a45cd5651e87f5201050b26/photo_a69d865bd482583dac118a320b010130.jpg",
+   "https://allgroupeimmo.staticlbi.com/original/images/biens/4/76b17773216d9e632c9c9224223ba6cb/photo_70dc3b01d055b16d2327ef7accfd226c.jpg"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
   "id": "alliance-immobilier-607992ec2ea5",
   "source": "alliance-immobilier",
   "url": "https://www.allianceimmobilier.com/vente/36-delle/maison/40494-maison-6-7-pieces-delle-en-impasse-4-chambres-garage-sous-sol-certaines-photos-ont-ete-modifiees-a-l",
@@ -64061,6 +64158,8 @@
   "densite_hab_km2": 1011.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 220.7,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -64070,9 +64169,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 220.7,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/4/f1ced3d9f7c91e9a3f6bdddc9e91db71/photo_643996119086089922e188c1aa5b673a.jpg",
@@ -64152,7 +64249,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/2/08f692e97331640e83118432f58db99d/photo_e44ec2e4165d30a1573c2b8571c81553.jpg"
   ],
   "vue_le": "2026-11-19",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -64841,7 +64938,7 @@
   "region": "Bourgogne-Franche-Comté",
   "agence": "Alliance Immobilier",
   "agence_url": "https://allianceimmobilier.com",
-  "photo": "https://allgroupeimmo.staticlbi.com/1200xauto/images/biens/4/76b17773216d9e632c9c9224223ba6cb/photo_70dc3b01d055b16d2327ef7accfd226c.jpg",
+  "photo": "https://allgroupeimmo.staticlbi.com/1600xauto/images/biens/4/76b17773216d9e632c9c9224223ba6cb/photo_b466fd6dfd48b1f0ca61d360f9ed859a.jpg",
   "features": {
    "cave": true,
    "puits": false,
@@ -65235,10 +65332,12 @@
   "viager": 0,
   "lat": 47.487073,
   "lon": 6.920877,
-  "altitude": 455.0,
+  "altitude": 454.0,
   "densite_hab_km2": 1011.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 220.7,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -65248,9 +65347,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 220.7,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/4/b72cf31b23fc877c08108f398c51173d/photo_90683512fdaaef252d2e8c1d61e7207a.jpg",
@@ -65323,7 +65420,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/4/dee1fffcc391a80f4c24d540e9c6deda/photo_95b0b61fca3fd0ccd0c475667fab83cb.jpg"
   ],
   "vue_le": "2026-10-07",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 198000,
   "prix_baisse_le": "2026-12-20"
@@ -67661,6 +67758,8 @@
   "densite_hab_km2": 334.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 218.8,
+   "nucleaire_nom": "Bugey",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -67670,9 +67769,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 218.8,
-   "nucleaire_nom": "Bugey"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/1/6ea02a82dd35e829fcdd162cc2ffe62d/photo_2c9b0ff8f7c080b8cc971170e5a441ba.jpg",
@@ -67767,7 +67864,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/2/84f9bcba44cf8151716cdddf91287f83/photo_cb691124e541ac2f9b79cf5867d6d889.jpg"
   ],
   "vue_le": "2026-11-07",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -67820,10 +67917,12 @@
   "viager": 0,
   "lat": 47.479572,
   "lon": 6.846659,
-  "altitude": 327.0,
+  "altitude": 324.0,
   "densite_hab_km2": 1603.4,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 220.3,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -67833,9 +67932,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 220.3,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/1/2000468d5e4221fd22bc7dfc2a9dd108/photo_4adf25bcbb9c9d45791aaf9be3cab068.jpg",
@@ -67895,7 +67992,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/1/f9ef65d18d0ee35758cf15efb386e5a0/photo_783ec51214da09f60d3ee271e796f468.png"
   ],
   "vue_le": "2026-12-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -72702,10 +72799,12 @@
   "viager": 0,
   "lat": 47.487073,
   "lon": 6.920877,
-  "altitude": 455.0,
+  "altitude": 454.0,
   "densite_hab_km2": 1011.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 220.7,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -72715,9 +72814,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 220.7,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://allgroupeimmo.staticlbi.com/600xauto/images/1/94568af081224901d21a14c146d8840f/photo_0435122a819cc010e40536ba580c874e_Inc_0.png",
@@ -72805,7 +72902,7 @@
    "https://allgroupeimmo.staticlbi.com/original/images/biens/4/9f4487a18c8fd49384c32bc1b2f7f32e/photo_aef39e22d0accdea86ea83192509aa54.png"
   ],
   "vue_le": "2026-10-17",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 369500,
   "prix_baisse_le": "2026-12-05"
@@ -73990,6 +74087,8 @@
   "densite_hab_km2": 254.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 42.2,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -73999,9 +74098,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 42.2,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://angelot-immo.staticlbi.com/600xauto/images/1/d6c1e1730f833ad47568d4c99abe5240/photo_43abf5691e20c5a5e51b186d7b5fede0.jpg",
@@ -74023,7 +74120,7 @@
    "https://www.angelot-immo.fr/vente/8-veigne/maison/images/modules/home/2.jpg"
   ],
   "vue_le": "2026-09-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 262500,
   "prix_baisse_le": "2026-12-01"
@@ -74076,7 +74173,7 @@
   "viager": 0,
   "lat": 47.174042,
   "lon": 0.249889,
-  "altitude": 82.0,
+  "altitude": 79.0,
   "densite_hab_km2": 208.2,
   "dpe": "C",
   "risques": {
@@ -74111,7 +74208,7 @@
    "https://www.angelot-immo.fr/vente/127-st-benoit-la-foret/maison-de-village/images/modules/home/2.jpg"
   ],
   "vue_le": "2026-12-20",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -74512,7 +74609,7 @@
    "https://c.tile.openstreetmap.org/14/8419/5578.png"
   ],
   "vue_le": "2026-10-07",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -74576,7 +74673,7 @@
    "https://angledroit.immo/wp-content/uploads/2020/05/angledroit-immo-1.png"
   ],
   "vue_le": "2026-10-07",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -74723,6 +74820,8 @@
   "densite_hab_km2": null,
   "dpe": "A",
   "risques": {
+   "nucleaire_km": 39.5,
+   "nucleaire_nom": "Chooz",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -74732,9 +74831,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.5,
-   "nucleaire_nom": "Chooz"
+   "source": "georisques"
   },
   "photos": [
    "https://angledroit.immo/wp-content/uploads/2025/09/IMG20241128145622-scaled.jpg",
@@ -74742,8 +74839,8 @@
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150508-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110104805-592x444.jpg",
    "https://angledroit.immo/wp-content/uploads/2022/06/marker-ad.png",
-   "https://angledroit.immo/wp-content/uploads/2025/09/IMG20241128145633-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/09/IMG20241128145653-scaled.jpg",
+   "https://angledroit.immo/wp-content/uploads/2025/09/IMG20241128145633-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2020/05/angledroit-immo-1.png",
    "https://c.tile.openstreetmap.org/14/8413/5575.png",
    "https://a.tile.openstreetmap.org/14/8412/5574.png",
@@ -74759,7 +74856,7 @@
    "https://b.tile.openstreetmap.org/14/8415/5575.png"
   ],
   "vue_le": "2026-10-14",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -74922,6 +75019,7 @@
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135912-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135912-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135543-2048x1536.jpg",
+   "https://angledroit.immo/wp-content/uploads/2026/11/2IMG20261110135609-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135941-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135947-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135740-1536x2048.jpg",
@@ -74931,7 +75029,6 @@
    "https://angledroit.immo/wp-content/uploads/2026/11/2IMG20261110135716-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135658-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/IMG20261110135640-1536x2048.jpg",
-   "https://angledroit.immo/wp-content/uploads/2026/11/2IMG20261110135609-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2023/12/IMG_98522-592x444.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/05/Capture-decran-2026-05-26-111123-584x438.png",
    "https://angledroit.immo/wp-content/uploads/2022/06/marker-ad.png",
@@ -74950,7 +75047,7 @@
    "https://a.tile.openstreetmap.org/14/8425/5579.png"
   ],
   "vue_le": "2026-11-25",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -75298,7 +75395,7 @@
   "viager": 0,
   "lat": 49.700405,
   "lon": 4.94754,
-  "altitude": 163.0,
+  "altitude": 161.0,
   "densite_hab_km2": null,
   "dpe": "A",
   "risques": {
@@ -75341,7 +75438,7 @@
    "https://c.tile.openstreetmap.org/14/8419/5578.png"
   ],
   "vue_le": "2026-10-14",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -75501,6 +75598,8 @@
   "densite_hab_km2": null,
   "dpe": "A",
   "risques": {
+   "nucleaire_km": 88.6,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -75510,9 +75609,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 88.6,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://angledroit.immo/wp-content/uploads/2026/11/2-20260911_105044-scaled.jpg",
@@ -75538,7 +75635,7 @@
    "https://a.tile.openstreetmap.org/14/8376/5610.png"
   ],
   "vue_le": "2026-11-12",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -75876,6 +75973,8 @@
   "densite_hab_km2": null,
   "dpe": "A",
   "risques": {
+   "nucleaire_km": 39.5,
+   "nucleaire_nom": "Chooz",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 1,
@@ -75885,16 +75984,14 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 39.5,
-   "nucleaire_nom": "Chooz"
+   "source": "georisques"
   },
   "photos": [
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150508-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/2-20260911_105044-2048x1536.jpg",
+   "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150442-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150508-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150319-2048x1536.jpg",
-   "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150442-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150407-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150332-1536x2048.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150347-1536x2048.jpg",
@@ -75916,7 +76013,7 @@
    "https://b.tile.openstreetmap.org/14/8415/5575.png"
   ],
   "vue_le": "2026-12-14",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -76592,6 +76689,8 @@
   "densite_hab_km2": null,
   "dpe": "A",
   "risques": {
+   "nucleaire_km": 41.8,
+   "nucleaire_nom": "Chooz",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -76601,9 +76700,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 41.8,
-   "nucleaire_nom": "Chooz"
+   "source": "georisques"
   },
   "photos": [
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110104805-scaled.jpg",
@@ -76611,12 +76708,12 @@
    "https://angledroit.immo/wp-content/uploads/2026/12/IMG20261208150508-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2026/11/2-20260911_105044-2048x1536.jpg",
    "https://angledroit.immo/wp-content/uploads/2022/06/marker-ad.png",
+   "https://angledroit.immo/wp-content/uploads/2025/01/2IMG20250110105734-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110104840-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110105053-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110105236-1-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110105337-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2025/01/IMG20250110105540-scaled.jpg",
-   "https://angledroit.immo/wp-content/uploads/2025/01/2IMG20250110105734-scaled.jpg",
    "https://angledroit.immo/wp-content/uploads/2020/05/angledroit-immo-1.png",
    "https://c.tile.openstreetmap.org/14/8416/5575.png",
    "https://a.tile.openstreetmap.org/14/8416/5576.png",
@@ -76630,7 +76727,7 @@
    "https://c.tile.openstreetmap.org/14/8418/5576.png"
   ],
   "vue_le": "2026-11-25",
-  "revue_le": "2026-12-20",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -78273,7 +78370,7 @@
   "region": "Grand Est",
   "agence": "Arsenal Immobilier",
   "agence_url": "https://arsenal-immobilier.com",
-  "photo": "https://img.netty.immo/product/arsenal2/VM949/maison-mitoyenne-1-cote-4-pieces-batilly-54980-1773396608-VM949_6_original.jpg",
+  "photo": null,
   "features": {
    "cave": false,
    "puits": false,
@@ -78304,10 +78401,12 @@
   "viager": 0,
   "lat": 49.175442,
   "lon": 5.968073,
-  "altitude": 241.0,
+  "altitude": 240.0,
   "densite_hab_km2": 206.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 32.3,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 3,
@@ -78317,9 +78416,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 32.3,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://img.netty.immo/product/arsenal2/VM949/maison-mitoyenne-1-cote-4-pieces-batilly-54980-1773396608-VM949_6_original.jpg",
@@ -78329,7 +78426,7 @@
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.jpg"
   ],
   "vue_le": "2026-10-17",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -78386,6 +78483,8 @@
   "densite_hab_km2": 1026.4,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 29.1,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -78395,9 +78494,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 29.1,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://img.netty.immo/product/arsenal2/VM958/maison-individuelle-7-pieces-plesnois-57140-1788019861-VM958_14_original.jpg",
@@ -78407,7 +78504,7 @@
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.jpg"
   ],
   "vue_le": "2026-10-17",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 538000,
   "prix_baisse_le": "2026-10-31"
@@ -78464,6 +78561,8 @@
   "densite_hab_km2": 1026.4,
   "dpe": "B",
   "risques": {
+   "nucleaire_km": 29.1,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -78473,9 +78572,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 29.1,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://img.netty.immo/product/arsenal2/VM958/maison-individuelle-7-pieces-plesnois-57140-1788019861-VM958_14_original.jpg",
@@ -78485,11 +78582,16 @@
    "https://img.netty.immo/product/arsenal2/VM958/maison-individuelle-7-pieces-plesnois-57140-1788020262-VM958_21_original.jpg",
    "https://img.netty.immo/product/arsenal2/VM958/maison-individuelle-7-pieces-plesnois-57140-1788020110-VM958_19_original.jpg",
    "https://img.netty.immo/netty_media/website_gallery/indoor/shutterstock_73428649@2560.jpg",
+   "https://img.netty.immo/product/arsenal2/VM956/maison-individuelle-6-pieces-saulny-57140-1784724749-VM956_19_original.jpg",
+   "https://img.netty.immo/product/arsenal2/VM951/maison-6-pieces-pournoy-la-chetive-57420-VM951_23_original.jpg",
+   "https://img.netty.immo/product/arsenal2/VM955/maison-mitoyenne-1-cote-5-pieces-woippy-57140-1782143423-VM955_4_original.jpg",
+   "https://img.netty.immo/product/arsenal2/VM949/maison-mitoyenne-1-cote-4-pieces-batilly-54980-1773396608-VM949_6_original.jpg",
+   "https://img.netty.immo/product/arsenal2/VM942/maison-mitoyenne-1-cote-5-pieces-montigny-les-metz-57950-VM942_14_original.jpg",
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.webp",
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.jpg"
   ],
   "vue_le": "2026-10-15",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 538000,
   "prix_baisse_le": "2026-10-31"
@@ -78626,6 +78728,8 @@
   "densite_hab_km2": 156.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 63.4,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -78635,9 +78739,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 63.4,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33424618/x6a4ee08d0ea2a",
@@ -78649,7 +78751,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-08-04",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -78786,6 +78888,8 @@
   "densite_hab_km2": 156.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 63.4,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -78795,9 +78899,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 63.4,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33476859/x6a43b0740102c",
@@ -78809,7 +78911,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-08-04",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79046,6 +79148,8 @@
   "densite_hab_km2": 205.7,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 55.1,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -79055,9 +79159,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 55.1,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33273413/x6a7c366ea4bc4",
@@ -79069,7 +79171,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-08-04",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79126,6 +79228,8 @@
   "densite_hab_km2": 156.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 63.4,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -79135,9 +79239,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 63.4,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33822133/x6aa909df0c1cc",
@@ -79149,7 +79251,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-09-16",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79202,10 +79304,12 @@
   "viager": 0,
   "lat": 47.729533,
   "lon": 0.580468,
-  "altitude": 55.0,
+  "altitude": 56.0,
   "densite_hab_km2": 156.1,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 63.4,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -79215,9 +79319,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 63.4,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33728177/x6a98bb1227785",
@@ -79229,7 +79331,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-08-28",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79286,6 +79388,8 @@
   "densite_hab_km2": 171.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 54.8,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -79295,9 +79399,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 54.8,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33869227/x6ab51f4c6caba",
@@ -79309,7 +79411,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-09-24",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79771,10 +79873,12 @@
   "viager": 0,
   "lat": 49.405934,
   "lon": 2.844366,
-  "altitude": 64.0,
+  "altitude": 63.0,
   "densite_hab_km2": 767.7,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 110.6,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -79784,9 +79888,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 110.6,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/34349006/x6b1c3a8954753",
@@ -79798,7 +79900,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-12-14",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -79855,6 +79957,8 @@
   "densite_hab_km2": 257.2,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 105.2,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -79864,9 +79968,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 105.2,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/34358548/x6b1fb079ec213",
@@ -79878,7 +79980,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-12-18",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -80011,10 +80113,12 @@
   "viager": 0,
   "lat": 49.400877,
   "lon": 2.981528,
-  "altitude": 46.0,
+  "altitude": 43.0,
   "densite_hab_km2": 187.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 106.0,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 3,
@@ -80024,9 +80128,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.0,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/34075330/x6ae24689e70cc",
@@ -80038,7 +80140,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-10-17",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -80095,6 +80197,8 @@
   "densite_hab_km2": 767.7,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 110.6,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": null,
@@ -80104,9 +80208,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 110.6,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/34130749/x6aeb80f925911",
@@ -80118,7 +80220,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-10-29",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -80415,6 +80517,8 @@
   "densite_hab_km2": 187.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 106.0,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 3,
@@ -80424,9 +80528,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 106.0,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/34271785/x6b087403007c0",
@@ -80438,7 +80540,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-11-28",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -80491,7 +80593,7 @@
   "viager": 0,
   "lat": 49.405934,
   "lon": 2.844366,
-  "altitude": 64.0,
+  "altitude": 63.0,
   "densite_hab_km2": 767.7,
   "dpe": null,
   "risques": {
@@ -80518,7 +80620,7 @@
    "https://compiegne.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-10-21",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -81152,6 +81254,8 @@
   "densite_hab_km2": 171.3,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 54.8,
+   "nucleaire_nom": "Saint-Laurent-des-Eaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -81161,9 +81265,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 54.8,
-   "nucleaire_nom": "Saint-Laurent-des-Eaux"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33335583/x6ab7c22b12891",
@@ -81190,7 +81292,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-08-04",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -81243,10 +81345,12 @@
   "viager": 0,
   "lat": 47.873181,
   "lon": 0.451987,
-  "altitude": 130.0,
+  "altitude": 129.0,
   "densite_hab_km2": 71.0,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 74.5,
+   "nucleaire_nom": "Chinon",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 2,
@@ -81256,9 +81360,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 74.5,
-   "nucleaire_nom": "Chinon"
+   "source": "georisques"
   },
   "photos": [
    "https://media.studio-net.fr/biens/33822024/x6aa8fb88288c1",
@@ -81270,7 +81372,7 @@
    "https://adfoncier.arthurimmo.com/assets/2025/soyez-le-premier-informe2.png"
   ],
   "vue_le": "2026-09-16",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -900228,8 +900330,8 @@
   "titre": "BIENS EN VENTE | .la petite agence | Immobilier Caen",
   "description": null,
   "type_bien": "maison",
-  "prix": 49990,
-  "surface_m2": 133.5,
+  "prix": 669900,
+  "surface_m2": 260.0,
   "terrain_m2": null,
   "pieces": null,
   "commune": null,
@@ -900253,7 +900355,7 @@
    "atelier": true,
    "troglodyte": false,
    "source": false,
-   "prairie": true,
+   "prairie": false,
    "poulailler": false,
    "vigne": false,
    "ruches": false,
@@ -900278,10 +900380,10 @@
    "https://www.lapetiteagencecaen.com/quality_auto/maison-mezidon.jpg"
   ],
   "vue_le": "2026-10-11",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
-  "prix_precedent": 278200,
-  "prix_baisse_le": "2026-12-23"
+  "prix_precedent": null,
+  "prix_baisse_le": ""
  },
  {
   "id": "la-petite-agence-3ba5d5e4ccdc",
@@ -900359,7 +900461,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-mitoyenne-avec-garage/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-08-19",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 283500,
   "prix_baisse_le": "2026-12-12"
@@ -900679,10 +900781,12 @@
   "viager": 0,
   "lat": 48.243318,
   "lon": 4.56728,
-  "altitude": 234.0,
+  "altitude": 238.0,
   "densite_hab_km2": 8.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 83.2,
+   "nucleaire_nom": "Nogent-sur-Seine",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": 2,
@@ -900692,9 +900796,7 @@
    "seveso_km": null,
    "icpe_commune": false,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 83.2,
-   "nucleaire_nom": "Nogent-sur-Seine"
+   "source": "georisques"
   },
   "photos": [
    "https://static.wixstatic.com/media/63cc49_67aa3b68afee461a853f574a5b626aa9~mv2.jpg/v1/fill/w_2000,h_1493,al_c,q_90/maison-en-pierre.jpg",
@@ -900720,7 +900822,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-des-ann%C3%A9es-30/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-10-20",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 241500,
   "prix_baisse_le": "2026-11-20"
@@ -900889,7 +900991,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-garage/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-12-12",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 289800,
   "prix_baisse_le": "2026-12-17"
@@ -901722,7 +901824,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-avec-piscine-et-sous-sol/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-12-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -902049,7 +902151,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-ancienne-avec-garage/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-11-26",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 315000,
   "prix_baisse_le": "2026-12-17"
@@ -902410,7 +902512,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-sur-grand-terrain-avec-sous-sol/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-12-23",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -909131,7 +909233,7 @@
    "https://www.lapetiteagencecaen.com/biens-a-la-vente/maison-de-plain-pied/quality_auto/mascotte-avec-calculatrice.webp"
   ],
   "vue_le": "2026-08-06",
-  "revue_le": "2026-12-23",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 289000,
   "prix_baisse_le": "2026-10-11"
@@ -1653211,6 +1653313,8 @@
   "densite_hab_km2": 2114.3,
   "dpe": "G",
   "risques": {
+   "nucleaire_km": 26.9,
+   "nucleaire_nom": "Civaux",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1653220,15 +1653324,13 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 26.9,
-   "nucleaire_nom": "Civaux"
+   "source": "georisques"
   },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_37e56692d1e3a70542f0ec1a192a1cec.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/02/photo_978c7fbaadb47db5ac21df791b5bd4e2-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_05f8ecd1cbf98becec862259a87a3215-768x542.png",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_8635039eed39abd7d424bf7b2f5194bc-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/12/photo_900b9dc35f29ede5de92a38e3ca20015-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/11/photo_2d46cd905f2fcb176f127030c2a903b7-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_57a5efcacaf08d38dd9c3408e5dc0809.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_9772c64d9528b920fa1710db6174c90b.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_60da6782c659baf88923b73c819f7515.jpg",
@@ -1653240,7 +1653342,7 @@
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-12-22",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1653297,6 +1653399,8 @@
   "densite_hab_km2": 510.7,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 85.3,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1653306,15 +1653410,13 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 85.3,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2026/07/photo_fd86cca54d3de7838a7252cb4b936cbd.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/11/photo_38e50334aec622dd535a71c9d7479a82-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/02/photo_dd5f8e0e4622031a21da84b25e7933d2-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_95627c6b6dfd914cb8a1b168a069c17d-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_0f7c83e2740922345a01e732cf6974e5_Inc_0-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/10/photo_30e579b4c6c695bc827784ffaf39ccd3-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/11/photo_37a05dc114209a1457c42c66d7d0be88-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/07/photo_2d08c0e11c9a4fe34479b720f77a34fc.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/07/photo_796afef41ea74f3ae7cbca72051c0e24.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/07/photo_fdfa9f6ac442464a683823e42d5a7c9d.jpg",
@@ -1653326,7 +1653428,7 @@
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-11-08",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1653342,10 +1653444,10 @@
   "surface_m2": 160.0,
   "terrain_m2": 400.0,
   "pieces": 6,
-  "commune": null,
-  "code_postal": "65000",
-  "departement": "65",
-  "region": null,
+  "commune": "Toul",
+  "code_postal": "54200",
+  "departement": "54",
+  "region": "Grand Est",
   "agence": "Toul’immo",
   "agence_url": "https://toul-immo.fr",
   "photo": "https://toul-immo.fr/wp-content/uploads/2026/12/photo_86c3fe6e7a2dbdf3559cf2e7cb15c3f3.jpg",
@@ -1653377,17 +1653479,20 @@
   "vendu": false,
   "plusieurs_biens": false,
   "viager": 0,
-  "lat": null,
-  "lon": null,
-  "altitude": null,
-  "densite_hab_km2": null,
+  "lat": 48.678031,
+  "lon": 5.900596,
+  "altitude": 206.0,
+  "densite_hab_km2": 510.7,
   "dpe": "C",
-  "risques": {},
+  "risques": {
+   "nucleaire_km": 85.3,
+   "nucleaire_nom": "Cattenom"
+  },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_86c3fe6e7a2dbdf3559cf2e7cb15c3f3.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_4ab6d1996509b7df7e66089040c0219f-768x542.png",
-   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6f5e54ba3374c2afeb9f9f62af4e8a55-768x541.png",
-   "https://toul-immo.fr/wp-content/uploads/2026/07/photo_6c661b92563c20ed3cde688d78861316-768x541.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/03/photo_768e4178925446c5bf7ab10ab6493bc6-768x541.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_679ac444f31a0bd5d21868e8319b6a51-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/10/photo_f6a1aebdb4dc3cfafbc82b869c4d2e0b-768x541.png",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_33012e56b75845e0d5377991140981a8.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_9f4f3801f634da946fa6a7e10147f643.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_0a941b3a76af67afe519d87a12485248.jpg",
@@ -1653399,7 +1653504,7 @@
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-12-22",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1654566,6 +1654671,8 @@
   "densite_hab_km2": 510.7,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 85.3,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1654575,15 +1654682,13 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 85.3,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2026/11/photo_38e50334aec622dd535a71c9d7479a82.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_05f8ecd1cbf98becec862259a87a3215-768x542.png",
-   "https://toul-immo.fr/wp-content/uploads/2026/07/photo_d44e80b3f4910e30e5ea83c8fb3df1ad-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_4ab6d1996509b7df7e66089040c0219f-768x542.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/02/photo_dd5f8e0e4622031a21da84b25e7933d2-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/02/photo_e0e2352b2180fc323edeac536713cfbb-768x512.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_6ea7705a06d7daa31dcd4a7ea09a5541-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/10/photo_c289e374e3b0c380b5953c9df276f0b3.png",
    "https://toul-immo.fr/wp-content/uploads/2026/10/photo_3b2ce17944b0bcd5cbab4a234af38f8a.png",
    "https://toul-immo.fr/wp-content/uploads/2026/10/photo_96cddd1a66ecb7fb23121629435ef59e.png",
@@ -1654594,7 +1654699,7 @@
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-10-24",
-  "revue_le": "2026-12-16",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1655357,6 +1655462,83 @@
   "prix_baisse_le": ""
  },
  {
+  "id": "toul-immo-b2c18ebe344a",
+  "source": "toul-immo",
+  "url": "https://toul-immo.fr/nos-biens/maison-ecrouves-4-pieces-90-m2/",
+  "titre": "Maison Ecrouves 4 pièces 90 m2 | Toul Immo",
+  "description": null,
+  "type_bien": "maison",
+  "prix": null,
+  "surface_m2": 90.0,
+  "terrain_m2": 1095.0,
+  "pieces": 4,
+  "commune": "Beauvais",
+  "code_postal": "60000",
+  "departement": "60",
+  "region": "Hauts-de-France",
+  "agence": "Toul’immo",
+  "agence_url": "https://toul-immo.fr",
+  "photo": "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6f5e54ba3374c2afeb9f9f62af4e8a55-1024x722.png",
+  "features": {
+   "cave": false,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": false,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": true,
+   "troglodyte": false,
+   "source": true,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": false,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "sans_travaux",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 49.439313,
+  "lon": 2.087881,
+  "altitude": 95.0,
+  "densite_hab_km2": 1686.5,
+  "dpe": "D",
+  "risques": {
+   "nucleaire_km": 86.8,
+   "nucleaire_nom": "Penly"
+  },
+  "photos": [
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6f5e54ba3374c2afeb9f9f62af4e8a55-1024x722.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/04/photo_cf7f22d3283ecb2f69d6868467a2c6c1-768x541.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/07/photo_d44e80b3f4910e30e5ea83c8fb3df1ad-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_afdc14ff90cf2995d4f600c1dcbf58df-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6f5e54ba3374c2afeb9f9f62af4e8a55.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_2f4589c74fa01a4e29deda584a1857b2.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_0d92656d63d17cdf32a99db75aae5fdd.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_af50373a2e6fd7996936c0424ec97ea3.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_46940021a32696695e2b6e9622f52ddd.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_efa75e558c72a99f15ae903dd1ac7462.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_f4fddb489ea957937ce5d2438c0debb3.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_51650eb741ce4fe429e27d9f6c544b79.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_e50add15e96d07947c91475768db5701.png",
+   "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
   "id": "toul-immo-b374a8e153c2",
   "source": "toul-immo",
   "url": "https://toul-immo.fr/nos-biens/maison-domgermain-5-pieces-135m2/",
@@ -1655835,6 +1656017,8 @@
   "densite_hab_km2": 2707.2,
   "dpe": "E",
   "risques": {
+   "nucleaire_km": 77.8,
+   "nucleaire_nom": "Penly",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 1,
@@ -1655844,16 +1656028,12 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 77.8,
-   "nucleaire_nom": "Penly"
+   "source": "georisques"
   },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2023/10/home-toul-immo.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/03/photo_768e4178925446c5bf7ab10ab6493bc6-768x541.png",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_f30634336de648b4ac86131e02f7c6a4-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/02/photo_dd5f8e0e4622031a21da84b25e7933d2-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6f5e54ba3374c2afeb9f9f62af4e8a55-768x541.png",
    "https://toul-immo.fr/wp-content/uploads/2026/06/photo_c6b906a0d880ca4368ca6258172595df-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/07/photo_6c661b92563c20ed3cde688d78861316-768x541.png",
    "https://toul-immo.fr/wp-content/uploads/2026/06/photo_d4a80481a440eeb7dda173e80827dea9-768x541.jpg",
@@ -1655880,11 +1656060,13 @@
    "https://toul-immo.fr/wp-content/uploads/2026/11/photo_4a9a93711d11ab5ef05d74a44b732b63-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_04d59fc615c992befba1e8863ea578a8-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_b1cf0d68746b638b912d984c312524e6-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_6eb567a0942f8631c1188dcba48c824f-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/09/photo_3e55c272b03dff8ff8e2696667a52cf3-768x541.jpg",
    "https://toul-immo.fr/wp-content/uploads/2023/10/TI-nosbiens-1.webp",
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-10-07",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1655984,12 +1656166,12 @@
   "type_bien": "maison",
   "prix": null,
   "surface_m2": 111.0,
-  "terrain_m2": null,
+  "terrain_m2": 3300.0,
   "pieces": 5,
-  "commune": "Toul",
-  "code_postal": "54200",
-  "departement": "54",
-  "region": "Grand Est",
+  "commune": "Amiens",
+  "code_postal": "80000",
+  "departement": "80",
+  "region": "Hauts-de-France",
   "agence": "Toul’immo",
   "agence_url": "https://toul-immo.fr",
   "photo": "https://toul-immo.fr/wp-content/uploads/2026/12/photo_177045620964cb501605429af31821e3.jpg",
@@ -1656021,12 +1656203,14 @@
   "vendu": false,
   "plusieurs_biens": false,
   "viager": 0,
-  "lat": 48.678031,
-  "lon": 5.900596,
-  "altitude": 202.0,
-  "densite_hab_km2": 510.7,
+  "lat": 49.903041,
+  "lon": 2.292605,
+  "altitude": 37.0,
+  "densite_hab_km2": 2707.2,
   "dpe": "E",
   "risques": {
+   "nucleaire_km": 85.3,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1656036,15 +1656220,13 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 85.3,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_177045620964cb501605429af31821e3.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/10/photo_e450cf40b5eb94049188b95f49d2c3ef-768x541.png",
-   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_c6b906a0d880ca4368ca6258172595df-768x541.jpg",
-   "https://toul-immo.fr/wp-content/uploads/2026/07/photo_d44e80b3f4910e30e5ea83c8fb3df1ad-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/07/photo_fd86cca54d3de7838a7252cb4b936cbd-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2025/11/photo_4f06fbd1e2b324de4b9fbdde9a48853a-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/08/photo_099c3d7ae5929e3b1a3be9fcac8562ed-768x512.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_d8e1ea227e39848ae9c6d1219db986b1.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_3aabfbfebbfbdfe957621c34027ed3f1.jpg",
    "https://toul-immo.fr/wp-content/uploads/2026/12/photo_c150c6a45955d1d08185af49a7e048e8.jpg",
@@ -1656056,7 +1656238,7 @@
    "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
   ],
   "vue_le": "2026-12-22",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1656839,6 +1657021,493 @@
   "prix_baisse_le": ""
  },
  {
+  "id": "toul-immo-fdaa7bd910b1",
+  "source": "toul-immo",
+  "url": "https://toul-immo.fr/nos-biens/maison-ecrouves-5-pieces-110-m2/",
+  "titre": "Maison Ecrouves 5 pièces 110 m2 | Toul Immo",
+  "description": null,
+  "type_bien": "maison",
+  "prix": null,
+  "surface_m2": 110.0,
+  "terrain_m2": 603.0,
+  "pieces": 5,
+  "commune": "Albi",
+  "code_postal": "81000",
+  "departement": "81",
+  "region": null,
+  "agence": "Toul’immo",
+  "agence_url": "https://toul-immo.fr",
+  "photo": "https://toul-immo.fr/wp-content/uploads/2026/06/photo_f30634336de648b4ac86131e02f7c6a4.jpg",
+  "features": {
+   "cave": true,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": false,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": true,
+   "troglodyte": false,
+   "source": true,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": false,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "inconnu",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 43.930374,
+  "lon": 2.136314,
+  "altitude": 152.0,
+  "densite_hab_km2": 1140.9,
+  "dpe": "D",
+  "risques": {
+   "nucleaire_km": 105.1,
+   "nucleaire_nom": "Golfech"
+  },
+  "photos": [
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_f30634336de648b4ac86131e02f7c6a4.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/11/photo_2d46cd905f2fcb176f127030c2a903b7-768x541.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/03/photo_d3723751a68a915fd54271f80d7620f5-768x541.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/10/photo_3fd357e818b9dd5ac7fff21f9f4bd716-768x541.png",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_41b0d830fcc5bd72b131e95ff6b8cd8c.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_86710ab88e37567195004d1f2e3c4bfd.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_74dc265451d4f77dc975961ead34b63f.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_dbb440b7eb4011ea2d795b75e2c83a39.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_58232b987466048b9d4fd161bd80ee8b.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_16a07b99c9bb176cd56c7e636b4ccfb1.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_6a4e359a8bc4f78144b7884ac1c11cbe.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2026/06/photo_23d106fe2e55944664e1ebd680853dd9.jpg",
+   "https://toul-immo.fr/wp-content/uploads/2023/09/ville-ligne.webp"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
+  "id": "transacom-1a4f230f095a",
+  "source": "transacom",
+  "url": "https://www.transacom.com/vente/1-tours/maison/67-maison",
+  "titre": "Maison",
+  "description": null,
+  "type_bien": "maison",
+  "prix": 547000,
+  "surface_m2": 173.0,
+  "terrain_m2": 160.0,
+  "pieces": 5,
+  "commune": "Tours",
+  "code_postal": "37000",
+  "departement": "37",
+  "region": "Centre-Val de Loire",
+  "agence": "Transacom",
+  "agence_url": "https://transacom.com",
+  "photo": "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+  "features": {
+   "cave": true,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": true,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": true,
+   "troglodyte": false,
+   "source": false,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": false,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "inconnu",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 47.395476,
+  "lon": 0.695848,
+  "altitude": 59.0,
+  "densite_hab_km2": 4172.8,
+  "dpe": null,
+  "risques": {
+   "nucleaire_km": 43.7,
+   "nucleaire_nom": "Chinon"
+  },
+  "photos": [
+   "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_69e5512277246f7ecce4678aef45ccd3.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5af3fdd80ce529f2370c3863a80a2418.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_dc903afd0472563de3e6f0564ecae238.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_caf3ab6887472274e79e87e15ffa76d6.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9cf29faffd96025800f1eab914533536.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_5cf9ce17b9013012f34d58632fb2457e.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_e1993daaa161bfdc9491eddd4b9e724f.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_9e5609e448c45d2b73c90fa7a9a9ac2f.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_bbe7962138723d922b8bbee6bc6e77eb.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_2d59f1456ab64e182eaffc403dd67cd5.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_95932c2a22e13efd65c5378b1ca73f60.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_28ece80ceea82aa23c019bd2ed19189d.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_0fff978b8cb1f63178a63c8916b4fa18.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/b0e5b1323db1139aed8083c4707cc257/photo_import_b7a807c1f99d300cc79ed306b3879765.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/babae12a2295f2afca17508b6fe1801a/photo_import_873853025f5fb0fd93e3de24e952dc5f.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/8fc2e7ded4b553ef940a98305d16cca4/photo_import_d20d6be0ea9dac5b492628e770d5ddc1.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/3f2dae36b1e3242910b708e116ae5c3a/photo_import_637a4a4769689276e9ce6bd65ba77644.jpg"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
+  "id": "transacom-ba463a647535",
+  "source": "transacom",
+  "url": "https://www.transacom.com/vente/1-tours/maison/29-maison",
+  "titre": "Maison",
+  "description": null,
+  "type_bien": "maison",
+  "prix": 315000,
+  "surface_m2": 90.0,
+  "terrain_m2": null,
+  "pieces": 4,
+  "commune": "Tours",
+  "code_postal": "37000",
+  "departement": "37",
+  "region": "Centre-Val de Loire",
+  "agence": "Transacom",
+  "agence_url": "https://transacom.com",
+  "photo": "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+  "features": {
+   "cave": true,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": true,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": false,
+   "troglodyte": false,
+   "source": false,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": false,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "inconnu",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 47.395476,
+  "lon": 0.695848,
+  "altitude": 57.0,
+  "densite_hab_km2": 4172.8,
+  "dpe": null,
+  "risques": {
+   "nucleaire_km": 43.7,
+   "nucleaire_nom": "Chinon"
+  },
+  "photos": [
+   "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_b9d548b9909baea882edada4068cb70e.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_6460694d529b5e1d8a60c56f3c10c782.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_1a8524d591c6a441e0cf366fdb7f2232.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_54b76ee3680313280057b66a16dd2b4b.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4e47dd0f6dbac9e054d8d7524966f972.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_4b6af5fedbe1d8c319761850111bdfbe.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/d224f37961a9813788260b451dabe219/photo_import_3ab1f4b048b68f2bad465fb426e56d11.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/94e48c8a38cb47717bade331818e6525/photo_import_f6b3c8bba5c48e2bee0a8e02954451dc.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/f8c33a6228ef8aba051b0442cd7046f3/photo_import_165bd35443dfad1bc2aa7b761f4ef603.jpg"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
+  "id": "transacom-f23f91dbf5f0",
+  "source": "transacom",
+  "url": "https://www.transacom.com/vente/3-joue-les-tours/maison/32-maison",
+  "titre": "Maison",
+  "description": null,
+  "type_bien": "maison",
+  "prix": 380000,
+  "surface_m2": 140.0,
+  "terrain_m2": 800.0,
+  "pieces": 7,
+  "commune": "Tours",
+  "code_postal": "37000",
+  "departement": "37",
+  "region": "Centre-Val de Loire",
+  "agence": "Transacom",
+  "agence_url": "https://transacom.com",
+  "photo": "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+  "features": {
+   "cave": true,
+   "puits": false,
+   "eau_proximite": false,
+   "recuperation_pluie": false,
+   "bois": true,
+   "poele_de_masse": false,
+   "solaire": false,
+   "verger_potager": false,
+   "serre": false,
+   "grange_dependance": false,
+   "atelier": false,
+   "troglodyte": false,
+   "source": false,
+   "prairie": false,
+   "poulailler": false,
+   "vigne": true,
+   "ruches": false,
+   "pierre": false,
+   "pompe_chaleur": false,
+   "assainissement": false,
+   "isolement": false,
+   "autonomie": false
+  },
+  "etat_declare": "inconnu",
+  "vendu": false,
+  "plusieurs_biens": false,
+  "viager": 0,
+  "lat": 47.395476,
+  "lon": 0.695848,
+  "altitude": 57.0,
+  "densite_hab_km2": 4172.8,
+  "dpe": null,
+  "risques": {
+   "nucleaire_km": 43.7,
+   "nucleaire_nom": "Chinon"
+  },
+  "photos": [
+   "https://transacomrefonte.staticlbi.com/1200xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/1600xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/980xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/980x980/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/580xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/580x580/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/160xauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_3f7dbc5b2fad83c711dc883a99232077.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_10f6aa13706f8626a09842c8b30cac5b.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_d28949c32dabcfe03ed1e5c65d8e5689.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_0ca7edba616549eecc5bada0e2038e84.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_ee236bc1f6e9e619035947d0b3aa78c5.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_dc8f61e8b3eeff11d9f2c6560b7efdef.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_f4a63ecac250991b4456d745e3e298e1.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_b6e754a1ffd806fb72b484187ce1f264.jpg",
+   "https://transacomrefonte.staticlbi.com/autoxauto/images/biens/1/cf4d93bbe9d9f297abf77a3229c5c61c/photo_import_8cea4db737bd03fe4f988cbc0bc3b5d6.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/d4a2eaa3e8b99f13281e1028c629cb06/photo_import_edbb892af2048d124165d7f99f299be9.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/9a38222e0b41a7de2db370ca06f15bad/photo_import_389ce0ccf994ecc4b9526ba7b03fe1cc.jpg",
+   "https://transacomrefonte.staticlbi.com/original/images/biens/1/f8c33a6228ef8aba051b0442cd7046f3/photo_import_165bd35443dfad1bc2aa7b761f4ef603.jpg"
+  ],
+  "vue_le": "2026-12-25",
+  "revue_le": "2026-12-25",
+  "absences": 0,
+  "prix_precedent": null,
+  "prix_baisse_le": ""
+ },
+ {
   "id": "triplex-040ebc1d8e3b",
   "source": "triplex",
   "url": "https://tripleximmobilier.fr/property/vaste-4-pieces-avec-jardin-sexey-les-bois/",
@@ -1656943,16 +1657612,18 @@
    "isolement": false,
    "autonomie": false
   },
-  "etat_declare": "sans_travaux",
+  "etat_declare": "inconnu",
   "vendu": false,
   "plusieurs_biens": false,
   "viager": 0,
   "lat": 48.692514,
   "lon": 6.181658,
-  "altitude": 206.0,
+  "altitude": 213.0,
   "densite_hab_km2": null,
   "dpe": "F",
   "risques": {
+   "nucleaire_km": 80.5,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1656962,9 +1657633,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 80.5,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
@@ -1656976,17 +1657645,16 @@
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-004_1797347779.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-005_1797347781.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-006_1797347782.jpg",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H6623-001_1798071395.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H4602B-002_1797923785.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H1324B-001_1797923780.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y20030-MADRID31-001_1797534991.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-8004-001_1785532572.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-EP17167-001_1792055802.jpg",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-16934-001_1797534998.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png",
    "https://c.tile.openstreetmap.org/14/8473/5647.png",
    "https://tripleximmobilier.fr/wp-content/themes/houzez/img/map/pin-single-family.png"
   ],
   "vue_le": "2026-09-05",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 132000,
   "prix_baisse_le": "2026-12-16"
@@ -1657501,10 +1658169,10 @@
   "titre": "Page Not Found - Triplex immobilier",
   "description": null,
   "type_bien": "maison",
-  "prix": 130000,
+  "prix": 353000,
   "surface_m2": 47.05,
   "terrain_m2": null,
-  "pieces": 3,
+  "pieces": 4,
   "commune": null,
   "code_postal": null,
   "departement": null,
@@ -1657547,14 +1658215,15 @@
   "dpe": null,
   "risques": {},
   "photos": [
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-EP14023-008_1785525393.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png"
   ],
   "vue_le": "2026-10-21",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
-  "prix_precedent": 132000,
-  "prix_baisse_le": "2026-12-16"
+  "prix_precedent": null,
+  "prix_baisse_le": ""
  },
  {
   "id": "triplex-5a2a56ec4f21",
@@ -1657563,10 +1658232,10 @@
   "titre": "Page Not Found - Triplex immobilier",
   "description": null,
   "type_bien": "maison",
-  "prix": 130000,
+  "prix": 353000,
   "surface_m2": 47.05,
   "terrain_m2": null,
-  "pieces": 3,
+  "pieces": 4,
   "commune": null,
   "code_postal": null,
   "departement": null,
@@ -1657609,14 +1658278,15 @@
   "dpe": null,
   "risques": {},
   "photos": [
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-EP14023-008_1785525393.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png"
   ],
   "vue_le": "2026-10-21",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
-  "prix_precedent": 132000,
-  "prix_baisse_le": "2026-12-16"
+  "prix_precedent": null,
+  "prix_baisse_le": ""
  },
  {
   "id": "triplex-60af6c47d9c4",
@@ -1657728,10 +1658398,12 @@
   "viager": 0,
   "lat": 48.680295,
   "lon": 6.195368,
-  "altitude": 208.0,
+  "altitude": 205.0,
   "densite_hab_km2": null,
   "dpe": "D",
   "risques": {
+   "nucleaire_km": 81.8,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1657741,9 +1658413,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 81.8,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-17584-001_1791396975.png",
@@ -1657753,17 +1658423,16 @@
    "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-17584-002_1791396982.png",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-17584-004_1791396992.png",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-17584-005_1791397000.png",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H6623-001_1798071395.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H4602B-002_1797923785.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/54Y06850-H1324B-001_1797923780.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y20030-MADRID31-001_1797534991.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/08/68Y13539-10030-001_1785543390.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-7956-001_1791314174.jpg",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-16934-001_1797534998.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png",
    "https://a.tile.openstreetmap.org/14/8473/5648.png",
    "https://tripleximmobilier.fr/wp-content/themes/houzez/img/map/pin-single-family.png"
   ],
   "vue_le": "2026-08-09",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1657971,10 +1658640,12 @@
   "viager": 0,
   "lat": 48.687448,
   "lon": 6.180246,
-  "altitude": 216.0,
+  "altitude": 218.0,
   "densite_hab_km2": null,
   "dpe": null,
   "risques": {
+   "nucleaire_km": 81.1,
+   "nucleaire_nom": "Cattenom",
    "inondation_commune": true,
    "argile_commune": true,
    "argile": 2,
@@ -1657984,9 +1658655,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 81.1,
-   "nucleaire_nom": "Cattenom"
+   "source": "georisques"
   },
   "photos": [
    "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-15821-001_1785528967.jpg",
@@ -1658001,7 +1658670,7 @@
    "https://tripleximmobilier.fr/wp-content/themes/houzez/img/map/pin-single-family.png"
   ],
   "vue_le": "2026-09-24",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
@@ -1658060,12 +1658729,11 @@
   "risques": {},
   "photos": [
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-8004-001_1785532572.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/10/68Y13539-EP17167-001_1792055802.jpg",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-16934-001_1797534998.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png"
   ],
   "vue_le": "2026-09-24",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 132000,
   "prix_baisse_le": "2026-12-16"
@@ -1658214,7 +1658882,7 @@
    "isolement": false,
    "autonomie": false
   },
-  "etat_declare": "inconnu",
+  "etat_declare": "sans_travaux",
   "vendu": false,
   "plusieurs_biens": false,
   "viager": 0,
@@ -1658226,11 +1658894,11 @@
   "risques": {},
   "photos": [
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
-   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-8004-001_1785532572.jpg",
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-16934-001_1797534998.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png"
   ],
   "vue_le": "2026-09-24",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 132000,
   "prix_baisse_le": "2026-12-16"
@@ -1658252,7 +1658920,7 @@
   "region": null,
   "agence": "Triplex",
   "agence_url": "https://tripleximmobilier.fr",
-  "photo": "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-16934-001_1797534998.jpg",
+  "photo": "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y20030-MADRID31-001_1797534991.jpg",
   "features": {
    "cave": false,
    "puits": false,
@@ -1658574,10 +1659242,10 @@
   "titre": "Page Not Found - Triplex immobilier",
   "description": null,
   "type_bien": "maison",
-  "prix": 130000,
+  "prix": 353000,
   "surface_m2": 47.05,
   "terrain_m2": null,
-  "pieces": 3,
+  "pieces": 4,
   "commune": null,
   "code_postal": null,
   "departement": null,
@@ -1658620,14 +1659288,15 @@
   "dpe": null,
   "risques": {},
   "photos": [
+   "https://tripleximmobilier.fr/wp-content/uploads/2026/07/68Y13539-EP14023-008_1785525393.jpg",
    "https://tripleximmobilier.fr/wp-content/uploads/2026/12/68Y13539-EP17033-001_1797347775.jpg",
    "https://triplex.immo/wp-content/uploads/2022/01/AdobeStock_411898554-removebg-preview.png"
   ],
   "vue_le": "2026-11-23",
-  "revue_le": "2026-12-16",
+  "revue_le": "2026-12-25",
   "absences": 0,
-  "prix_precedent": 132000,
-  "prix_baisse_le": "2026-12-16"
+  "prix_precedent": null,
+  "prix_baisse_le": ""
  },
  {
   "id": "ulyssimmo-00b3463b6c3f",
@@ -1659011,6 +1659680,8 @@
   "densite_hab_km2": 470.3,
   "dpe": "F",
   "risques": {
+   "nucleaire_km": 104.1,
+   "nucleaire_nom": "Penly",
    "inondation_commune": false,
    "argile_commune": true,
    "argile": null,
@@ -1659020,9 +1659691,7 @@
    "seveso_km": null,
    "icpe_commune": true,
    "portee": "commune",
-   "source": "georisques",
-   "nucleaire_km": 104.1,
-   "nucleaire_nom": "Penly"
+   "source": "georisques"
   },
   "photos": [
    "https://img.netty.immo/productcw/ulyss2/2/VM3446/maison-ancienne-7-pieces-davenescourt-80500-1790353227-VM3446_4_original.jpg",
@@ -1659036,7 +1659705,7 @@
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.jpg"
   ],
   "vue_le": "2026-10-24",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": 150900,
   "prix_baisse_le": "2026-11-30"
@@ -1659449,7 +1660118,7 @@
    "https://img.netty.immo/netty_media/website_gallery/interieurs/chambre/58vc4tglrol0@2560x2560.jpg"
   ],
   "vue_le": "2026-12-05",
-  "revue_le": "2026-12-22",
+  "revue_le": "2026-12-25",
   "absences": 0,
   "prix_precedent": null,
   "prix_baisse_le": ""
