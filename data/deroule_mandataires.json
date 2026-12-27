@@ -29,26 +29,26 @@
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.1,
+  "seconde": 2.3,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 2.5,
+  "seconde": 2.9,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 3.3,
+  "seconde": 3.4,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 3.3,
+  "seconde": 3.4,
   "reseau": "capifrance",
   "departements": 0
  },
@@ -56,8 +56,8 @@
   "etape": "catalogue_relu",
   "seconde": 3.9,
   "reseau": "capifrance",
-  "connues": 20377,
-  "ecartees": 2116
+  "connues": 20502,
+  "ecartees": 2192
  },
  {
   "etape": "reseau_debut",
@@ -67,185 +67,150 @@
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.1,
+  "seconde": 4.2,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 16.1,
+  "seconde": 16.6,
   "reseau": "iad",
-  "n": 107175,
+  "n": 106381,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
   "seconde": 18.0,
   "reseau": "iad",
-  "notees": 22
+  "notees": 48
  },
  {
   "etape": "tentative_notee",
-  "seconde": 20.2,
+  "seconde": 19.6,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 20.8,
+  "seconde": 20.1,
   "reseau": "iad",
-  "connues": 20377,
-  "ecartees": 2116
+  "connues": 20502,
+  "ecartees": 2192
  },
  {
   "etape": "departement",
-  "seconde": 191.0,
+  "seconde": 240.4,
   "reseau": "iad",
-  "departement": "71",
+  "departement": "25",
   "visitees": 50,
-  "gardes": 20,
+  "gardes": 26,
   "tronquee": true,
   "etats": {
-   "garde": 20,
-   "vendu": 14,
-   "ecarte": 16,
+   "garde": 26,
+   "vendu": 9,
+   "ecarte": 15,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 15,
-   "prix_trop_haut": 1
+   "hors_perimetre": 13,
+   "outre_mer": 2
   },
   "exemples": {
-   "hors_perimetre": "Maison 3 pièces de 85 m² à SAINTE-HÉLÈNE (33480)",
-   "prix_trop_haut": "Château 18 pièces de 500 m² à Laizy (71190)"
+   "hors_perimetre": "Maison traditionnelle 13 pièces de 266 m² à Branne (33420)",
+   "outre_mer": "Maison 4 pièces de 120 m² à Sainte-Anne (97227)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 417.0,
+  "seconde": 462.0,
   "reseau": "iad",
-  "departement": "80",
+  "departement": "27",
   "visitees": 50,
-  "gardes": 33,
+  "gardes": 32,
   "tronquee": true,
   "etats": {
-   "garde": 33,
-   "vendu": 13,
-   "ecarte": 4,
+   "garde": 32,
+   "vendu": 9,
+   "ecarte": 9,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 1,
-   "location": 2,
+   "location": 4,
+   "prix_trop_haut": 4,
    "hors_perimetre": 1
   },
   "exemples": {
-   "outre_mer": "Maison 3 pièces de 107 m² à Trois rivières (97114)",
-   "location": "Maison 5 pièces de 119 m² à Amiens (80000)",
-   "hors_perimetre": "Longère 10 pièces de 266 m² à Berneuil (17460)"
+   "location": "Maison 4 pièces de 85 m² à Cormeilles (27260)",
+   "prix_trop_haut": "Atelier 10 pièces de 2 105 m² à Grand Bourgtheroulde (27520)",
+   "hors_perimetre": "Maison 2 pièces de 38 m² à La Chapelle-Gauthier (77720)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 610.7,
+  "seconde": 609.5,
   "reseau": "iad",
-  "departement": "02",
-  "visitees": 47,
-  "gardes": 25,
+  "departement": "28",
+  "visitees": 24,
+  "gardes": 24,
   "tronquee": true,
   "etats": {
-   "garde": 25,
-   "vendu": 5,
-   "ecarte": 17,
+   "garde": 24,
+   "vendu": 0,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "titre_hors_cible:appartement": 1,
-   "url_type_exclu": 2,
-   "location": 6,
-   "hors_perimetre": 4,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "titre_hors_cible:appartement": "Appartement 3 pièces de 46 m² à CHÂTEAU-THIERRY (02400)",
-   "url_type_exclu": "Immeuble de 124 m² à Château-Thierry (02400)",
-   "location": "Maison 3 pièces de 11 m² à Saint-Quentin (02100)",
-   "hors_perimetre": "Grange 1 pièce de 102 m² à Saint-Simon (16120)",
-   "prix_trop_haut": "Domaine 10 pièces de 327 m² à Château-Thierry (02400)"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 610.7,
+  "seconde": 609.5,
   "reseau": "safti",
-  "part_secondes": 591
+  "part_secondes": 592
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 611.2,
+  "seconde": 609.9,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 612.0,
+  "seconde": 611.0,
   "reseau": "safti",
-  "n": 28023,
+  "n": 27986,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 613.0,
+  "seconde": 611.9,
   "reseau": "safti",
-  "notees": 31
+  "notees": 73
  },
  {
   "etape": "tentative_notee",
-  "seconde": 613.7,
+  "seconde": 612.4,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 614.4,
+  "seconde": 613.0,
   "reseau": "safti",
-  "connues": 20435,
-  "ecartees": 2185
+  "connues": 20422,
+  "ecartees": 2112
  },
  {
   "etape": "departement",
-  "seconde": 894.5,
+  "seconde": 934.4,
   "reseau": "safti",
-  "departement": "36",
+  "departement": "37",
   "visitees": 50,
-  "gardes": 43,
+  "gardes": 50,
   "tronquee": true,
   "etats": {
-   "garde": 43,
-   "vendu": 1,
-   "ecarte": 6,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BONNEUIL de 101m²",
-   "prix_trop_haut": "Maison à vendre à PAULNAY de 231m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1199.5,
-  "reseau": "safti",
-  "departement": "02",
-  "visitees": 50,
-  "gardes": 49,
-  "tronquee": true,
-  "etats": {
-   "garde": 49,
-   "vendu": 1,
+   "garde": 50,
+   "vendu": 0,
    "ecarte": 0,
    "illisible": 0
   },
@@ -254,9 +219,32 @@
  },
  {
   "etape": "departement",
-  "seconde": 1203.1,
+  "seconde": 1191.6,
   "reseau": "safti",
-  "departement": "08",
+  "departement": "61",
+  "visitees": 50,
+  "gardes": 39,
+  "tronquee": true,
+  "etats": {
+   "garde": 39,
+   "vendu": 5,
+   "ecarte": 6,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 5,
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à FLEURE de 110m²",
+   "prix_trop_haut": "Maison à vendre à BAGNOLES DE L'ORNE NORMANDIE de 790m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1205.2,
+  "reseau": "safti",
+  "departement": "62",
   "visitees": 1,
   "gardes": 1,
   "tronquee": true,
@@ -271,7 +259,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1203.1,
-  "gardes": 171
+  "seconde": 1205.2,
+  "gardes": 172
  }
 ]
