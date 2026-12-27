@@ -2,262 +2,79 @@
  "minutes": 28.1,
  "agences": [
   {
-   "agence": "Immobilier Center (Fnaim)",
-   "secondes": 80,
-   "pages": 9,
+   "agence": "La Bonne Adresse",
+   "secondes": 68,
+   "pages": 10,
    "gardes": 8,
-   "vendus": 1,
-   "ecartes": 0,
+   "vendus": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 40,
-   "sitemap_dates": 54,
-   "sitemap": "ok 54",
-   "deja_ecartees": 3
-  },
-  {
-   "agence": "Immobilier ILL",
-   "secondes": 234,
-   "pages": 45,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 45,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 20,
-   "sitemap": "ok 51",
-   "illisible_exemple": {
-    "url": "https://www.ill-immobilier.fr/vente/maison-mitoyenne-1-cote-5-pieces-neufmanil-08700,VM353",
-    "cause": "aucune annonce lue",
-    "titre": "",
-    "octets": 202
-   }
-  },
-  {
-   "agence": "Immobilier Saint-Marcouf",
-   "secondes": 56,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 72,
-   "sitemap_dates": 159,
-   "sitemap": "ok 159",
-   "deja_ecartees": 4,
+   "adresses_ecartees": 7,
+   "sitemap_dates": 30,
+   "sitemap": "ok 30",
+   "deja_ecartees": 2,
    "motifs": {
-    "prix_trop_haut": 1
+    "prix_trop_haut": 2
    },
    "ecartes_exemples": {
     "prix_trop_haut": {
-     "url": "https://immo-grandcamp.com/vente/1-grandcamp-maisy/propriete/t14/887-propriete-de-390m-grandcamp-maisy-gite/",
-     "titre": "Propriété de 390m² - GRANDCAMP-MAISY - Gite"
+     "url": "https://www.labonneadresseimmo.fr/vente/12-ste-mere-eglise/propriete/t6/664-superbe-propriete-du-18eme-avec-deux-gites-dependances-et-terrain/",
+     "titre": "SUPERBE PROPRIETE DU 18EME AVEC DEUX GITES, DEPENDANCES ET TERRAIN"
     }
    }
   },
   {
-   "agence": "Immobilier du Chêne",
-   "secondes": 95,
-   "pages": 8,
-   "gardes": 8,
+   "agence": "La Cif",
+   "secondes": 28,
+   "pages": 9,
+   "gardes": 3,
    "vendus": 0,
    "ecartes": 0,
-   "illisibles": 0,
+   "illisibles": 6,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 47,
-   "sitemap": "ok 117",
-   "deja_ecartees": 14
+   "adresses_ecartees": 37,
+   "sitemap_dates": 17,
+   "sitemap": "ok 17",
+   "deja_ecartees": 8,
+   "illisible_exemple": {
+    "url": "https://www.groupecif-normandie.com/vendre-mettre-en-vente/pourquoi-choisir-cif-normandie-mettre-en-vente-vendre-appartements-maisons-havre-1/soyez-recompense-en-parrainant-vos-amis-ou-votre-famille-copie",
+    "cause": "aucune annonce lue",
+    "titre": "Parrainer avec CIF Normandie, c'est simple et rapide !",
+    "octets": 92124
+   }
   },
   {
-   "agence": "Immobilière Scarponaise",
-   "secondes": 55,
-   "pages": 7,
-   "gardes": 7,
+   "agence": "La Petite Agence.com",
+   "secondes": 62,
+   "pages": 10,
+   "gardes": 8,
    "vendus": 0,
-   "ecartes": 0,
+   "ecartes": 2,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
    "adresses_ecartees": 31,
-   "sitemap_dates": 17,
-   "sitemap": "ok 17",
-   "deja_ecartees": 10
-  },
-  {
-   "agence": "Immobilière de France",
-   "secondes": 30,
-   "pages": 6,
-   "gardes": 2,
-   "vendus": 0,
-   "ecartes": 2,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "aucune page de bien",
-   "index_statut": 200,
-   "index_titre": "Trouvez le bien de vos rêves avec",
-   "deja_ecartees": 4,
+   "sitemap_dates": 81,
+   "sitemap": "ok 81",
+   "deja_ecartees": 6,
    "motifs": {
-    "location": 1,
-    "titre_hors_cible:appartement": 1
+    "prix_trop_haut": 2
    },
    "ecartes_exemples": {
-    "location": {
-     "url": "https://immobilieredefrance.com/fr/propriete/location+appartement+boulogne-sur-mer+location-boulogne-sur-mer-hyper-centre-17-m-+83192263",
-     "titre": "Location BOULOGNE SUR MER hyper-centre 17 m²"
-    },
-    "titre_hors_cible:appartement": {
-     "url": "https://immobilieredefrance.com/fr/propriete/vente+appartement+boulogne-sur-mer+rare-a-la-vente-magnifique-appartement-haussmannien-entierement-renove-en-2024+83188934",
-     "titre": "RARE À LA VENTE – Magnifique appartement haussmannien entièrement rénové en 2024"
+    "prix_trop_haut": {
+     "url": "https://www.lapetite-agence.com/vente/401-estivareilles/maison/8194-pavillon-de-plain-pied",
+     "titre": "PAVILLON DE PLAIN-PIED"
     }
-   },
-   "illisible_exemple": {
-    "url": "https://immobilieredefrance.com/fr/propriete/location+appartement+saint-omer+studio-proche-centre-ville-saint-omer+83194823",
-    "cause": "aucune annonce lue",
-    "titre": "Studio proche centre ville Saint Omer",
-    "octets": 128671
    }
   },
   {
-   "agence": "Immobilière de Lille",
-   "secondes": 2,
-   "pages": 0,
-   "gardes": 0,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 34,
-   "sitemap_dates": 23,
-   "sitemap": "ok 23",
-   "deja_ecartees": 23
-  },
-  {
-   "agence": "Indicateur Vendômois",
-   "secondes": 61,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 94,
-   "sitemap_dates": 243,
-   "sitemap": "ok 243",
-   "deja_ecartees": 4
-  },
-  {
-   "agence": "Investimmo",
-   "secondes": 69,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 60,
-   "sitemap_dates": 21,
-   "sitemap": "ok 21",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "J.B. Immobilier",
-   "secondes": 59,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 13,
-   "sitemap_dates": 16,
-   "sitemap": "ok 16",
-   "deja_ecartees": 1
-  },
-  {
-   "agence": "JF Meyer",
-   "secondes": 58,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 19,
-   "sitemap_dates": 38,
-   "sitemap": "ok 38",
-   "deja_ecartees": 2
-  },
-  {
-   "agence": "Jacques Klein Immeubles",
-   "secondes": 80,
-   "pages": 11,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 40,
-   "sitemap_dates": 16,
-   "sitemap": "ok 16",
-   "deja_ecartees": 3,
-   "motifs": {
-    "ni_surface_ni_prix_credible": 1
-   },
-   "ecartes_exemples": {
-    "ni_surface_ni_prix_credible": {
-     "url": "https://jki-immo.fr/annonces/maison-plapeville/",
-     "titre": "Maison - PLAPEVILLE - Jacques Klein Immobilier"
-    }
-   },
-   "illisible_exemple": {
-    "url": "https://jki-immo.fr/annonces/maison-individuelle-metz-queuleu/",
-    "cause": "aucune annonce lue",
-    "titre": "Maison individuelle - METZ QUEULEU - Jacques Klein Immobilier",
-    "octets": 303338
-   }
-  },
-  {
-   "agence": "Jean Jaurès Immobilier",
-   "secondes": 69,
-   "pages": 8,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 46,
-   "sitemap_dates": 93,
-   "sitemap": "ok 93",
-   "deja_ecartees": 7
-  },
-  {
-   "agence": "Joubeaux Immobilier",
+   "agence": "La Plaine Immobilier",
    "secondes": 65,
    "pages": 8,
    "gardes": 8,
@@ -267,64 +84,303 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 31,
-   "sitemap_dates": 43,
-   "sitemap": "ok 43",
-   "deja_ecartees": 2
+   "sitemap_dates": 44,
+   "sitemap": "ok 44"
   },
   {
-   "agence": "Jourdaine Aktion",
-   "secondes": 28,
-   "pages": 3,
-   "gardes": 3,
+   "agence": "La Vaux Immobilier",
+   "secondes": 85,
+   "pages": 13,
+   "gardes": 8,
    "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 0,
+   "ecartes": 1,
+   "illisibles": 4,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 9,
-   "sitemap": "ok 10",
-   "deja_ecartees": 7
-  },
-  {
-   "agence": "Julie Étienne Immobilier",
-   "secondes": 133,
-   "pages": 45,
-   "gardes": 1,
-   "vendus": 1,
-   "ecartes": 0,
-   "illisibles": 43,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "sitemap": "ok 70",
-   "deja_ecartees": 9,
+   "adresses_ecartees": 17,
+   "sitemap_dates": 82,
+   "sitemap": "ok 82",
+   "deja_ecartees": 30,
    "illisible_exemple": {
-    "url": "https://www.julieetienneimmobilier.fr/index.php/detail-annonce/?id=4",
+    "url": "https://lavauximmobilier.com/vendre-situation-particuliere/",
     "cause": "aucune annonce lue",
-    "titre": "Détails annonces - Julie Etienne Immobilier",
-    "octets": 59261
+    "titre": "Vendre dans une situation particulière",
+    "octets": 26075
+   },
+   "motifs": {
+    "ni_surface_ni_prix_credible": 1
+   },
+   "ecartes_exemples": {
+    "ni_surface_ni_prix_credible": {
+     "url": "https://lavauximmobilier.com/vendre-maison-succession-nancy/",
+     "titre": "Vendre une maison en succession à Nancy"
+    }
    }
   },
   {
-   "agence": "L'Agence Smith",
-   "secondes": 54,
-   "pages": 8,
+   "agence": "La Voile Immobilier",
+   "secondes": 132,
+   "pages": 14,
    "gardes": 8,
+   "vendus": 0,
+   "ecartes": 6,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 34,
+   "sitemap": "ok 22",
+   "deja_ecartees": 4,
+   "motifs": {
+    "prix_trop_haut": 6
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lavoileimmobilier.fr/vente/maison-individuelle-10-pieces-caen-14000,VM290",
+     "titre": "QUARTIER HASTINGS"
+    }
+   }
+  },
+  {
+   "agence": "Lacomblez Immobilier",
+   "secondes": 71,
+   "pages": 18,
+   "gardes": 5,
+   "vendus": 1,
+   "ecartes": 12,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 112,
+   "sitemap_dates": 55,
+   "sitemap": "ok 55",
+   "deja_ecartees": 37,
+   "motifs": {
+    "prix_trop_haut": 12
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lacomblezimmobilier.com/vente/1-lille/maison/715-lille-gambetta-wazemmes-une-maison-de-charme-a-decouvrir",
+     "titre": "LILLE – GAMBETTA / WAZEMMES : UNE MAISON DE CHARME À DÉCOUVRIR !"
+    }
+   }
+  },
+  {
+   "agence": "Landimmo Normandie",
+   "secondes": 127,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 14,
+   "sitemap": "ok 76",
+   "deja_ecartees": 31,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.landimmonormandie.fr/vente/maison-bourgeoise-9-pieces-creully-sur-seulles-14480,VM286",
+     "titre": "PROPRIETE BOURGEOISE 19ème et ses dépendances..."
+    }
+   }
+  },
+  {
+   "agence": "Le Havre Normandie immobilier",
+   "secondes": 100,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 1,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 40,
+   "sitemap": "ok 96",
+   "deja_ecartees": 29,
+   "illisible_exemple": {
+    "url": "https://www.lehavre-normandie-immobilier.fr/vente/maison-individuelle-1-piece-angerville-l-orcher-76280,VM780",
+    "cause": "aucune annonce lue",
+    "titre": "À vendre - Maison individuelle, 1 pièce située à Angerville-l'Orcher (76280)",
+    "octets": 939804
+   },
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lehavre-normandie-immobilier.fr/vente/maison-maison-de-campagne-8-pieces-criquetot-l-esneval-76280,VM3277",
+     "titre": "Propriété équestre avec possibilité de Gîtes équestre"
+    }
+   }
+  },
+  {
+   "agence": "Sauvage Gestion",
+   "secondes": 9,
+   "pages": 0,
+   "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 57,
-   "sitemap_dates": 135,
-   "sitemap": "ok 137",
-   "deja_ecartees": 6
+   "sitemap": "aucune page de bien",
+   "index_statut": 200,
+   "index_titre": "Cabinet Sauvage Immobilier - Rouen"
   },
   {
-   "agence": "L'Aribout Immobilier",
+   "agence": "Societe Immobiliere Grand Hainaut",
+   "secondes": 79,
+   "pages": 9,
+   "gardes": 8,
+   "vendus": 1,
+   "ecartes": 0,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 2,
+   "sitemap_dates": 24,
+   "sitemap": "ok 24",
+   "deja_ecartees": 4
+  },
+  {
+   "agence": "Sotheby's",
+   "secondes": 76,
+   "pages": 15,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 7,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 90,
+   "sitemap_dates": 77,
+   "sitemap": "ok 77",
+   "motifs": {
+    "prix_trop_haut": 7
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.valdeloire-sologne-sothebysrealty.com/fr/immobilier-val-de-loire/ref-or2-337/vente-maison-tours-10-pieces-6-chambres-37000/",
+     "titre": "Vente Maison Tours 10 Pièces 225 m²"
+    }
+   }
+  },
+  {
+   "agence": "Sotheby's",
+   "secondes": 98,
+   "pages": 20,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 12,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 115,
+   "sitemap_dates": 89,
+   "sitemap": "ok 89",
+   "motifs": {
+    "prix_trop_haut": 12
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.rouen-sothebysrealty.com/fr/nos-biens/ref-de2-303/vente-maison-varengeville-sur-mer-15-pieces-9-chambres-76119/",
+     "titre": "Vente Maison Varengeville-sur-Mer 15 Pièces 590 m²"
+    }
+   }
+  },
+  {
+   "agence": "Sotheby’s Bayeux",
+   "secondes": 97,
+   "pages": 23,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 14,
+   "illisibles": 1,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 134,
+   "sitemap_dates": 100,
+   "sitemap": "ok 100",
+   "illisible_exemple": {
+    "url": "https://www.bayeux-sothebysrealty.com/fr/biens-vendus/&amp;new_research=1",
+    "cause": "aucune annonce lue",
+    "titre": "Biens vendus",
+    "octets": 171546
+   },
+   "motifs": {
+    "prix_trop_haut": 14
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.bayeux-sothebysrealty.com/fr/nos-biens/ref-de2-303/vente-maison-varengeville-sur-mer-15-pieces-9-chambres-76119/",
+     "titre": "Vente Maison Varengeville-sur-Mer 15 Pièces 590 m²"
+    }
+   }
+  },
+  {
+   "agence": ".la petite agence",
+   "secondes": 31,
+   "pages": 10,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 2,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "sitemap_dates": 61,
+   "sitemap": "ok 61",
+   "deja_ecartees": 13,
+   "motifs": {
+    "prix_trop_haut": 2
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.lapetiteagencecaen.com/biens-a-la-vente/grande-maison-aux-portes-de-caen/bretteville-sur-odon",
+     "titre": "Grande maison aux portes de Caen"
+    }
+   }
+  },
+  {
+   "agence": "A Et B Conseil Immobilier",
+   "secondes": 90,
+   "pages": 43,
+   "gardes": 1,
+   "vendus": 29,
+   "ecartes": 13,
+   "illisibles": 0,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 86,
+   "sitemap_dates": 141,
+   "sitemap": "ok 141",
+   "deja_ecartees": 98,
+   "motifs": {
+    "prix_trop_haut": 13
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.aandbimmobilier.com/vente/10-aube/244-st-thibault/1-maison/t11/666-superbe-construction-type-11-des-annees-70-prestige/",
+     "titre": "Maison 11pièce(s) 6chambre(s) 316 m² Saint-Thibault (10800)"
+    }
+   }
+  },
+  {
+   "agence": "A Tri Home",
    "secondes": 68,
    "pages": 8,
    "gardes": 8,
@@ -334,30 +390,80 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 8,
-   "sitemap_dates": 23,
-   "sitemap": "ok 23",
+   "adresses_ecartees": 2,
+   "sitemap_dates": 24,
+   "sitemap": "ok 24",
    "deja_ecartees": 1
   },
   {
-   "agence": "L'Hôtel Immobilier",
-   "secondes": 59,
+   "agence": "ACBI",
+   "secondes": 47,
    "pages": 7,
-   "gardes": 7,
+   "gardes": 6,
    "vendus": 0,
-   "ecartes": 0,
+   "ecartes": 1,
    "illisibles": 0,
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 32,
-   "sitemap_dates": 9,
-   "sitemap": "ok 9",
-   "deja_ecartees": 2
+   "adresses_ecartees": 118,
+   "sitemap_dates": 697,
+   "sitemap": "ok 697",
+   "deja_ecartees": 7,
+   "motifs": {
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "prix_trop_haut": {
+     "url": "https://www.agencecbi.com/vente/1-vendome/chateau/t16/2942-chateau-proche-de-vendome-et-42minutes-de-la-gare-montparnasse-prestige/",
+     "titre": "Château proche de Vendôme et 42minutes de la Gare Montparnasse"
+    }
+   }
   },
   {
-   "agence": "L'Immobilière Normande",
-   "secondes": 56,
+   "agence": "ACI Agence Capital Immobilier",
+   "secondes": 218,
+   "pages": 14,
+   "gardes": 8,
+   "vendus": 0,
+   "ecartes": 4,
+   "illisibles": 2,
+   "fin": "terminée",
+   "robots": "ok",
+   "sitemap_statut": 200,
+   "adresses_ecartees": 3,
+   "sitemap_dates": 67,
+   "sitemap": "ok 67",
+   "deja_ecartees": 20,
+   "illisible_exemple": {
+    "url": "https://agence-aci.com/type-propriete/maison-villa/",
+    "cause": "titre = nom du site",
+    "titre": "Archives des Maison/Villa - ACI AGENCE CAPITAL IMMOBILIER",
+    "octets": 513512
+   },
+   "motifs": {
+    "titre_hors_cible:viager": 1,
+    "titre_hors_cible:appartement": 2,
+    "prix_trop_haut": 1
+   },
+   "ecartes_exemples": {
+    "titre_hors_cible:viager": {
+     "url": "https://agence-aci.com/propriete/exclusivite-viager-occupe-maison-ancienne-t4-avec-jardin-et-deux-garages/",
+     "titre": "EXCLUSIVITE &#8211; VIAGER OCCUPÉ MAISON ANCIENNE T4 AVEC JARDIN ET DEUX GARAGES"
+    },
+    "titre_hors_cible:appartement": {
+     "url": "https://agence-aci.com/propriete/caen-beaulieu-appartement-t4-avec-garage-ferme/",
+     "titre": "CAEN BEAULIEU APPARTEMENT T4 AVEC GARAGE FERMÉ"
+    },
+    "prix_trop_haut": {
+     "url": "https://agence-aci.com/propriete/exclusivite-aci-caen-maison-t11-de-244-m2/",
+     "titre": "EXCLUSIVITE ACI &#8211; CAEN &#8211; MAISON T11 DE 244 m2"
+    }
+   }
+  },
+  {
+   "agence": "Alliance Immobilier",
+   "secondes": 68,
    "pages": 8,
    "gardes": 8,
    "vendus": 0,
@@ -366,99 +472,29 @@
    "fin": "terminée",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 24,
-   "sitemap_dates": 128,
-   "sitemap": "ok 128",
-   "deja_ecartees": 3
+   "adresses_ecartees": 170,
+   "sitemap_dates": 147,
+   "sitemap": "ok 147",
+   "deja_ecartees": 6
   },
   {
-   "agence": "L'Immobilière du Loison",
-   "secondes": 32,
-   "pages": 4,
-   "gardes": 4,
+   "agence": "Amrimmo",
+   "secondes": 64,
+   "pages": 12,
+   "gardes": 0,
    "vendus": 0,
    "ecartes": 0,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 2,
-   "sitemap_dates": 5,
-   "sitemap": "ok 5",
-   "deja_ecartees": 1
-  },
-  {
-   "agence": "L'immobilière Guignard",
-   "secondes": 107,
-   "pages": 9,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 0,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 71,
-   "sitemap": "ok 85",
-   "motifs": {
-    "titre_hors_cible:immeuble de rapport": 1
-   },
-   "ecartes_exemples": {
-    "titre_hors_cible:immeuble de rapport": {
-     "url": "https://www.limmobiliere-guignard.com/vente/vente-maison-saint-benoit-du-sault,VM346",
-     "titre": "Immeuble de rapport à rénover de 141 m² en centre-bourg à Saint Benoit Du Sault ? Fort potentiel d'investissement"
-    }
-   }
-  },
-  {
-   "agence": "LH immo.com",
-   "secondes": 46,
-   "pages": 10,
-   "gardes": 8,
-   "vendus": 0,
-   "ecartes": 0,
-   "illisibles": 2,
-   "fin": "terminée",
-   "robots": "ok",
-   "sitemap_statut": 200,
-   "adresses_ecartees": 103,
-   "sitemap_dates": 70,
-   "sitemap": "ok 70",
-   "deja_ecartees": 7,
-   "illisible_exemple": {
-    "url": "https://www.lhimmo.com/iwp_offre/vente/",
-    "cause": "aucune annonce lue",
-    "titre": "Archives des Vente - LH immo",
-    "octets": 90660
-   }
-  },
-  {
-   "agence": "LOR Immobilier",
-   "secondes": 85,
-   "pages": 9,
-   "gardes": 7,
-   "vendus": 0,
-   "ecartes": 1,
-   "illisibles": 1,
+   "illisibles": 12,
    "fin": "budget global épuisé",
    "robots": "ok",
    "sitemap_statut": 200,
-   "adresses_ecartees": 12,
-   "sitemap": "ok 20",
+   "adresses_ecartees": 48,
+   "sitemap": "ok 127",
    "illisible_exemple": {
-    "url": "https://www.lorimmobilier.fr/vente/vente-maison-ansauville,LM288",
+    "url": "https://www.amrimmo.com/vente/maison-mitoyenne-1-cote",
     "cause": "aucune annonce lue",
-    "titre": "404 - Page introuvable",
-    "octets": 47717
-   },
-   "motifs": {
-    "prix_trop_haut": 1
-   },
-   "ecartes_exemples": {
-    "prix_trop_haut": {
-     "url": "https://www.lorimmobilier.fr/vente/vente-maison-luneville,VM366",
-     "titre": "CHATEAU"
-    }
+    "titre": "",
+    "octets": 196
    }
   }
  ]
