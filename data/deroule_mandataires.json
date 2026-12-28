@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.8,
+  "seconde": 5.9,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.9,
+  "seconde": 5.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,137 +23,162 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.9,
+  "seconde": 5.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.6,
+  "seconde": 6.9,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 3.6,
+  "seconde": 7.3,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 4.1,
+  "seconde": 7.9,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 4.1,
+  "seconde": 7.9,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 4.6,
+  "seconde": 8.3,
   "reseau": "capifrance",
-  "connues": 20404,
-  "ecartees": 2112
+  "connues": 20486,
+  "ecartees": 2158
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.6,
+  "seconde": 8.3,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.8,
+  "seconde": 8.6,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 17.8,
+  "seconde": 27.2,
   "reseau": "iad",
-  "n": 106381,
+  "n": 107003,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 19.1,
+  "seconde": 28.6,
   "reseau": "iad",
-  "notees": 27
+  "notees": 42
  },
  {
   "etape": "tentative_notee",
-  "seconde": 20.4,
+  "seconde": 30.3,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 20.8,
+  "seconde": 30.8,
   "reseau": "iad",
-  "connues": 20404,
-  "ecartees": 2112
+  "connues": 20486,
+  "ecartees": 2158
  },
  {
   "etape": "departement",
-  "seconde": 296.5,
+  "seconde": 218.3,
   "reseau": "iad",
-  "departement": "36",
+  "departement": "39",
   "visitees": 50,
-  "gardes": 35,
+  "gardes": 18,
   "tronquee": true,
   "etats": {
-   "garde": 35,
-   "vendu": 5,
-   "ecarte": 10,
+   "garde": 18,
+   "vendu": 16,
+   "ecarte": 16,
    "illisible": 0
   },
   "motifs": {
-   "location": 1,
-   "hors_perimetre": 9
+   "outre_mer": 6,
+   "prix_trop_haut": 4,
+   "hors_perimetre": 6
   },
   "exemples": {
-   "location": "Maison 6 pièces de 140 m² à Rivarennes (37190)",
-   "hors_perimetre": "Maison 2 pièces de 34 m² à Ruffec (16700)"
+   "outre_mer": "Maison traditionnelle 4 pièces de 80 m² à Saint-Pierre (97432)",
+   "prix_trop_haut": "Domaine 16 pièces de 900 m² à Lons-le-Saunier (39000)",
+   "hors_perimetre": "104 714 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 520.9,
+  "seconde": 416.0,
   "reseau": "iad",
-  "departement": "08",
+  "departement": "58",
+  "visitees": 50,
+  "gardes": 23,
+  "tronquee": true,
+  "etats": {
+   "garde": 23,
+   "vendu": 22,
+   "ecarte": 5,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 1,
+   "hors_perimetre": 4
+  },
+  "exemples": {
+   "location": "Maison traditionnelle 4 pièces de 84 m² à Decize (58300)",
+   "hors_perimetre": "104 714 biens immobiliers à vendre"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 586.4,
+  "reseau": "iad",
+  "departement": "72",
   "visitees": 50,
   "gardes": 29,
   "tronquee": true,
   "etats": {
    "garde": 29,
-   "vendu": 15,
-   "ecarte": 6,
+   "vendu": 18,
+   "ecarte": 3,
    "illisible": 0
   },
   "motifs": {
-   "outre_mer": 1,
-   "hors_perimetre": 5
+   "prix_trop_haut": 1,
+   "hors_perimetre": 2
   },
   "exemples": {
-   "outre_mer": "Maison traditionnelle 5 pièces de 162 m² à STE SUZANNE (97441)",
-   "hors_perimetre": "Maison 3 pièces de 103 m² à Machault (77133)"
+   "prix_trop_haut": "Demeure 15 pièces de 422 m² à Ruaudin (72230)",
+   "hors_perimetre": "104 714 biens immobiliers à vendre"
   }
  },
  {
   "etape": "departement",
-  "seconde": 605.1,
+  "seconde": 610.8,
   "reseau": "iad",
-  "departement": "37",
-  "visitees": 13,
-  "gardes": 12,
+  "departement": "88",
+  "visitees": 5,
+  "gardes": 5,
   "tronquee": true,
   "etats": {
-   "garde": 12,
-   "vendu": 1,
+   "garde": 5,
+   "vendu": 0,
    "ecarte": 0,
    "illisible": 0
   },
@@ -162,76 +187,95 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 605.1,
+  "seconde": 610.8,
   "reseau": "safti",
-  "part_secondes": 597
+  "part_secondes": 595
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 605.4,
+  "seconde": 611.4,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 606.2,
+  "seconde": 612.5,
   "reseau": "safti",
-  "n": 27986,
+  "n": 27856,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 607.0,
+  "seconde": 613.3,
   "reseau": "safti",
-  "notees": 17
+  "notees": 77
  },
  {
   "etape": "tentative_notee",
-  "seconde": 607.4,
+  "seconde": 613.8,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 607.9,
+  "seconde": 614.3,
   "reseau": "safti",
-  "connues": 20435,
-  "ecartees": 2149
+  "connues": 20434,
+  "ecartees": 2110
  },
  {
   "etape": "departement",
-  "seconde": 912.8,
+  "seconde": 869.5,
   "reseau": "safti",
-  "departement": "39",
+  "departement": "55",
   "visitees": 50,
-  "gardes": 41,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 2,
-   "ecarte": 7,
+   "garde": 49,
+   "vendu": 0,
+   "ecarte": 1,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 2
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à CHATILLON de 483m²",
-   "prix_trop_haut": "Maison à vendre à NEUVILLEY de 485m²"
+   "prix_trop_haut": "Maison à vendre à Bar-le-Duc de 631m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1204.4,
+  "seconde": 1144.3,
   "reseau": "safti",
-  "departement": "54",
-  "visitees": 48,
+  "departement": "10",
+  "visitees": 50,
   "gardes": 44,
   "tronquee": true,
   "etats": {
    "garde": 44,
-   "vendu": 4,
+   "vendu": 0,
+   "ecarte": 5,
+   "illisible": 1
+  },
+  "motifs": {
+   "hors_perimetre": 5
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à AULNAY de 154m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1207.7,
+  "reseau": "safti",
+  "departement": "14",
+  "visitees": 13,
+  "gardes": 13,
+  "tronquee": true,
+  "etats": {
+   "garde": 13,
+   "vendu": 0,
    "ecarte": 0,
    "illisible": 0
   },
@@ -240,7 +284,7 @@
  },
  {
   "etape": "fin",
-  "seconde": 1204.4,
-  "gardes": 161
+  "seconde": 1207.7,
+  "gardes": 181
  }
 ]
