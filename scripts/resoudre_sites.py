@@ -79,6 +79,16 @@ JOURNAL = RACINE / "data" / "sites_cherches.json"
 PAR_PUBLICATION = 25
 ENTETES = dict(robot.ENTETES)   # le robot dit son nom (voir app/robot.py)
 
+# Ce qu'on accepte de lire d'une adresse sondée. Une page d'accueil d'agence
+# pèse quelques centaines de kilo-octets ; au-delà, ce n'est plus elle. Sans
+# plafond, une seule adresse devinée qui sert un fichier énorme ou un flux sans
+# fin a tué deux passages de suite (28 et 29 décembre 2026) : la machine
+# coupée au bout de dix minutes, journal perdu, même lot le lendemain. Le
+# `timeout` de requests ne borne que le silence entre deux paquets, d'où
+# l'échéance par page. Voir tests/test_page_sondee_bornee.py.
+OCTETS_PAR_PAGE = 2_000_000
+SECONDES_PAR_PAGE = 30
+
 
 def _charger(chemin: Path, defaut):
     try:
@@ -130,6 +140,39 @@ def _cle(agence: dict) -> str:
     return agence.get("siret") or f"{agence.get('nom','')}|{agence.get('commune','')}"
 
 
+def _lire_la_page(url: str) -> tuple[int, str]:
+    """Le statut et le DÉBUT de la page : jamais plus que ce que borne
+    OCTETS_PAR_PAGE, ni plus longtemps que SECONDES_PAR_PAGE."""
+    reponse = requests.get(url, headers=ENTETES, timeout=15,
+                           allow_redirects=True, stream=True)
+    try:
+        if reponse.status_code >= 400:
+            return reponse.status_code, ""
+        echeance = time.monotonic() + SECONDES_PAR_PAGE
+        corps = bytearray()
+        for morceau in reponse.iter_content(64 * 1024):
+            corps += morceau
+            if len(corps) >= OCTETS_PAR_PAGE or time.monotonic() > echeance:
+                break
+    finally:
+        reponse.close()
+    return reponse.status_code, _decoder(bytes(corps[:OCTETS_PAR_PAGE]),
+                                         reponse.encoding)
+
+
+def _decoder(corps: bytes, encodage: str | None) -> str:
+    """Ce que ferait `Response.text`, appliqué au seul début lu."""
+    if not corps:
+        return ""
+    if encodage is None:
+        detecteur = getattr(requests.compat, "chardet", None)
+        encodage = detecteur.detect(corps)["encoding"] if detecteur else "utf-8"
+    try:
+        return str(corps, encodage, errors="replace")
+    except (LookupError, TypeError):
+        return str(corps, errors="replace")
+
+
 def chercher_le_site(agence: dict, delai: float) -> dict | None:
     """Sonde les adresses plausibles ; renvoie la première CONFIRMÉE.
 
@@ -141,15 +184,14 @@ def chercher_le_site(agence: dict, delai: float) -> dict | None:
         for schema in ("https://", "http://"):
             url = schema + candidat
             try:
-                reponse = requests.get(url, headers=ENTETES, timeout=15,
-                                       allow_redirects=True)
+                statut, page = _lire_la_page(url)
             except Exception:
                 continue
             finally:
                 time.sleep(delai)
-            if reponse.status_code >= 400 or not reponse.text:
+            if statut >= 400 or not page:
                 continue
-            if domaines.est_le_bon_site(agence, reponse.text):
+            if domaines.est_le_bon_site(agence, page):
                 return {"nom": agence["nom"], "site": f"https://{candidat}",
                         "zone": f"registre {agence.get('departement','')}",
                         "departement": agence.get("departement"),
