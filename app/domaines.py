@@ -169,6 +169,26 @@ def confiance(agence: dict, page: str) -> int:
 SEUIL_CONFIANCE = 3
 
 
+def est_le_site_de_la_commune(domaine: str, commune: str | None) -> bool:
+    """L'adresse n'est-elle que le nom de la ville, donc celle de sa mairie ?
+
+    « M.P. LA FLECHE », agence de La Flèche, n'a qu'un mot distinctif, et
+    c'est sa ville : l'adresse devinée lafleche.fr est la mairie. Sa page porte
+    forcément le nom et la commune, et « vente » ou « logement » y donne le
+    point de vocabulaire : le seuil était atteint par une page qui n'a rien
+    d'une agence (30 décembre 2026). Une agence ne possède pas le domaine de sa
+    ville ; on ne frappe donc pas à cette porte-là.
+
+    Seule l'égalité stricte compte : honfleurimmobilier.com, à Honfleur, est
+    bien une agence et reste sondée. Voir tests/test_nom_qui_est_la_commune.py.
+    """
+    if not commune:
+        return False
+    etiquette = re.sub(r"[^a-z0-9]", "", domaine.lower().split(".")[0])
+    ville = re.sub(r"[^a-z0-9]", "", _sans_accents(commune))
+    return bool(ville) and etiquette == ville
+
+
 def est_le_bon_site(agence: dict, page: str) -> bool:
     """Peut-on rattacher cette page à cette agence sans risquer de se tromper ?
 

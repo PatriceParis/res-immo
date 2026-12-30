@@ -181,6 +181,8 @@ def chercher_le_site(agence: dict, delai: float) -> dict | None:
     app/domaines.est_le_bon_site.
     """
     for candidat in domaines.domaines_plausibles(agence.get("nom", "")):
+        if domaines.est_le_site_de_la_commune(candidat, agence.get("commune")):
+            continue
         for schema in ("https://", "http://"):
             url = schema + candidat
             try:
