@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 2.1,
+  "seconde": 3.8,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 2.2,
+  "seconde": 3.8,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,114 +23,235 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.2,
+  "seconde": 3.8,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.9,
+  "seconde": 4.7,
   "reseau": "capifrance",
-  "n": 0
+  "n": 1
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 5.1,
+  "reseau": "capifrance",
+  "n": 0,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 5.6,
+  "reseau": "capifrance",
+  "notees": 0
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 5.7,
+  "reseau": "capifrance",
+  "departements": 0
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 6.1,
+  "reseau": "capifrance",
+  "connues": 20450,
+  "ecartees": 2154
  },
  {
   "etape": "reseau_debut",
-  "seconde": 2.9,
+  "seconde": 6.1,
   "reseau": "iad",
-  "part_secondes": 600
+  "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 3.3,
+  "seconde": 6.6,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 22.3,
+  "seconde": 22.9,
   "reseau": "iad",
-  "n": 106720,
+  "n": 106474,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 24.0,
+  "seconde": 24.4,
   "reseau": "iad",
-  "notees": 32
+  "notees": 60
  },
  {
   "etape": "tentative_notee",
-  "seconde": 25.9,
+  "seconde": 26.1,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 26.5,
+  "seconde": 26.6,
   "reseau": "iad",
-  "connues": 20359,
-  "ecartees": 2110
+  "connues": 20450,
+  "ecartees": 2154
  },
  {
   "etape": "departement",
-  "seconde": 281.0,
+  "seconde": 247.5,
   "reseau": "iad",
-  "departement": "18",
+  "departement": "89",
   "visitees": 50,
-  "gardes": 34,
+  "gardes": 38,
   "tronquee": true,
   "etats": {
-   "garde": 34,
-   "vendu": 11,
+   "garde": 38,
+   "vendu": 10,
+   "ecarte": 2,
+   "illisible": 0
+  },
+  "motifs": {
+   "location": 1,
+   "hors_perimetre": 1
+  },
+  "exemples": {
+   "location": "Maison 3 pièces de 74 m² à Armeau (89500)",
+   "hors_perimetre": "Maison de ville 3 pièces de 51 m² à Saint-Martin-du-Tertre (95270)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 425.2,
+  "reseau": "iad",
+  "departement": "21",
+  "visitees": 50,
+  "gardes": 32,
+  "tronquee": true,
+  "etats": {
+   "garde": 32,
+   "vendu": 6,
+   "ecarte": 12,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 12
+  },
+  "exemples": {
+   "hors_perimetre": "Maison de village 13 pièces de 320 m² à Saint-Martin-du-Mont (01160)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 606.2,
+  "reseau": "iad",
+  "departement": "52",
+  "visitees": 25,
+  "gardes": 24,
+  "tronquee": true,
+  "etats": {
+   "garde": 24,
+   "vendu": 0,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Château 11 pièces de 352 m² à Autigny le grand (52300)"
+  }
+ },
+ {
+  "etape": "reseau_debut",
+  "seconde": 606.2,
+  "reseau": "safti",
+  "part_secondes": 598
+ },
+ {
+  "etape": "sitemaps_declares",
+  "seconde": 606.7,
+  "reseau": "safti",
+  "n": 15
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 607.7,
+  "reseau": "safti",
+  "n": 27763,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 608.5,
+  "reseau": "safti",
+  "notees": 132
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 609.0,
+  "reseau": "safti",
+  "departements": 33
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 609.5,
+  "reseau": "safti",
+  "connues": 20377,
+  "ecartees": 2077
+ },
+ {
+  "etape": "departement",
+  "seconde": 885.9,
+  "reseau": "safti",
+  "departement": "71",
+  "visitees": 50,
+  "gardes": 49,
+  "tronquee": true,
+  "etats": {
+   "garde": 49,
+   "vendu": 0,
+   "ecarte": 1,
+   "illisible": 0
+  },
+  "motifs": {
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "prix_trop_haut": "Maison à vendre à LAIZY de 499m²"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 1019.7,
+  "reseau": "safti",
+  "departement": "52",
+  "visitees": 25,
+  "gardes": 20,
+  "tronquee": false,
+  "etats": {
+   "garde": 20,
+   "vendu": 0,
    "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4,
-   "prix_trop_haut": 1
+   "hors_perimetre": 5
   },
   "exemples": {
-   "hors_perimetre": "Maison de ville 10 pièces de 284 m² à saint ambroix (30500)",
-   "prix_trop_haut": "Domaine 5 pièces de 306 m² à Arcomps (18200)"
+   "hors_perimetre": "Maison à vendre à BOURG de 95m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 506.0,
-  "reseau": "iad",
-  "departement": "57",
-  "visitees": 50,
-  "gardes": 26,
+  "seconde": 1212.7,
+  "reseau": "safti",
+  "departement": "53",
+  "visitees": 33,
+  "gardes": 33,
   "tronquee": true,
   "etats": {
-   "garde": 26,
-   "vendu": 17,
-   "ecarte": 7,
-   "illisible": 0
-  },
-  "motifs": {
-   "outre_mer": 1,
-   "location": 1,
-   "prix_trop_haut": 3,
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "outre_mer": "Maison 1 pièce de 40 m² à Saint-Louis (97450)",
-   "location": "Maison 4 pièces de 125 m² à Marly (59770)",
-   "prix_trop_haut": "Maison 10 pièces de 286 m² à Chailly-lès-Ennery (57365)",
-   "hors_perimetre": "Château 18 pièces de 558 m² à Ennery (95300)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 607.0,
-  "reseau": "iad",
-  "departement": "76",
-  "visitees": 16,
-  "gardes": 16,
-  "tronquee": true,
-  "etats": {
-   "garde": 16,
+   "garde": 33,
    "vendu": 0,
    "ecarte": 0,
    "illisible": 0
@@ -139,90 +260,8 @@
   "exemples": {}
  },
  {
-  "etape": "reseau_debut",
-  "seconde": 607.0,
-  "reseau": "safti",
-  "part_secondes": 595
- },
- {
-  "etape": "sitemaps_declares",
-  "seconde": 607.6,
-  "reseau": "safti",
-  "n": 15
- },
- {
-  "etape": "adresses_du_sitemap",
-  "seconde": 608.6,
-  "reseau": "safti",
-  "n": 27789,
-  "complet": true
- },
- {
-  "etape": "absentes_du_sitemap",
-  "seconde": 609.5,
-  "reseau": "safti",
-  "notees": 35
- },
- {
-  "etape": "tentative_notee",
-  "seconde": 610.1,
-  "reseau": "safti",
-  "departements": 33
- },
- {
-  "etape": "catalogue_relu",
-  "seconde": 610.6,
-  "reseau": "safti",
-  "connues": 20395,
-  "ecartees": 2150
- },
- {
-  "etape": "departement",
-  "seconde": 921.7,
-  "reseau": "safti",
-  "departement": "57",
-  "visitees": 50,
-  "gardes": 46,
-  "tronquee": true,
-  "etats": {
-   "garde": 46,
-   "vendu": 2,
-   "ecarte": 1,
-   "illisible": 1
-  },
-  "motifs": {
-   "prix_trop_haut": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à CREHANGE de 1635m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1208.0,
-  "reseau": "safti",
-  "departement": "58",
-  "visitees": 45,
-  "gardes": 43,
-  "tronquee": true,
-  "etats": {
-   "garde": 43,
-   "vendu": 0,
-   "ecarte": 2,
-   "illisible": 0
-  },
-  "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 1
-  },
-  "exemples": {
-   "prix_trop_haut": "Maison à vendre à VARENNES-VAUZELLES de 640m²",
-   "hors_perimetre": "Maison à vendre à SAINT-MARTIN-DU-PUY de 168m²"
-  }
- },
- {
   "etape": "fin",
-  "seconde": 1208.0,
-  "gardes": 165
+  "seconde": 1212.8,
+  "gardes": 196
  }
 ]
