@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 3.3,
+  "seconde": 1.6,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 3.3,
+  "seconde": 1.6,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,256 +23,220 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 3.3,
+  "seconde": 1.6,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 23.4,
+  "seconde": 2.2,
   "reseau": "capifrance",
-  "n": 0
+  "n": 1
+ },
+ {
+  "etape": "adresses_du_sitemap",
+  "seconde": 2.6,
+  "reseau": "capifrance",
+  "n": 0,
+  "complet": true
+ },
+ {
+  "etape": "absentes_du_sitemap",
+  "seconde": 3.2,
+  "reseau": "capifrance",
+  "notees": 0
+ },
+ {
+  "etape": "tentative_notee",
+  "seconde": 3.2,
+  "reseau": "capifrance",
+  "departements": 0
+ },
+ {
+  "etape": "catalogue_relu",
+  "seconde": 3.6,
+  "reseau": "capifrance",
+  "connues": 20463,
+  "ecartees": 2145
  },
  {
   "etape": "reseau_debut",
-  "seconde": 23.4,
+  "seconde": 3.7,
   "reseau": "iad",
-  "part_secondes": 590
+  "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 23.5,
+  "seconde": 3.8,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 31.3,
+  "seconde": 15.5,
   "reseau": "iad",
-  "n": 106474,
+  "n": 105670,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 32.8,
+  "seconde": 16.9,
   "reseau": "iad",
-  "notees": 25
+  "notees": 70
  },
  {
   "etape": "tentative_notee",
-  "seconde": 34.4,
+  "seconde": 18.3,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 34.9,
+  "seconde": 18.7,
   "reseau": "iad",
-  "connues": 20368,
-  "ecartees": 2078
+  "connues": 20463,
+  "ecartees": 2145
  },
  {
   "etape": "departement",
-  "seconde": 192.1,
+  "seconde": 277.2,
   "reseau": "iad",
-  "departement": "59",
+  "departement": "53",
+  "visitees": 50,
+  "gardes": 28,
+  "tronquee": true,
+  "etats": {
+   "garde": 28,
+   "vendu": 19,
+   "ecarte": 3,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 3
+  },
+  "exemples": {
+   "hors_perimetre": "Maison de campagne 5 pièces de 146 m² à Craon (86110)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 531.1,
+  "reseau": "iad",
+  "departement": "62",
   "visitees": 50,
   "gardes": 30,
   "tronquee": true,
   "etats": {
    "garde": 30,
-   "vendu": 10,
-   "ecarte": 10,
+   "vendu": 15,
+   "ecarte": 5,
    "illisible": 0
   },
   "motifs": {
-   "location": 6,
-   "prix_trop_haut": 4
+   "hors_perimetre": 5
   },
   "exemples": {
-   "location": "Maison 3 pièces de 75 m² à MAUBEUGE (59600)",
-   "prix_trop_haut": "Maison d"
+   "hors_perimetre": "Maison de village 3 pièces de 48 m² à Gommecourt (78270)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 334.8,
+  "seconde": 613.6,
   "reseau": "iad",
-  "departement": "60",
-  "visitees": 50,
-  "gardes": 23,
+  "departement": "70",
+  "visitees": 13,
+  "gardes": 11,
   "tronquee": true,
   "etats": {
-   "garde": 23,
-   "vendu": 9,
-   "ecarte": 18,
+   "garde": 11,
+   "vendu": 2,
+   "ecarte": 0,
    "illisible": 0
   },
-  "motifs": {
-   "hors_perimetre": 6,
-   "location": 4,
-   "prix_trop_haut": 8
-  },
-  "exemples": {
-   "hors_perimetre": "103 852 biens immobiliers à vendre",
-   "location": "Maison 10 pièces de 295 m² à Rantigny (60290)",
-   "prix_trop_haut": "Maison de campagne 10 pièces de 270 m² à Gerberoy (60380)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 495.1,
-  "reseau": "iad",
-  "departement": "61",
-  "visitees": 50,
-  "gardes": 27,
-  "tronquee": true,
-  "etats": {
-   "garde": 27,
-   "vendu": 10,
-   "ecarte": 13,
-   "illisible": 0
-  },
-  "motifs": {
-   "hors_perimetre": 13
-  },
-  "exemples": {
-   "hors_perimetre": "Demeure 13 pièces de 385 m² à Avrilly (03130)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 615.6,
-  "reseau": "iad",
-  "departement": "02",
-  "visitees": 36,
-  "gardes": 28,
-  "tronquee": true,
-  "etats": {
-   "garde": 28,
-   "vendu": 5,
-   "ecarte": 3,
-   "illisible": 0
-  },
-  "motifs": {
-   "location": 1,
-   "hors_perimetre": 2
-  },
-  "exemples": {
-   "location": "Maison 4 pièces de 96 m² à ROZOY-BELLEVALLE (02540)",
-   "hors_perimetre": "Maison 3 pièces de 82 m² à Fleury (11560)"
-  }
+  "motifs": {},
+  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 615.6,
+  "seconde": 613.6,
   "reseau": "safti",
   "part_secondes": 588
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 616.3,
+  "seconde": 613.9,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 617.3,
+  "seconde": 614.8,
   "reseau": "safti",
-  "n": 27763,
+  "n": 27732,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 618.1,
+  "seconde": 615.5,
   "reseau": "safti",
-  "notees": 19
+  "notees": 113
  },
  {
   "etape": "tentative_notee",
-  "seconde": 618.7,
+  "seconde": 616.0,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 619.1,
+  "seconde": 616.5,
   "reseau": "safti",
-  "connues": 20419,
-  "ecartees": 2133
+  "connues": 20450,
+  "ecartees": 2136
  },
  {
   "etape": "departement",
-  "seconde": 810.5,
+  "seconde": 989.1,
   "reseau": "safti",
-  "departement": "72",
+  "departement": "88",
   "visitees": 50,
-  "gardes": 33,
+  "gardes": 49,
   "tronquee": true,
   "etats": {
-   "garde": 33,
-   "vendu": 9,
-   "ecarte": 8,
+   "garde": 49,
+   "vendu": 1,
+   "ecarte": 0,
+   "illisible": 0
+  },
+  "motifs": {},
+  "exemples": {}
+ },
+ {
+  "etape": "departement",
+  "seconde": 1203.1,
+  "reseau": "safti",
+  "departement": "21",
+  "visitees": 34,
+  "gardes": 26,
+  "tronquee": true,
+  "etats": {
+   "garde": 26,
+   "vendu": 2,
+   "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
    "hors_perimetre": 4,
-   "prix_trop_haut": 4
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à LES MEES de 105m²",
-   "prix_trop_haut": "Maison à vendre à MONTFORT-LE-GESNOIS de 480m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1024.0,
-  "reseau": "safti",
-  "departement": "76",
-  "visitees": 50,
-  "gardes": 37,
-  "tronquee": true,
-  "etats": {
-   "garde": 37,
-   "vendu": 3,
-   "ecarte": 9,
-   "illisible": 1
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à FRENEUSE de 125m²",
-   "prix_trop_haut": "Maison à vendre à GUERVILLE de 3301m²"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 1209.4,
-  "reseau": "safti",
-  "departement": "80",
-  "visitees": 47,
-  "gardes": 34,
-  "tronquee": true,
-  "etats": {
-   "garde": 34,
-   "vendu": 3,
-   "ecarte": 9,
-   "illisible": 1
-  },
-  "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "hors_perimetre": "Maison à vendre à BONNEVILLE de 122m²",
-   "prix_trop_haut": "Maison à vendre à ABBEVILLE de 303m²"
+   "hors_perimetre": "Maison à vendre à Genay de 91m²",
+   "prix_trop_haut": "Maison à vendre à ATHIE de 284m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1209.4,
-  "gardes": 212
+  "seconde": 1203.1,
+  "gardes": 144
  }
 ]
