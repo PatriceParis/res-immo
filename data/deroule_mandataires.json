@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 1.5,
+  "seconde": 10.6,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 1.5,
+  "seconde": 10.6,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,137 +23,141 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 1.5,
+  "seconde": 10.6,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 2.2,
+  "seconde": 11.0,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 2.5,
+  "seconde": 11.4,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 3.3,
+  "seconde": 12.2,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 3.4,
+  "seconde": 12.3,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 4.1,
+  "seconde": 12.9,
   "reseau": "capifrance",
-  "connues": 20594,
-  "ecartees": 2204
+  "connues": 20555,
+  "ecartees": 2193
  },
  {
   "etape": "reseau_debut",
-  "seconde": 4.1,
+  "seconde": 13.0,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 4.4,
+  "seconde": 13.3,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 16.7,
+  "seconde": 25.1,
   "reseau": "iad",
   "n": 105414,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 18.9,
+  "seconde": 27.2,
   "reseau": "iad",
-  "notees": 56
+  "notees": 15
  },
  {
   "etape": "tentative_notee",
-  "seconde": 21.2,
+  "seconde": 29.7,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 21.9,
+  "seconde": 30.4,
   "reseau": "iad",
-  "connues": 20594,
-  "ecartees": 2204
+  "connues": 20555,
+  "ecartees": 2193
  },
  {
   "etape": "departement",
-  "seconde": 288.7,
+  "seconde": 286.0,
   "reseau": "iad",
-  "departement": "27",
+  "departement": "37",
   "visitees": 50,
-  "gardes": 37,
+  "gardes": 28,
   "tronquee": true,
   "etats": {
-   "garde": 37,
-   "vendu": 8,
-   "ecarte": 5,
+   "garde": 28,
+   "vendu": 12,
+   "ecarte": 10,
    "illisible": 0
   },
   "motifs": {
-   "location": 1,
-   "hors_perimetre": 4
+   "location": 2,
+   "prix_trop_haut": 7,
+   "hors_perimetre": 1
   },
   "exemples": {
-   "location": "Maison de ville 5 pièces de 125 m² à Cormeilles (27260)",
-   "hors_perimetre": "Maison traditionnelle 11 pièces de 281 m² à Bois-le-Roi (77590)"
+   "location": "Maison 4 pièces de 85 m² à Betz-le-Château (37600)",
+   "prix_trop_haut": "Demeure 10 pièces de 304 m² à Azay-sur-Cher (37270)",
+   "hors_perimetre": "Maison traditionnelle 3 pièces de 57 m² à Marçay (86370)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 535.9,
+  "seconde": 512.9,
   "reseau": "iad",
-  "departement": "28",
+  "departement": "39",
   "visitees": 50,
-  "gardes": 32,
+  "gardes": 20,
   "tronquee": true,
   "etats": {
-   "garde": 32,
+   "garde": 20,
    "vendu": 15,
-   "ecarte": 3,
+   "ecarte": 15,
    "illisible": 0
   },
   "motifs": {
-   "prix_trop_haut": 1,
-   "hors_perimetre": 2
+   "outre_mer": 5,
+   "hors_perimetre": 6,
+   "prix_trop_haut": 4
   },
   "exemples": {
-   "prix_trop_haut": "Longère 10 pièces de 328 m² à Berchères-sur-Vesgre (28260)",
-   "hors_perimetre": "Maison 10 pièces de 236 m² à Santeuil (95640)"
+   "outre_mer": "Maison 4 pièces de 90 m² à Saint-Pierre (97410)",
+   "hors_perimetre": "103 567 biens immobiliers à vendre",
+   "prix_trop_haut": "Maison de campagne 11 pièces de 405 m² à Les Rousses (39220)"
   }
  },
  {
   "etape": "departement",
-  "seconde": 605.9,
+  "seconde": 612.3,
   "reseau": "iad",
-  "departement": "36",
-  "visitees": 10,
-  "gardes": 10,
+  "departement": "58",
+  "visitees": 13,
+  "gardes": 12,
   "tronquee": true,
   "etats": {
-   "garde": 10,
-   "vendu": 0,
+   "garde": 12,
+   "vendu": 1,
    "ecarte": 0,
    "illisible": 0
   },
@@ -162,85 +166,89 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 605.9,
+  "seconde": 612.3,
   "reseau": "safti",
-  "part_secondes": 596
+  "part_secondes": 598
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 606.5,
+  "seconde": 612.7,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 607.4,
+  "seconde": 613.6,
   "reseau": "safti",
   "n": 27667,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 608.5,
+  "seconde": 614.7,
   "reseau": "safti",
-  "notees": 127
+  "notees": 40
  },
  {
   "etape": "tentative_notee",
-  "seconde": 609.3,
+  "seconde": 615.5,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 609.9,
+  "seconde": 616.3,
   "reseau": "safti",
-  "connues": 20579,
-  "ecartees": 2188
+  "connues": 20577,
+  "ecartees": 2217
  },
  {
   "etape": "departement",
-  "seconde": 914.8,
+  "seconde": 969.4,
   "reseau": "safti",
-  "departement": "89",
+  "departement": "08",
   "visitees": 50,
   "gardes": 43,
   "tronquee": true,
   "etats": {
    "garde": 43,
    "vendu": 1,
-   "ecarte": 6,
-   "illisible": 0
+   "ecarte": 5,
+   "illisible": 1
   },
   "motifs": {
-   "hors_perimetre": 5,
-   "prix_trop_haut": 1
+   "hors_perimetre": 5
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à Les Ormes de 151m²",
-   "prix_trop_haut": "Maison à vendre à VILLENEUVE-SUR-YONNE de 481m²"
+   "hors_perimetre": "Maison à vendre à APREMONT de 95m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1208.6,
+  "seconde": 1211.0,
   "reseau": "safti",
-  "departement": "02",
-  "visitees": 41,
-  "gardes": 41,
+  "departement": "27",
+  "visitees": 37,
+  "gardes": 30,
   "tronquee": true,
   "etats": {
-   "garde": 41,
-   "vendu": 0,
-   "ecarte": 0,
+   "garde": 30,
+   "vendu": 2,
+   "ecarte": 5,
    "illisible": 0
   },
-  "motifs": {},
-  "exemples": {}
+  "motifs": {
+   "hors_perimetre": 4,
+   "prix_trop_haut": 1
+  },
+  "exemples": {
+   "hors_perimetre": "Maison à vendre à JUMELLES de 278m²",
+   "prix_trop_haut": "Maison à vendre à Bézu-Saint-Éloi de 365m²"
+  }
  },
  {
   "etape": "fin",
-  "seconde": 1208.6,
-  "gardes": 163
+  "seconde": 1211.0,
+  "gardes": 133
  }
 ]
