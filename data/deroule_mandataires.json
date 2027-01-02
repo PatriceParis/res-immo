@@ -6,7 +6,7 @@
  },
  {
   "etape": "communes",
-  "seconde": 10.6,
+  "seconde": 1.9,
   "departements": 109,
   "communes": 36595,
   "anciennes": 2576,
@@ -14,7 +14,7 @@
  },
  {
   "etape": "ordre_des_reseaux",
-  "seconde": 10.6,
+  "seconde": 1.9,
   "ordre": [
    "capifrance",
    "iad",
@@ -23,232 +23,211 @@
  },
  {
   "etape": "reseau_debut",
-  "seconde": 10.6,
+  "seconde": 1.9,
   "reseau": "capifrance",
   "part_secondes": 400
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 11.0,
+  "seconde": 2.6,
   "reseau": "capifrance",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 11.4,
+  "seconde": 3.1,
   "reseau": "capifrance",
   "n": 0,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 12.2,
+  "seconde": 3.9,
   "reseau": "capifrance",
   "notees": 0
  },
  {
   "etape": "tentative_notee",
-  "seconde": 12.3,
+  "seconde": 3.9,
   "reseau": "capifrance",
   "departements": 0
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 12.9,
+  "seconde": 4.6,
   "reseau": "capifrance",
-  "connues": 20555,
-  "ecartees": 2193
+  "connues": 20603,
+  "ecartees": 2225
  },
  {
   "etape": "reseau_debut",
-  "seconde": 13.0,
+  "seconde": 4.6,
   "reseau": "iad",
   "part_secondes": 599
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 13.3,
+  "seconde": 5.0,
   "reseau": "iad",
   "n": 1
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 25.1,
+  "seconde": 16.8,
   "reseau": "iad",
-  "n": 105414,
+  "n": 105428,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 27.2,
+  "seconde": 19.0,
   "reseau": "iad",
-  "notees": 15
+  "notees": 27
  },
  {
   "etape": "tentative_notee",
-  "seconde": 29.7,
+  "seconde": 21.5,
   "reseau": "iad",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 30.4,
+  "seconde": 22.3,
   "reseau": "iad",
-  "connues": 20555,
-  "ecartees": 2193
+  "connues": 20603,
+  "ecartees": 2225
  },
  {
   "etape": "departement",
-  "seconde": 286.0,
+  "seconde": 354.1,
   "reseau": "iad",
-  "departement": "37",
+  "departement": "72",
   "visitees": 50,
+  "gardes": 39,
+  "tronquee": true,
+  "etats": {
+   "garde": 39,
+   "vendu": 8,
+   "ecarte": 3,
+   "illisible": 0
+  },
+  "motifs": {
+   "hors_perimetre": 3
+  },
+  "exemples": {
+   "hors_perimetre": "Maison 4 pièces de 101 m² à Longnes (78980)"
+  }
+ },
+ {
+  "etape": "departement",
+  "seconde": 604.8,
+  "reseau": "iad",
+  "departement": "88",
+  "visitees": 47,
   "gardes": 28,
   "tronquee": true,
   "etats": {
    "garde": 28,
-   "vendu": 12,
-   "ecarte": 10,
+   "vendu": 8,
+   "ecarte": 11,
    "illisible": 0
   },
   "motifs": {
-   "location": 2,
-   "prix_trop_haut": 7,
-   "hors_perimetre": 1
+   "hors_perimetre": 10,
+   "prix_trop_haut": 1
   },
   "exemples": {
-   "location": "Maison 4 pièces de 85 m² à Betz-le-Château (37600)",
-   "prix_trop_haut": "Demeure 10 pièces de 304 m² à Azay-sur-Cher (37270)",
-   "hors_perimetre": "Maison traditionnelle 3 pièces de 57 m² à Marçay (86370)"
+   "hors_perimetre": "Maison traditionnelle 3 pièces de 80 m² à Les Forges (79340)",
+   "prix_trop_haut": "Demeure 11 pièces de 352 m² à Gérardmer (88400)"
   }
- },
- {
-  "etape": "departement",
-  "seconde": 512.9,
-  "reseau": "iad",
-  "departement": "39",
-  "visitees": 50,
-  "gardes": 20,
-  "tronquee": true,
-  "etats": {
-   "garde": 20,
-   "vendu": 15,
-   "ecarte": 15,
-   "illisible": 0
-  },
-  "motifs": {
-   "outre_mer": 5,
-   "hors_perimetre": 6,
-   "prix_trop_haut": 4
-  },
-  "exemples": {
-   "outre_mer": "Maison 4 pièces de 90 m² à Saint-Pierre (97410)",
-   "hors_perimetre": "103 567 biens immobiliers à vendre",
-   "prix_trop_haut": "Maison de campagne 11 pièces de 405 m² à Les Rousses (39220)"
-  }
- },
- {
-  "etape": "departement",
-  "seconde": 612.3,
-  "reseau": "iad",
-  "departement": "58",
-  "visitees": 13,
-  "gardes": 12,
-  "tronquee": true,
-  "etats": {
-   "garde": 12,
-   "vendu": 1,
-   "ecarte": 0,
-   "illisible": 0
-  },
-  "motifs": {},
-  "exemples": {}
  },
  {
   "etape": "reseau_debut",
-  "seconde": 612.3,
+  "seconde": 604.8,
   "reseau": "safti",
-  "part_secondes": 598
+  "part_secondes": 597
  },
  {
   "etape": "sitemaps_declares",
-  "seconde": 612.7,
+  "seconde": 605.1,
   "reseau": "safti",
   "n": 15
  },
  {
   "etape": "adresses_du_sitemap",
-  "seconde": 613.6,
+  "seconde": 606.1,
   "reseau": "safti",
-  "n": 27667,
+  "n": 27635,
   "complet": true
  },
  {
   "etape": "absentes_du_sitemap",
-  "seconde": 614.7,
+  "seconde": 607.3,
   "reseau": "safti",
-  "notees": 40
+  "notees": 106
  },
  {
   "etape": "tentative_notee",
-  "seconde": 615.5,
+  "seconde": 608.1,
   "reseau": "safti",
   "departements": 33
  },
  {
   "etape": "catalogue_relu",
-  "seconde": 616.3,
+  "seconde": 608.8,
   "reseau": "safti",
-  "connues": 20577,
-  "ecartees": 2217
+  "connues": 20607,
+  "ecartees": 2230
  },
  {
   "etape": "departement",
-  "seconde": 969.4,
+  "seconde": 941.2,
   "reseau": "safti",
-  "departement": "08",
+  "departement": "28",
   "visitees": 50,
   "gardes": 43,
   "tronquee": true,
   "etats": {
    "garde": 43,
-   "vendu": 1,
-   "ecarte": 5,
-   "illisible": 1
+   "vendu": 0,
+   "ecarte": 7,
+   "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 5
+   "hors_perimetre": 5,
+   "prix_trop_haut": 2
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à APREMONT de 95m²"
+   "hors_perimetre": "Maison à vendre à MONTREUIL de 165m²",
+   "prix_trop_haut": "Maison à vendre à SOREL-MOUSSEL de 476m²"
   }
  },
  {
   "etape": "departement",
-  "seconde": 1211.0,
+  "seconde": 1203.9,
   "reseau": "safti",
-  "departement": "27",
-  "visitees": 37,
-  "gardes": 30,
+  "departement": "36",
+  "visitees": 43,
+  "gardes": 36,
   "tronquee": true,
   "etats": {
-   "garde": 30,
-   "vendu": 2,
-   "ecarte": 5,
+   "garde": 36,
+   "vendu": 1,
+   "ecarte": 6,
    "illisible": 0
   },
   "motifs": {
-   "hors_perimetre": 4,
+   "hors_perimetre": 5,
    "prix_trop_haut": 1
   },
   "exemples": {
-   "hors_perimetre": "Maison à vendre à JUMELLES de 278m²",
-   "prix_trop_haut": "Maison à vendre à Bézu-Saint-Éloi de 365m²"
+   "hors_perimetre": "Maison à vendre à CHALAIS de 64m²",
+   "prix_trop_haut": "Maison à vendre à PAULNAY de 231m²"
   }
  },
  {
   "etape": "fin",
-  "seconde": 1211.0,
-  "gardes": 133
+  "seconde": 1203.9,
+  "gardes": 146
  }
 ]
